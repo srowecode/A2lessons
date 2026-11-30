@@ -1501,9 +1501,9 @@ pronunciation: {
             { speaker: "Customer", eng: "Yes, here is the receipt and the box.", jpn: "はい、こちらがレシートと箱です。" },
             { speaker: "Clerk", eng: "Thank you. <i class='grammar-target'>Would you like a new machine</i>, or a refund?", jpn: "ありがとうございます。新しいマシンになさいますか、それとも返金になさいますか？" },
             { speaker: "Customer", eng: "<span class='swappable'>I would like a refund, please.</span> I found a cheaper one online.", jpn: "返金をお願いします。オンラインでより安いものを見つけましたので。" },
-            { speaker: "Clerk", eng: "I understand. I will return the money to your credit card.", jpn: "かしこまりました。クレジットカードにお金を返金いたします。" },
+            { speaker: "Clerk", eng: "I understand. I will refund the money to your credit card.", jpn: "かしこまりました。クレジットカードにお金を返金いたします。" },
             { speaker: "Customer", eng: "How long will that take?", jpn: "それはどれくらい時間がかかりますか？" },
-            { speaker: "Clerk", eng: "<i class='grammar-target'>It will take about three days</i>. Here is your return paper.", jpn: "約3日かかります。こちらが返品の書類です。" },
+            { speaker: "Clerk", eng: "<i class='grammar-target'>It will take about three days</i>.", jpn: "約3日かかります。" },
             { speaker: "Customer", eng: "Thank you for your help. Have a good day.", jpn: "助けていただきありがとうございます。良い一日を。" }
         ],
         dialogueStructure: [
@@ -1517,7 +1517,7 @@ pronunciation: {
             "> Choose an option + Give a reason <span class='jpn-text'>(選択肢を選ぶ ＋ 理由を述べる)</span>",
             "Acknowledge + State future action <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(応じる ＋ 今後の行動を述べる)</span>",
             "> Ask about the timeline <span class='jpn-text'>(スケジュールについて尋ねる)</span>",
-            "State the timeline + Give documents <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(スケジュールを述べる ＋ 書類を渡す)</span>",
+            "State the timeline <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(スケジュールを述べる)</span>",
             "> Thank the clerk + Say goodbye <span class='jpn-text'>(店員にお礼を言う ＋ 別れの挨拶)</span>"
         ],
         expressions: [
