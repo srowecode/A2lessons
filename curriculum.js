@@ -838,27 +838,28 @@ pronunciation: {
 { eng: "Sign a contract", jpn: "契約書に署名する", exEng: "The client is ready to sign a contract next week.", exJpn: "顧客は来週、契約書に署名する準備ができています。" },																									
 { eng: "Send an invoice", jpn: "請求書を送る", exEng: "Accounting sends an invoice at the end of each month.", exJpn: "経理部は毎月末に請求書を送ります。" },																									
     ],
-    situation: { 
-        eng: "Our company recently bought a very expensive computer program. The bosses thought this new software would help everyone work much faster and talk more easily. The goal was to stop using our old, slow ways. We wanted to have one place for all our work. However, the new tool is completely failing. Work is getting slower every day. The staff is very angry, and many people really hate using the new app because it stops their work. We are losing a lot of money and wasting many hours every week. People are going home late because they have to fix mistakes. Because of this terrible situation, the boss is very worried. He knows there are big problems, but he does not know the exact reasons why the software is failing so badly. He wants to know why the staff cannot do their jobs.To fix this big problem, you must find the answers. You will listen to four different workers from different groups in the company. Each person will explain a different part of the problem. You must read their stories carefully to understand everything. If you only fix one problem, the system will still fail. For example, if you only fix the computers, the people will still be unhappy. You must find out all the true reasons for this big failure. Your final goal is to build a step-by-step plan to fix all four areas of the software, teach the staff, and make everyone happy again. Please read the words from the four workers below to begin.", 
-        jpn: "私たちの会社は最近、非常に高価なコンピュータープログラムを購入しました。上司たちは、この新しいソフトウェアが全員の作業をずっと速くし、より簡単にコミュニケーションをとるのに役立つと考えました。目標は、古くて遅い方法を使うのをやめることでした。すべての仕事のために1つの場所を持ちたかったのです。しかし、新しいツールは完全に失敗しています。仕事は毎日遅くなっています。スタッフはとても怒っており、多くの人が自分の仕事を止めてしまうため、新しいアプリを使うことを本当に嫌がっています。私たちは毎週、多くのお金を失い、何時間も無駄にしています。人々は間違いを直さなければならないので、遅く家に帰っています。このひどい状況のため、上司はとても心配しています。彼は大きな問題があることは知っていますが、なぜソフトウェアがこれほどひどく失敗しているのか、正確な理由は知りません。彼はなぜスタッフが仕事ができないのかを知りたがっています。この大きな問題を解決するために、あなたは答えを見つけなければなりません。あなたは会社内の異なるグループの4人の労働者の話を聞きます。それぞれが問題の異なる部分を説明します。すべてを理解するために、彼らの話を注意深く読まなければなりません。1つの問題だけを修正しても、システムは依然として失敗します。例えば、コンピューターだけを直しても、人々は依然として不幸せなままです。あなたはこの大失敗のすべての本当の理由を見つけ出さなければなりません。あなたの最終的な目標は、ソフトウェアの4つの領域すべてを修正し、スタッフを教え、全員を再び幸せにするための段階的な計画を構築することです。始めるために、以下の4人の労働者の言葉を読んでください" 
+  situation: { 
+        eng: "Our company recently bought an expensive new computer program to help us work faster. However, it does not work well. Work is now very slow, we are losing money, and workers are angry because they have to stay late to fix mistakes. The boss is worried and wants to know why the program is failing. To solve this, you will read stories from four workers in different teams. Each worker will explain one part of the problem. You must understand all four problems to fix the system. Your goal is to make a simple plan to fix the program and help the workers. Read the four stories below to start.", 
+        jpn: "私たちの会社は、仕事を速くするために新しい高価なコンピュータープログラムを買いました。しかし、うまく動きません。仕事がとても遅くなり、お金も失っています。間違いを直すために遅くまで残らなければならないので、社員たちは怒っています。社長は心配しており、なぜプログラムがうまくいかないのか理由を知りたがっています。これを解決するために、異なるチームの4人の社員の話を読みます。それぞれの社員が問題の1つを説明します。システムを直すには、4つすべての問題を理解する必要があります。あなたの目標は、プログラムを直して社員を助けるための簡単な計画を作ることです。始めるために、下の4つの話を読んでください。" 
     },
     people: [
-        { name: "Person 1: Ken (Data Manager)", eng: "This is the most terrible data problem our department has ever had. When the company started the new system last month, nobody moved our old files into the new system. Because of this, the new system is empty. Now, we cannot find anything from last year. Important client papers and old reports are completely missing. My team spends at least three hours every single day just searching for old data in the broken folders. We look very foolish when important clients ask for their papers, and we have to say we lost them. We are very tired of looking for things.", jpn: "これは私たちの部署がこれまでに抱えた中で最もひどいデータの問題です。会社が先月新しいシステムを始めた時、誰も私たちの古いファイルを新しいシステムに移動しませんでした。このため、新しいシステムは空っぽです。今、私たちは去年のものを何も見つけることができません。重要なクライアントの書類や古い報告書が完全に行方不明です。私のチームは壊れたフォルダーの中で古いデータを探すためだけに、毎日少なくとも3時間を費やしています。重要なクライアントが書類を求めてきたとき、私たちはそれをなくしたと言わなければならず、とても馬鹿げて見えます。私たちは物を探すのにとても疲れています。" },
-        { name: "Person 2: Lisa (Project Manager)", eng: "The new app is the loudest and most annoying system I have ever used. It sends me about fifty emails every single day. Every time someone uploads a file, writes a comment, or finishes a task, my phone rings. My email box is completely full of useless messages from the app. Because of this, I cannot find the real, important emails from my actual clients. The constant noise gives me a terrible headache, and I cannot focus on my work at my desk. I have to turn off my phone, but then I miss real phone calls.", jpn: "新しいアプリは私が今まで使った中で最も騒々しく、最も煩わしいシステムです。1日に約50通のメールを送ってきます。誰かがファイルをアップロードしたり、コメントを書いたり、タスクを終わらせたりするたびに、私の電話が鳴ります。私のメールボックスはアプリからの役に立たないメッセージで完全にいっぱいです。このため、実際のクライアントからの本当の重要なメールを見つけることができません。絶え間ない騒音が私にひどい頭痛を与え、デスクでの仕事に集中することができません。電話の電源を切らなければなりませんが、そうすると本当の電話に出られなくなります。" },
-        { name: "Person 3: Mark (Sales Team)", eng: "This software is the biggest problem for my sales team. The app looks beautiful on a computer screen, but it does not work on smartphones at all. When we visit clients outside the office, we cannot use the system to show them the new product prices. Because we have no mobile phone access, we have to write all our notes on paper. Then, we have to type them into the computer later at night. We look very bad in front of our buyers, and we are losing a lot of sales. It takes too much time.", jpn: "このソフトウェアは私の営業チームにとって最大の問題です。アプリはコンピューターの画面では美しく見えますが、スマートフォンでは全く動きません。オフィスの外でクライアントを訪問するときに、システムを使って新製品の価格を見せることができません。携帯電話でのアクセスがないため、すべてのメモを紙に書かなければなりません。その後、夜遅くにコンピューターに入力しなければなりません。私たちはバイヤーの前でとても悪く見え、多くの売上を失っています。時間がかかりすぎます。" },
-        { name: "Person 4: Yui (New Staff)", eng: "This is the hardest software to learn in the world, especially for a beginner like me. The bosses gave zero training time to the new staff before they started it. There is no instruction book, no help video, and no help desk to call. We do not know how to use the basic parts of the app. People are clicking the wrong buttons and deleting important tasks by accident because the design is so confusing. Everyone is crying at their desks because they feel stupid. We do not know what to do when we see an error screen.", jpn: "これは世界で学ぶのが最も難しいソフトウェアであり、特に私のような初心者にとってはそうです。上司たちはそれを始める前に、新入社員に対してトレーニング時間をゼロにしました。説明書も、ヘルプビデオも、電話をかけるヘルプデスクもありません。私たちはアプリの基本的な部分の使い方を知りません。デザインがとても紛らわしいため、人々は間違ったボタンをクリックし、誤って重要なタスクを削除してしまいます。みんな自分が馬鹿だと感じるため、自分のデスクで泣いています。エラー画面を見たとき、どうすればいいのかわかりません。" }
+        { name: "Person 1: Ken (Data Manager)", eng: "This is the worst data problem our department has ever had. When the company started the new system last month, nobody moved our old files into the new system. Because of this, the new system is empty. Now, we cannot find anything from last year. Important client papers and old reports are missing. My team spends at least three hours every single day just searching for old data in the broken folders. We look very bad when important clients ask for their papers, and we have to say we lost them. We are very tired of looking for things.", jpn: "これは私たちの部署がこれまでに抱えた中で最もひどいデータの問題です。会社が先月新しいシステムを始めた時、誰も私たちの古いファイルを新しいシステムに移動しませんでした。このため、新しいシステムは空っぽです。今、私たちは去年のものを何も見つけることができません。重要なクライアントの書類や古い報告書が完全に行方不明です。私のチームは壊れたフォルダーの中で古いデータを探すためだけに、毎日少なくとも3時間を費やしています。重要なクライアントが書類を求めてきたとき、私たちはそれをなくしたと言わなければならず、とても馬鹿げて見えます。私たちは物を探すのにとても疲れています。" },
+        { name: "Person 2: Lisa (Project Manager)", eng: "I hate this program. It sends me about fifty emails every single day. Every time someone uploads a file, writes a comment, or finishes a task, my phone rings. My email box is completely full of useless messages from the app. Because of this, I cannot find the real, important emails from my actual clients. The constant notifications give me a terrible headache, and I cannot focus on my work at my desk. I have to turn off my phone, but then I miss important phone calls.", jpn: "このプログラム、大嫌い。毎日50通ものメールが届いてきます。誰かがファイルをアップロードしたり、コメントを書いたり、タスクを完了したりするたびに、スマホが鳴ります。メールボックスは、このアプリからの役に立たないメッセージで完全に埋まってしまっています。そのせいで、実際のクライアントからの本当に重要なメールが見つかりません。絶え間ない通知のせいでひどい頭痛がして、デスクで仕事に集中できません。スマホの通知をオフにせざるを得ませんが、そうすると重要な電話を取り逃してしまいます。" },
+        { name: "Person 3: Mark (Sales Team)", eng: "The app looks beautiful on a computer screen, but it does not work on smartphones at all. When we visit clients outside the office, we cannot use the system to show them the new product prices. Because we have no mobile phone access, we have to write all our notes on paper. Then, we have to type them into the computer later at night. We look very bad in front of our buyers, and we are losing a lot of sales. It takes too much time.", jpn: "アプリはコンピューターの画面では美しく見えますが、スマートフォンでは全く動きません。オフィスの外でクライアントを訪問するときに、システムを使って新製品の価格を見せることができません。携帯電話でのアクセスがないため、すべてのメモを紙に書かなければなりません。その後、夜遅くにコンピューターに入力しなければなりません。私たちはバイヤーの前でとても悪く見え、多くの売上を失っています。時間がかかりすぎます。" },
+        { name: "Person 4: Yui (New Staff)", eng: "This program is really hard to use, especially for a beginner like me. The bosses gave zero training time to the new staff before they started it. There is no instruction book, no help video, and no help desk to call. We do not know how to use the basic parts of the app. People are clicking the wrong buttons and deleting important tasks by accident because the design is so confusing.", jpn: "このプログラムは、特に私のような初心者にとっては本当に使いにくいものです。上司たちは、新入社員が使い始める前に、研修の時間を一切設けてくれませんでした。取扱説明書も、解説動画も、問い合わせ先となるヘルプデスクもありません。アプリの基本的な機能の使い方さえ分かりません。デザインがあまりにも分かりにくいため、皆、間違ったボタンをクリックしてしまったり、うっかり重要なタスクを削除してしまったりしています。" }
     ],
     grammarPoints: [
-        { 
-            point: "1. Adjectives: Comparing 3 or more things (+est / most)", 
-            hint: "Use 'the most' for long adjectives, or add '-est' to short adjectives.", 
-            shortExample: "This is the most terrible data problem.", 
-            explanation: "When someone wants to emphasize the extreme scale of their problem, they use superlative adjectives. In the text, the staff use phrases like 'the most terrible', 'the loudest', 'the biggest', and 'the hardest' to show the boss how severe the situation is.", 
-            explanationJpn: "誰かが自分の問題の極端な規模を強調したいとき、彼らは最上級の形容詞を使用します。テキストの中で、スタッフは状況がいかに深刻かを上司に示すために「the most terrible（最もひどい）」「the loudest（最も騒々しい）」「the biggest（最大の）」「the hardest（最も難しい）」といったフレーズを使用しています。", 
+{ 
+            point: "1. Time Clauses: Using 'when'", 
+            hint: "Use 'when' to connect two actions that happen at the same time.", 
+            shortExample: "When I click save, the screen freezes.", 
+            explanation: "We use 'when' to talk about the exact time something happens or to show a direct result of an action. In the stories, the workers use 'when' to explain what goes wrong at specific moments during their workday.", 
+            explanationJpn: "「when（〜するとき）」は、何かが起こる正確な時を表したり、ある行動の直接的な結果を示したりするために使います。話の中で、社員たちは仕事中の特定の瞬間に何がうまくいかないのかを説明するために「when」を使っています。", 
             examples: [
-                { eng: "This is the most terrible data problem.", jpn: "これは最もひどいデータの問題です。" }, 
-                { eng: "This software is the biggest problem.", jpn: "このソフトウェアは最大の問題です。" }
+                { eng: "When we visit clients outside the office", jpn: "社外のお客様を訪問する際" }, 
+                { eng: "When the company started the new system last month", jpn: "先月、同社が新システムを導入した際" }
             ] 
+        
         },
         { 
             point: "2. Pronouns: Indefinite pronouns (nobody, anything, everyone)", 
@@ -871,15 +872,15 @@ pronunciation: {
                 { eng: "We cannot find anything.", jpn: "私たちは何も見つけることができません。" }
             ] 
         },
-        { 
-            point: "3. Adverbs: Cause and Result (Because of this, so)", 
-            hint: "Use 'because of this' or 'so' to connect a problem to its result.", 
-            shortExample: "Because of this, I cannot find the real emails.", 
-            explanation: "The speakers need to explain the results of the software problems. They use phrases like 'because of this' (due to the spam, I lose emails) or 'so' (it is confusing, so people make mistakes) to clearly link the cause to the result.", 
-            explanationJpn: "話し手はソフトウェアの問題の結果を説明する必要があります。彼らは「because of this（このために：スパムのせいでメールを失う）」や「so（だから：紛らわしい、だから人々は間違える）」のようなフレーズを使って、原因と結果を明確に結びつけています。", 
+      { 
+            point: "3. Infinitives: Using 'how to'", 
+            hint: "Use 'how to' + a verb to talk about the way to do something.", 
+            shortExample: "Nobody knows how to use the new app.", 
+            explanation: "We use 'how to' followed by the base form of a verb to explain the method or skill needed to do a task. In the stories, the workers use 'how to' to show that they did not get good training and do not understand the steps for the new system.", 
+            explanationJpn: "「how to ＋ 動詞の原形（〜する方法）」は、作業を行うための方法やスキルを説明するときに使います。話の中で、社員たちは十分なトレーニングを受けておらず、新しいシステムの使い方がわからないことを示すために「how to」を使っています。", 
             examples: [
-                { eng: "Because of this, I cannot find the real emails.", jpn: "このために、本当のメールを見つけることができません。" }, 
-                { eng: "Because of this, the new system is empty.", jpn: "このために、新しいシステムは空っぽです。" }
+                { eng: "We do not know how to use the basic parts of the app", jpn: "このアプリの基本的な機能の使い方がわかりません" }, 
+                { eng: "We must teach the staff how to fix these mistakes.", jpn: "私たちはこれらの間違いを直す方法をスタッフに教えなければなりません。" }
             ] 
         }
     ],
@@ -917,16 +918,17 @@ pronunciation: {
         clickingGamesTitle: "Task 3: Grammar Practice (Sentence Builder)",
         clickingGamesDesc: "Translate the 10 sentences to practice superlative adjectives with long words and nouns.",
         clickingGames: [
-            { prompt: "これは最も難しい問題です。", target: "This is the most difficult problem.", words: ["This", "is", "the", "most", "difficult", "problem."] },
-            { prompt: "それは最も高価なソフトウェアです。", target: "It is the most expensive software.", words: ["It", "is", "the", "most", "expensive", "software."] },
-            { prompt: "彼は最もひどいマネージャーです。", target: "He is the most terrible manager.", words: ["He", "is", "the", "most", "terrible", "manager."] },
-            { prompt: "新しいアプリは最も煩わしいシステムです。", target: "The new app is the most annoying system.", words: ["The", "new", "app", "is", "the", "most", "annoying", "system."] },
-            { prompt: "これが最も緊急のタスクです。", target: "This is the most urgent task.", words: ["This", "is", "the", "most", "urgent", "task."] },
-            { prompt: "明確なコミュニケーションが最も重要なツールです。", target: "Clear communication is the most important tool.", words: ["Clear", "communication", "is", "the", "most", "important", "tool."] },
-            { prompt: "これが今年最大の課題です。", target: "This is the biggest challenge this year.", words: ["This", "is", "the", "biggest", "challenge", "this", "year."] },
-            { prompt: "私が使った中で最も騒々しいアプリです。", target: "It is the loudest app I have used.", words: ["It", "is", "the", "loudest", "app", "I", "have", "used."] },
-            { prompt: "それは学ぶのが最も難しいソフトウェアです。", target: "That is the hardest software to learn.", words: ["That", "is", "the", "hardest", "software", "to", "learn."] },
-            { prompt: "彼らは最も高度なモバイル版を買いました。", target: "They bought the most advanced mobile version.", words: ["They", "bought", "the", "most", "advanced", "mobile", "version."] }
+{ prompt: "保存をクリックすると、画面が固まります。", target: "When I click save, the screen freezes.", words: ["When", "I", "click", "save,", "the", "screen", "freezes."] },
+            { prompt: "遅くまで残らなければならないとき、社員たちは怒ります。", target: "Workers get angry when they stay late.", words: ["Workers", "get", "angry", "when", "they", "stay", "late."] },
+            { prompt: "アプリを開くと、いつもエラーが出ます。", target: "When I open the app, I get an error.", words: ["When", "I", "open", "the", "app,", "I", "get", "an", "error."] },
+            { prompt: "システムが止まると、私たちは仕事を失います。", target: "We lose work when the system stops.", words: ["We", "lose", "work", "when", "the", "system", "stops."] },
+{ prompt: "全員が毎日新しいプログラムを使わなければなりません。", target: "Everyone must use the new program every day.", words: ["Everyone", "must", "use", "the", "new", "program", "every", "day."] },
+            { prompt: "誰も私の質問に答えられません。", target: "Nobody can answer my question.", words: ["Nobody", "can", "answer", "my", "question."] },
+            { prompt: "私は新しいシステムで何も見つけられません。", target: "I cannot find anything in the new system.", words: ["I", "cannot", "find", "anything", "in", "the", "new", "system."] },
+{ prompt: "新しいアプリの使い方を誰も知りません。", target: "Nobody knows how to use the new app.", words: ["Nobody", "knows", "how", "to", "use", "the", "new", "app."] },
+            { prompt: "私たちはこれらの間違いを直す方法を教えなければなりません。", target: "We must teach them how to fix these mistakes.", words: ["We", "must", "teach", "them", "how", "to", "fix", "these", "mistakes."] },
+            { prompt: "私はファイルを保存する方法がわかりません。", target: "I do not know how to save the file.", words: ["I", "do", "not", "know", "how", "to", "save", "the", "file."] }
+
         ],
         extendedReading: {
             title: "Task 4: Extended Reading (Solving Big Software Problems)",
@@ -1805,14 +1807,17 @@ pronunciation: {
 { eng: "Buy a pair of jeans", jpn: "ジーンズを1本買う", exEng: "I need to buy a pair of jeans for casual weekends.", exJpn: "カジュアルな週末用にジーンズを1本買う必要があります。" },																									
         ],
         "situation": {
-    "eng": "Our company has a big supermarket in the city center. For many years, it was very popular. Families loved to buy food here. But in the last three months, we are losing many customers. People go to the new store across the street instead. The manager is very worried because sales are going down fast. We are losing a lot of money every day. He knows the store has big problems, but he does not know why. He is always in his office and does not see the store. You must help fix this problem. You will read stories from four workers. They work in different parts of the store. They will tell you why their jobs are hard and why customers are angry. You must read carefully. If you fix only one thing, the store will still fail. For example, if you only clean the floors, people will still leave because of the long lines. You must understand all the problems together. Your goal is to make a step-by-step plan to fix all four areas. This will make the customers happy again. Please read the words from the Cashier, the Stock Worker, the Cleaner, and the Customer Service Worker to begin.",
-    "jpn": "私たちの会社は市の中心部に大きなスーパーマーケットを持っています。何年もの間、このスーパーは地域で最も人気のある店でした。家族連れはここで新鮮な食べ物や日用品を買うのが大好きでした。しかし、過去3ヶ月間、私たちは多くの客を失っています。人々は代わりに通りの向こう側にある新しい店に行っています。売上が非常に速く落ちているため、スーパーの店長はとても心配しています。私たちは毎日たくさんのお金を失っています。店長は店にいくつかの大きな問題があることは知っていますが、正確な理由は知りません。彼は通常オフィスで忙しく、売り場を見ていません。このひどい状況を解決するために、あなたは問題解決者として行動しなければなりません。あなたはスーパーの4人の異なる労働者の話を聞きます。それぞれが店の異なるエリアで働いています。彼らは自分たちの仕事を難しくし、客を怒らせている問題の全く異なる部分を説明します。全体像を理解するために、彼らの不満を注意深く読まなければなりません。1つの部署だけを直しても、スーパーは依然として失敗します。例えば、床をきれいにするだけでは、長い列のせいで人々は依然として去ってしまうでしょう。彼らの話を結びつけることで、この大失敗のすべての本当の理由を見つけ出さなければなりません。あなたの最終的な目標は、スーパーの4つのエリアすべてを修正し、客を再び幸せにするための賢明な段階的な計画を構築することです。始めるために、以下のレジ係、在庫係、清掃員、カスタマーサービス担当者の言葉を読んでください。"
-  },
-        people: [
-            { name: "Person 1: Sarah (Cashier)", eng: "The checkout lines are a terrible problem every afternoon. We do not have enough cashiers working at the same time. The customers have to wait in line for twenty or thirty minutes. Because they wait so long, they become very angry and yell at us. Also, our cash registers are very old and slow. Sometimes, the computer screen freezes completely, and we cannot read the items. I was scanning a barcode yesterday, and the machine just stopped. It is very stressful.", jpn: "毎日の午後、レジの列はひどい問題です。同時に働いているレジ係が十分にいません。客は20分から30分も列に並んで待たなければなりません。彼らはそんなに長く待つので、とても怒って私たちを怒鳴ります。また、私たちのレジはとても古くて遅いです。時々、コンピューターの画面が完全にフリーズし、品物を読み取ることができなくなります。昨日バーコードをスキャンしていたら、機械がただ止まってしまいました。とてもストレスがたまります。" },
+"eng": "Our supermarket in the city center was very popular for many years. However, we are now losing customers to a new store across the street. Sales are going down fast, and the manager is worried because he does not know why. To solve this, you will read stories from four workers in different parts of the store. Each worker will explain why customers are angry. You must understand all four problems to fix the store. Your goal is to make a simple plan to fix all four areas and make customers happy again. Read the stories from the Cashier, Stock Worker, Cleaner, and Customer Service Worker to start.",
+    "jpn": "市の中心部にある私たちのスーパーマーケットは、何年もの間とても人気がありました。しかし、今は通りの向かいにある新しい店に客を奪われています。売上が急速に落ちており、店長は理由がわからず心配しています。これを解決するために、店の異なる場所で働く4人の社員の話を読みます。それぞれの社員が、なぜ客が怒っているのかを説明します。店を直すには、4つすべての問題を理解する必要があります。あなたの目標は、4つすべてのエリアを直し、客を再び幸せにするための簡単な計画を作ることです。始めるために、レジ係、在庫係、清掃員、カスタマーサービス担当者の話を読んでください。"
+  },        people: [
+            { name: "Person 1: Sarah (Cashier)", eng: "The checkout lines are a big problem every afternoon. We do not have enough staff working at the same time. The customers have to wait in line for twenty or thirty minutes. Because they wait so long, they sometimes become very angry and yell at us. Also, our cash registers are very old and slow. Sometimes, the computer screen stops working, and we cannot read the items. I was scanning a barcode yesterday, and the machine just stopped. It is very stressful.", jpn: "毎日午後になると、レジの行列が大きな問題になります。同時に勤務しているスタッフの人数が足りていないのです。お客様は20分から30分も列に並んで待たなければなりません。待ち時間が長すぎるため、時には非常に腹を立てて、私たちに怒鳴りつけてくることもあります。また、レジ機はとても古くて動作が遅いです。時々、コンピューターの画面が動かなくなってしまい、商品を読み取れなくなることもあります。昨日もバーコードをスキャンしていたら、機械が突然動かなくなってしまいました。とてもストレスがたまります。" },
             { name: "Person 2: Mike (Stock Clerk)", eng: "Our shelves are completely empty, and it is a big problem. The delivery trucks are always arriving late from the farm. Because the trucks are late, we do not have enough fresh vegetables or fruit to put on the shelves in the morning. Customers ask me for tomatoes or apples, and I have to tell them we have nothing. Also, the back room is very messy. I cannot find the boxes when I need them. It takes too much time.", jpn: "私たちの棚は完全に空っぽで、それは大きな問題です。配達のトラックはいつも農場から遅れて到着します。トラックが遅れるので、朝、棚に並べるだけの十分な新鮮な野菜や果物がありません。お客さんにトマトやリンゴを求められても、何もないと伝えなければなりません。また、奥の部屋はとても散らかっています。必要な時に箱を見つけることができません。時間がかかりすぎます。" },
-            { name: "Person 3: Rosa (Cleaner)", eng: "The store is very dirty, and the customers are complaining. I am the only cleaner working on the weekend, and it is too much work for one person. The floors near the fresh fish and meat are always wet and smell bad. Also, the trash cans near the front door are always full of garbage. I try to clean everything, but I cannot be in five places at the same time. Many people drop food on the floor.", jpn: "店はとても汚く、お客さんは文句を言っています。週末に働いている清掃員は私一人だけで、一人には仕事が多すぎます。鮮魚や肉の近くの床はいつも濡れていて、嫌な匂いがします。また、正面玄関近くのゴミ箱はいつもゴミでいっぱいです。私はすべてをきれいにしようと努力していますが、同時に5つの場所にいることはできません。多くの人が床に食べ物を落とします。" },
-            { name: "Person 4: David (Customer Service)", eng: "We have a huge problem with angry customers returning bad items. Every day, people bring back milk or meat because it is old and smells bad. They say the refrigerators in the store are not cold enough. The customers are asking for their money back. I have given hundreds of refunds this week. It is the worst situation I have ever seen. People say they will never shop here again. The phone is ringing all day with angry people.", jpn: "私たちは、怒った客が悪い商品を返品してくるという巨大な問題を抱えています。毎日、人々が古くて嫌な匂いがするという理由で牛乳や肉を持ち帰ってきます。彼らは店内の冷蔵庫が十分に冷えていないと言います。客は返金を求めています。私は今週、何百件もの返金を行いました。私がこれまでに見た中で最悪の状況です。人々は二度とここで買い物をしないと言っています。怒っている人々からの電話が一日中鳴っています。" }
+            { name: "Person 3: Rosa (Cleaner)", eng: "The store is very dirty, and the customers are complaining. I am the only cleaner working on the weekend, and it is too much work for one person. The floors near the fresh fish and meat are always wet and smell bad. Also, the trash cans near the front door are always full of garbage. I try to clean everything, but I cannot be in five places at the same time.", jpn: "店はとても汚く、お客さんは文句を言っています。週末に働いている清掃員は私一人だけで、一人には仕事が多すぎます。鮮魚や肉の近くの床はいつも濡れていて、嫌な匂いがします。また、正面玄関近くのゴミ箱はいつもゴミでいっぱいです。私はすべてをきれいにしようと努力していますが、同時に5つの場所にいることはできません。" },
+           { 
+            name: "Person 4: David (Produce & Dairy Staff)", 
+            eng: "We have a huge problem with food going bad in the store. Every day, I have to throw away lots of milk, meat, and fruit because it smells bad. The refrigerators are old and not cold enough to keep the food fresh. We are wasting boxes of good food and losing a lot of money every week. It is the worst situation I have ever seen. Customers see the bad food on the shelves and walk away without buying anything.", 
+            jpn: "店内では食べ物が腐ってしまうという大きな問題があります。毎日、嫌な匂いがするという理由で、たくさんの牛乳や肉、果物を捨てなければなりません。冷蔵庫が古くて十分に冷えないため、食べ物を新鮮に保てないのです。毎週、何箱もの良い食べ物を無駄にし、たくさんのお金を失っています。私がこれまでに見た中で最悪の状況です。お客さんは棚にある傷んだ食べ物を見て、何も買わずに帰ってしまいます。" 
+        }
         ],
         grammarPoints: [
             { 
@@ -1826,27 +1831,28 @@ pronunciation: {
                     { eng: "She was waiting in line for 20 minutes.", jpn: "彼女は20分間列で待っていました。" }
                 ] 
             },
-            { 
-                point: "2. Adverbs: Cause and Result (原因と結果: because / so)", 
-                hint: "Use 'because' to show the reason for a problem.", 
-                shortExample: "Because the trucks are late, we have nothing.", 
-                explanation: "In the case study, the staff explain causes using 'because'. For example, 'Because they wait so long, they become very angry.' and 'Because the trucks are late, we do not have enough fresh vegetables.' This clearly connects the problem to its result.", 
-                explanationJpn: "ケーススタディの中で、スタッフは「because」を使って原因を説明しています。例えば、「彼らはそんなに長く待つので、とても怒る」や「トラックが遅れるので、十分な新鮮な野菜がない」などです。これにより、問題とその結果が明確に結びつきます。", 
+{ 
+                point: "2. Quantifiers: too much + uncountable nouns (数えられない名詞 + too much)", 
+                hint: "Use 'too much' before uncountable nouns like food, milk, or money.", 
+                shortExample: "We are throwing away too much food.", 
+                explanation: "We use 'too much' before uncountable nouns (things we cannot count individually, like food, milk, or trash) to show that there is more than we want or need. In the stories, the staff use 'too much' to describe waste and clutter in the store.", 
+                explanationJpn: "「too much」は数えられない名詞（食べ物、牛乳、ゴミなど、個別に数えられないもの）の前に置き、必要や望み以上の量があることを示します。話の中で、スタッフは店内の無駄や散らかり具合を表すために「too much」を使っています。", 
                 examples: [
-                    { eng: "Because they wait so long, they become very angry.", jpn: "彼らはそんなに長く待つので、とても怒ります。" }, 
-                    { eng: "Because the trucks are late, we have no food.", jpn: "トラックが遅れるので、食べ物がありません。" }
+                    { eng: "and it is too much work for one person", jpn: "それに、一人では手が回らないほど大変だ" }, 
+                    { eng: "The store is losing too much money.", jpn: "店はあまりにも多くのお金を失っています。" }
                 ] 
             },
             { 
-                point: "3. Adjectives: Irregular Superlatives (不規則な最上級)", 
-                hint: "(good -> the best, bad -> the worst)", 
-                shortExample: "It is the worst situation.", 
-                explanation: "The Customer Service worker says 'It is the worst situation I have ever seen.' The superlative of 'bad' is 'the worst'. We use this to emphasize that a problem is at the absolute bottom level.", 
-                explanationJpn: "カスタマーサービスの労働者は「It is the worst situation I have ever seen.（私がこれまでに見た中で最悪の状況です。）」と言っています。「bad」の最上級は「the worst」です。これは、問題が絶対的な最低レベルにあることを強調するために使用します。", 
+                point: "3. Adjectives: adjective + enough + to + verb (形容詞 + enough + to + 動詞)", 
+                hint: "Put 'enough' AFTER the adjective, followed by 'to' + base verb.", 
+                shortExample: "The refrigerators are not cold enough to keep food fresh.", 
+                explanation: "We use 'adjective + enough + to + verb' (often in the negative form 'not + adjective + enough') to explain why something cannot do its job properly. Notice that 'enough' always comes after the adjective, not before it.", 
+                explanationJpn: "「形容詞 + enough + to + 動詞（〜するのに十分〜だ）」は（多くの場合「not + 形容詞 + enough」の否定形で）、何かが本来の役割をうまく果たせない理由を説明するときに使います。「enough」は常に形容詞の後ろに置かれることに注意してください。", 
                 examples: [
-                    { eng: "It is the worst situation I have ever seen.", jpn: "私がこれまでに見た中で最悪の状況です。" }, 
-                    { eng: "This is the best store in the city.", jpn: "これは市内で最高の店です。" }
+                    { eng: "The refrigerators are not cold enough to keep the food fresh.", jpn: "冷蔵庫は食べ物を新鮮に保つのに十分なほど冷えていません。" }, 
+                    { eng: "Our old machines are not fast enough to scan items quickly.", jpn: "私たちの古い機械は商品を素早くスキャンするのに十分なほど速くありません。" }
                 ] 
+            
             }
         ],
         discussionPoints: [
@@ -1883,16 +1889,16 @@ pronunciation: {
             clickingGamesTitle: "Task 3: Grammar Practice (Sentence Builder)",
             clickingGamesDesc: "Translate the 10 sentences to practice past progressive, cause/result, and irregular superlatives.",
             clickingGames: [
-                { prompt: "私は昨日バーコードをスキャンしていました。", target: "I was scanning a barcode yesterday.", words: ["I", "was", "scanning", "a", "barcode", "yesterday."] },
-                { prompt: "彼らは20分間列で待っていました。", target: "They were waiting in line for twenty minutes.", words: ["They", "were", "waiting", "in", "line", "for", "twenty", "minutes."] },
-                { prompt: "彼女は床を掃除していました。", target: "She was cleaning the floor.", words: ["She", "was", "cleaning", "the", "floor."] },
-                { prompt: "彼らはそんなに長く待つので、とても怒ります。", target: "Because they wait so long, they become very angry.", words: ["Because", "they", "wait", "so", "long,", "they", "become", "very", "angry."] },
-                { prompt: "トラックが遅れるので、食べ物がありません。", target: "Because the trucks are late, we have no food.", words: ["Because", "the", "trucks", "are", "late,", "we", "have", "no", "food."] },
-                { prompt: "システムが古いので、頻繁にフリーズします。", target: "Because the system is old, it freezes often.", words: ["Because", "the", "system", "is", "old,", "it", "freezes", "often."] },
-                { prompt: "機械が動かないため、彼らは助けが必要です。", target: "The machine does not work, so they need help.", words: ["The", "machine", "does", "not", "work,", "so", "they", "need", "help."] },
-                { prompt: "私がこれまでに見た中で最悪の状況です。", target: "It is the worst situation I have ever seen.", words: ["It", "is", "the", "worst", "situation", "I", "have", "ever", "seen."] },
-                { prompt: "これは市内で最高の店です。", target: "This is the best store in the city.", words: ["This", "is", "the", "best", "store", "in", "the", "city."] },
-                { prompt: "それは彼が犯した最悪のミスでした。", target: "That was the worst mistake he made.", words: ["That", "was", "the", "worst", "mistake", "he", "made."] }
+    { prompt: "私は昨日バーコードをスキャンしていました。", target: "I was scanning a barcode yesterday.", words: ["I", "was", "scanning", "a", "barcode", "yesterday."] },
+            { prompt: "彼らは20分間列で待っていました。", target: "They were waiting in line for twenty minutes.", words: ["They", "were", "waiting", "in", "line", "for", "twenty", "minutes."] },
+            { prompt: "彼女は床を掃除していました。", target: "She was cleaning the floor.", words: ["She", "was", "cleaning", "the", "floor."] },
+            { prompt: "私が働いている間に、機械が止まりました。", target: "My machine stopped while I was working.", words: ["My", "machine", "stopped", "while", "I", "was", "working."] },
+{ prompt: "私たちは毎日、あまりにも多くの食べ物を捨てています。", target: "We throw away too much food every day.", words: ["We", "throw", "away", "too", "much", "food", "every", "day."] },
+            { prompt: "その店はあまりにも多くのお金を失っています。", target: "The store is losing too much money.", words: ["The", "store", "is", "losing", "too", "much", "money."] },
+            { prompt: "床にあまりにも多くのゴミがあります。", target: "There is too much trash on the floor.", words: ["There", "is", "too", "much", "trash", "on", "the", "floor."] },
+{ prompt: "冷蔵庫は食べ物を新鮮に保つのに十分なほど冷えていません。", target: "The refrigerators are not cold enough to keep food fresh.", words: ["The", "refrigerators", "are", "not", "cold", "enough", "to", "keep", "food", "fresh."] },
+            { prompt: "古い機械は商品を素早くスキャンするのに十分なほど速くありません。", target: "The old machines are not fast enough to scan items quickly.", words: ["The", "old", "machines", "are", "not", "fast", "enough", "to", "scan", "items", "quickly."] },
+            { prompt: "その箱はすべての牛乳を入れるのに十分なほど大きくありません。", target: "The box is not big enough to hold all the milk.", words: ["The", "box", "is", "not", "big", "enough", "to", "hold", "all", "the", "milk."] }
             ],
             extendedReading: {
                 title: "Task 4: Extended Reading (Running a Local Business)",
@@ -2771,29 +2777,30 @@ pronunciation: {
 { eng: "Add a link", jpn: "リンクを追加する", exEng: "You can add a link to your favorite website in the email.", exJpn: "メールにお気に入りのウェブサイトへのリンクを追加できます。" },																									
 { eng: "Put a video on a page", jpn: "ページに動画を載せる", exEng: "Copy the link to put a video on a page.", exJpn: "ページに動画を載せるためにリンクをコピーしてください。" },																									
         ],
-        situation: { "eng": "We have a big problem at our company today. The main computer system has no data. It is empty. This system is very important. It has all our user names, client names, and new computer code. Without this data, we cannot work. The boss is very angry. He wanted the backup files quickly. But the backup system is empty, too. We lost months of hard work. Nobody knows how to fix it.\n\nThe managers are afraid. What happened? Was it a computer problem? Did a worker make a mistake? Was it a bad person? You must find the answer. You will listen to four workers: a Data Engineer, a Security Officer, a Help Desk Worker, and a Project Manager. Read their words carefully. Find the real problem. Your goal is to make a good plan. You must get the data back, make the computers safe, and help the clients.",
-    "jpn": "今日、会社で大きな問題があります。メインのコンピューターシステムにデータがありません。空っぽです。このシステムはとても大切です。ユーザー名、クライアント名、新しいコードが入っています。このデータがないと、働けません。上司はとても怒っています。彼はすぐにバックアップのファイルを見たがりました。しかし、バックアップシステムも空です。何ヶ月もの大変な仕事を失いました。直し方が誰もわかりません。\n\nマネージャーたちは恐れています。何が起きたのでしょうか？コンピューターの問題でしょうか？働き手のミスでしょうか？悪い人のせいでしょうか？あなたは答えを見つけなければなりません。4人の働き手の話を聞きます。データエンジニア、セキュリティオフィサー、ヘルプデスク、プロジェクトマネージャーです。彼らの言葉をよく読んでください。本当の問題を見つけてください。あなたの目標は良い計画を立てることです。データを取り戻し、コンピューターを安全にし、クライアントを助けなければなりません。"
-  },
-  "people": [
-    {
-      "name": "Person 1: Alex (Data Engineer)",
-      "eng": "This is a very bad problem. Someone deleted all the data. I looked at the computer this morning, and everything was gone. I looked at the backup system, too. It runs every night. But it copied the empty data over the old files. Now, both systems are empty. I cannot work because I have no data. I do not know how to get the files back.",
-      "jpn": "これはとても悪い問題です。誰かがすべてのデータを消しました。今朝コンピューターを見ましたが、すべて消えていました。バックアップシステムも見ました。それは毎晩動きます。しかし、古いファイルの上に空のデータをコピーしてしまいました。今、両方のシステムが空です。データがないので、働けません。ファイルを取り戻す方法がわかりません。"
-    },
+  situation: { 
+   "eng": "We have a big problem today because our important files are missing. Our main computer and our backup computer are both empty, so we cannot work. We lost all our customer information and months of hard work. Nobody knows how to fix this, and the boss is very angry. Read the stories from four workers: a Data Engineer, a Security Officer, a Help Desk Worker, and a Project Manager. Your goal is to solve the problems caused by the missing files and make a plan so this does not happen again.",
+      "jpn": "今日、大切なファイルがなくなってしまったため、会社で大きな問題が起きています。メインのコンピューターとバックアップのコンピューターの両方が空っぽで、仕事ができません。すべての顧客情報と何ヶ月もの仕事を失いました。誰も直し方がわからず、上司はとても怒っています。データエンジニア、セキュリティオフィサー、ヘルプデスク、プロジェクトマネージャーの4人の社員の話を読みましょう。あなたの目標は、ファイルがなくなったことで起きた問題を解決し、二度と同じことが起きないような計画を作ることです。"
+      },
+      "people": [
+        {
+          "name": "Person 1: Alex (Data Engineer)",
+          "eng": "This is a very bad problem. Someone deleted all the data. I looked at the computer this morning, and everything was gone. I work from home, and I cannot open any files from my house. I cannot do my job, and I do not know how to get the files back.",
+          "jpn": "これは非常に深刻な問題です。誰かがデータをすべて削除してしまいました。今朝パソコンを確認したところ、すべてが消えていました。私は在宅勤務をしているのですが、自宅からはどのファイルも開くことができません。仕事ができない上、どうすればファイルを復元できるのかもわかりません。"
+        },
     {
       "name": "Person 2: Sarah (Security Officer)",
-      "eng": "Nobody checked the computer security last night. I looked today, and I saw a big problem. A computer we do not know logged in at 2 AM. Our security is very weak. Anyone can log in with our simple password. We did not change this password for a year. Security is very bad. We must change the password right now to stop this bad person.",
-      "jpn": "昨夜は誰もコンピューターのセキュリティを確認しませんでした。今日私が見ると、大きな問題がありました。知らないコンピューターが午前2時にログインしました。私たちのセキュリティはとても弱いです。簡単なパスワードで誰でもログインできます。1年間このパスワードを変えませんでした。セキュリティはとても悪いです。この悪い人を止めるために、今すぐパスワードを変えなければなりません。"
+      "eng": "I shouldn't be the security officer. I'm an accountant. I don't know much about security. When I checked the system today, I saw a big problem. A computer we do not know logged in at 2 AM. Our security is very weak. Anyone can log in with our simple password.",
+      "jpn": "私が警備担当になるべきではない。私は会計士だ。警備のことなどほとんど知らない。今日、システムを確認したところ、大きな問題が見つかった。午前2時に、当社が把握していないコンピュータからログインがあったのだ。当社のセキュリティは極めて脆弱だ。この単純なパスワードなら、誰でもログインできてしまう。"
     },
     {
       "name": "Person 3: Mike (Help Desk)",
-      "eng": "Everyone is calling us today. The phones are ringing all the time. Customers want to use the website, but it is broken. They are very angry. We cannot help them because our computers do not work. I have no answers for the customers. It is very hard to answer the phone and say 'I don't know' to angry people. I am very tired of saying sorry.",
+      "eng": "Everyone is calling us today. The phones are ringing all the time. Customers want to use the website, but it is down. They are very angry. We cannot help them because our computers do not work. I have no answers for the customers. It is very hard to answer the phone and say 'I don't know' to angry people. I am very tired of saying sorry.",
       "jpn": "今日はみんなが私たちに電話をかけてきます。電話はずっと鳴っています。顧客はウェブサイトを使いたいのですが、壊れています。彼らはとても怒っています。私たちのコンピューターも動かないので、彼らを助けられません。顧客に答えることができません。電話に出て、怒っている人たちに「わかりません」と言うのはとても大変です。ごめんなさいと言うのにとても疲れました。"
     },
     {
-      "name": "Person 4: Emily (Project Manager)",
-      "eng": "We must finish the new computer project tomorrow. My team worked for six months on it. Now, the files are gone. We have nothing to show the client. The client is coming to our office tomorrow morning for a big meeting. I cannot tell the client we lost their work. My team is very sad and worried about their jobs. We cannot finish the project today because we do not have the files.",
-      "jpn": "明日、新しいコンピューターのプロジェクトを終わらせなければなりません。私のチームはそれに6ヶ月間取り組みました。今、ファイルがありません。クライアントに見せるものがありません。クライアントは明日の朝、大きな会議のためにオフィスに来ます。彼らの仕事をなくしたとは言えません。チームはとても悲しんでいて、仕事の心配をしています。ファイルがないので、今日プロジェクトを終わらせることはできません。"
+"name": "Person 4: Emily (Project Manager)",
+      "eng": "We have a terrible problem because our client information was stolen. Someone took our clients' names, phone numbers, and credit card details. I am very worried and do not know what to do. Should I call the clients now and tell them the truth? Or should I wait until we find out who took the files? The clients will be very angry, and they might stop working with us. ",
+      "jpn": "顧客情報が盗まれてしまったため、大変な問題が起きています。誰かが顧客の名前、電話番号、クレジットカードの詳細を持ち去りました。私はとても心配で、何をすべきかわかりません。今すぐ顧客に電話して本当のことを伝えるべきでしょうか？それとも、誰がファイルを盗んだのかわかるまで待つべきでしょうか？顧客はとても怒るでしょうし、私たちとの取引をやめてしまうかもしれません。"
     }
         ],
         grammarPoints: [
