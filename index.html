@@ -686,20 +686,31 @@
             margin: 0;
         }
 
-        /* --- CHAPTER SUMMARY STYLES --- */
+        /* --- CHAPTER SUMMARY (4-PART DESIGN) STYLES --- */
         .summary-stat-bar {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 15px; margin-bottom: 25px;
+            display: grid; grid-template-columns: repeat(4, 1fr);
+            gap: 15px; margin-bottom: 35px;
         }
         .summary-stat-box {
-            background: white; border: 1px solid var(--border); border-radius: 10px;
-            padding: 15px; text-align: center; box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            background: white; border: 2px solid var(--border); border-radius: 12px;
+            padding: 18px 15px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            text-decoration: none; color: inherit; transition: all 0.2s ease; cursor: pointer;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+        }
+        .summary-stat-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(79, 70, 229, 0.12);
+            border-color: var(--primary-light);
+        }
+        .summary-stat-part {
+            font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+            padding: 2px 8px; border-radius: 999px; margin-bottom: 6px; color: white;
         }
         .summary-stat-num {
-            display: block; font-size: 1.8rem; font-weight: 900; color: var(--primary); line-height: 1.2;
+            display: block; font-size: 1.85rem; font-weight: 900; color: var(--primary); line-height: 1.2;
         }
         .summary-stat-label {
-            font-size: 0.85rem; font-weight: 700; color: var(--text-light); text-transform: uppercase;
+            font-size: 0.9rem; font-weight: 700; color: var(--text-dark); margin-top: 2px;
         }
         .vocab-filter-input {
             width: 100%; padding: 12px 15px; font-size: 1rem; border: 2px solid var(--border);
@@ -707,12 +718,287 @@
         }
         .vocab-filter-input:focus { border-color: var(--primary); }
 
+        .review-part-block {
+            margin-bottom: 45px;
+            scroll-margin-top: 24px;
+        }
+        .review-part-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 16px 24px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            color: white;
+            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+        }
+        .review-part-banner.part-1 { background: linear-gradient(135deg, #4f46e5, #6366f1); }
+        .review-part-banner.part-2 { background: linear-gradient(135deg, #059669, #10b981); }
+        .review-part-banner.part-3 { background: linear-gradient(135deg, #d97706, #f59e0b); }
+        .review-part-banner.part-4 { background: linear-gradient(135deg, #db2777, #ec4899); }
+
+        .review-part-title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .review-part-badge {
+            background: rgba(255, 255, 255, 0.22);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .review-part-heading {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: white;
+            border: none;
+            padding: 0;
+        }
+        .review-part-jpn {
+            font-size: 0.95rem;
+            font-weight: 600;
+            opacity: 0.92;
+        }
+
+        .collapse-toggle-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px 20px;
+            margin-top: 18px;
+        }
+
+        /* 3-Minute Timer Bar */
+        .vocab-timer-panel {
+            background: linear-gradient(135deg, #eff6ff, #eef2ff);
+            border: 2px solid #c7d2fe;
+            border-radius: 12px;
+            padding: 18px 22px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .timer-clock-box {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .timer-digits {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 2.3rem;
+            font-weight: 900;
+            color: var(--primary);
+            background: white;
+            padding: 6px 18px;
+            border-radius: 10px;
+            border: 2px solid var(--primary-light);
+            min-width: 135px;
+            text-align: center;
+            line-height: 1.2;
+        }
+        .timer-digits.warning {
+            color: #d97706;
+            border-color: var(--accent);
+            background: #fffbeb;
+        }
+        .timer-digits.finished {
+            color: var(--error);
+            border-color: var(--error);
+            background: #fef2f2;
+            animation: timerPulse 1s infinite;
+        }
+        @keyframes timerPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+        }
+        .sentence-counter-box {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            padding: 8px 14px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            font-weight: 700;
+        }
+
+        /* Millionaire Grammar Card */
+        .millionaire-card {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 60%, #312e81 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 28px;
+            border: 2px solid #6366f1;
+            box-shadow: 0 12px 28px rgba(30, 27, 75, 0.25);
+        }
+        .millionaire-roles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+            margin: 18px 0;
+        }
+        .millionaire-role-item {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            padding: 14px 16px;
+        }
+        .millionaire-launch-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(90deg, #f59e0b, #fbbf24);
+            color: #0f172a;
+            font-weight: 900;
+            font-size: 1.1rem;
+            padding: 14px 26px;
+            border-radius: 10px;
+            text-decoration: none;
+            box-shadow: 0 6px 18px rgba(245, 158, 11, 0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            margin-top: 8px;
+        }
+        .millionaire-launch-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(245, 158, 11, 0.55);
+        }
+
+        /* Wheel of Fortune Styles */
+        .wheel-game-grid {
+            display: grid;
+            grid-template-columns: minmax(300px, 460px) 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+        .wheel-stage {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #transition-wheel-canvas {
+            width: 100%;
+            max-width: 440px;
+            height: auto;
+            aspect-ratio: 1 / 1;
+            display: block;
+            border-radius: 50%;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+        }
+        .wheel-pointer {
+            position: absolute;
+            right: -12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 0;
+            height: 0;
+            border-top: 18px solid transparent;
+            border-bottom: 18px solid transparent;
+            border-right: 32px solid #ef4444;
+            filter: drop-shadow(-3px 2px 4px rgba(0,0,0,0.3));
+            z-index: 10;
+            pointer-events: none;
+        }
+        /* Pointer tip faces left into the right edge (angle = 0) of the wheel */
+        .wheel-pointer::after {
+            content: "";
+            position: absolute;
+            left: 32px;
+            top: -8px;
+            width: 16px;
+            height: 16px;
+            background: #ef4444;
+            border-radius: 50%;
+        }
+        .wheel-spin-btn {
+            background: linear-gradient(135deg, #f59e0b, #ea580c);
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 1.15rem;
+            font-weight: 800;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 6px 16px rgba(234, 88, 12, 0.3);
+            transition: all 0.2s ease;
+            width: 100%;
+            max-width: 320px;
+        }
+        .wheel-spin-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 22px rgba(234, 88, 12, 0.4);
+        }
+        .wheel-spin-btn:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+        }
+        .wheel-result-box {
+            background: #fffbeb;
+            border: 2px solid #fcd34d;
+            border-radius: 12px;
+            padding: 22px;
+            margin-top: 18px;
+        }
+
+        /* Speaking Functions Game Styles */
+        .speaking-q-card {
+            background: #fdf2f8;
+            border: 1px solid #fbcfe8;
+            border-left: 5px solid #ec4899;
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+            transition: all 0.2s ease;
+        }
+        .speaking-q-prompt {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin: 0 0 6px 0;
+        }
+        .speaking-q-input {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1.5px solid #f9a8d4;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            margin-top: 10px;
+            background: white;
+            outline: none;
+        }
+        .speaking-q-input:focus {
+            border-color: #db2777;
+        }
+
         /* --- SMARTPHONE / RESPONSIVE STYLES --- */
         @media (max-width: 1024px) {
             .layout-2col, .layout-3col, .transactional-3col, .opinion-layout { grid-template-columns: 1fr; }
             .layout-2col .section-card, .layout-3col .section-card, .transactional-3col .section-card, .opinion-layout .section-card { margin-bottom: 25px; }
             .slides-grid { grid-template-columns: 1fr; }
             .slide-card { aspect-ratio: auto; min-height: 300px; }
+            .summary-stat-bar { grid-template-columns: repeat(2, 1fr); }
+            .wheel-game-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 768px) {
@@ -763,6 +1049,7 @@
             .expressions-grid-2col { grid-template-columns: 1fr; }
             .casestudy-people { grid-template-columns: 1fr; }
             .casestudy-2col, .speakingtest-2col { grid-template-columns: 1fr; }
+            .summary-stat-bar { grid-template-columns: 1fr 1fr; }
             
             button.action-btn { 
                 width: 100%; 
@@ -800,6 +1087,10 @@
             .grammar-details {
                 padding: 15px;
             }
+            .vocab-timer-panel {
+                flex-direction: column;
+                align-items: stretch;
+            }
         }
 
         @media (max-width: 480px) {
@@ -811,6 +1102,7 @@
             .flashcard { font-size: 0.95rem; }
             .dialogue-line { font-size: 1rem; }
             .dialogue-trans { margin-left: 0; margin-top: 5px; }
+            .summary-stat-bar { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -1062,6 +1354,17 @@
         let currentMp3Audio = null;
         let displayCurriculum = [];
 
+        /* --- CHAPTER REVIEW INTERACTIVE STATE --- */
+        let currentSummaryPage = null;
+        let vocabTimerInterval = null;
+        let vocabTimeRemaining = 180;
+        let vocabSentenceCount = 0;
+
+        let wheelItems = [];
+        let wheelCurrentAngle = 0;
+        let wheelSpinning = false;
+        let wheelWinningIndex = -1;
+
         function getChapterBannerFilename(chapterStr) {
             const match = chapterStr ? chapterStr.match(/Chapter\s*(\d+)/i) : null;
             const chNum = match ? String(parseInt(match[1], 10)).padStart(2, '0') : '02';
@@ -1112,8 +1415,8 @@
                     chapterNum: chapterNum,
                     chapter: chapterName,
                     type: "chaptersummary",
-                    title: `${chapterName} - Chapter Summary`,
-                    goal: `Review all vocabulary (${allVocab.length} items), grammar points, transitional expressions, and speaking functions introduced in ${chapterName}. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(${chapterName}で導入されたすべての語彙、文法ポイント、トランジション表現、スピーキング機能を復習する。)</span>`,
+                    title: `${chapterName} - Chapter Review`,
+                    goal: `Review all 4 core skills from ${chapterName}: Vocabulary Items (${allVocab.length} words), Grammar Points, Transitional Expressions, and Speaking Functions. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(${chapterName}で導入された4つのコア要素「語彙アイテム」「文法ポイント」「トランジション表現」「スピーキング機能」をゲームと実践アクティビティで総復習する。)</span>`,
                     lastLessonId: lessons[lessons.length - 1].id,
                     summaryData: {
                         vocab: allVocab,
@@ -1181,6 +1484,13 @@
             }
         }
 
+        function scrollToReviewPart(partId) {
+            const el = document.getElementById(partId);
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
         function toggleElement(id) {
             const el = document.getElementById(id);
             if (el) {
@@ -1213,7 +1523,7 @@
             }
         }
 
-function toggleComplete(checkbox, elementId) {
+        function toggleComplete(checkbox, elementId) {
             const el = document.getElementById(elementId);
             const selectVal = document.getElementById("lessonSelect").value;
             const lesson = (selectVal !== "landing" && displayCurriculum.length > 0) ? displayCurriculum[parseInt(selectVal)] : null;
@@ -1325,7 +1635,7 @@ function toggleComplete(checkbox, elementId) {
         function exportLessonToAnki() {
             const val = document.getElementById("lessonSelect").value;
             if (val === "landing") {
-                alert("Please select a specific lesson or chapter summary from the dropdown to export its vocabulary.");
+                alert("Please select a specific lesson or chapter review from the dropdown to export its vocabulary.");
                 return;
             }
             const index = parseInt(val);
@@ -1424,6 +1734,541 @@ function toggleComplete(checkbox, elementId) {
             }
         }
 
+        /* =========================================================
+           CHAPTER REVIEW HELPERS: TIMER, WHEEL & SPEAKING GAME
+           ========================================================= */
+
+        function clearVocabTimer() {
+            if (vocabTimerInterval) {
+                clearInterval(vocabTimerInterval);
+                vocabTimerInterval = null;
+            }
+        }
+
+        function formatTimerClock(seconds) {
+            const mins = String(Math.floor(seconds / 60)).padStart(2, '0');
+            const secs = String(seconds % 60).padStart(2, '0');
+            return `${mins}:${secs}`;
+        }
+
+        function updateVocabTimerUI() {
+            const display = document.getElementById('vocab-timer-display');
+            const status = document.getElementById('vocab-timer-status');
+            if (!display) return;
+
+            display.textContent = formatTimerClock(vocabTimeRemaining);
+            display.classList.remove('warning', 'finished');
+
+            if (vocabTimeRemaining === 0) {
+                display.classList.add('finished');
+                if (status) status.innerHTML = `<span style="color: var(--error); font-weight: 800;">⏰ Time's up! Great job — check your sentence score!</span>`;
+            } else if (vocabTimeRemaining <= 30) {
+                display.classList.add('warning');
+                if (status) status.textContent = '⚡ Final 30 seconds!';
+            } else {
+                if (status) status.textContent = vocabTimerInterval ? '⏳ Timer running — make as many example sentences as you can!' : 'Ready for the 3-minute challenge';
+            }
+        }
+
+        function startVocabTimer() {
+            if (vocabTimerInterval) return;
+            if (vocabTimeRemaining <= 0) {
+                vocabTimeRemaining = 180;
+            }
+            updateVocabTimerUI();
+            vocabTimerInterval = setInterval(() => {
+                if (vocabTimeRemaining > 0) {
+                    vocabTimeRemaining--;
+                    updateVocabTimerUI();
+                }
+                if (vocabTimeRemaining <= 0) {
+                    clearVocabTimer();
+                    updateVocabTimerUI();
+                }
+            }, 1000);
+        }
+
+        function pauseVocabTimer() {
+            clearVocabTimer();
+            updateVocabTimerUI();
+        }
+
+        function resetVocabTimer() {
+            clearVocabTimer();
+            vocabTimeRemaining = 180;
+            updateVocabTimerUI();
+        }
+
+        function adjustSentenceCount(delta) {
+            vocabSentenceCount = Math.max(0, vocabSentenceCount + delta);
+            const el = document.getElementById('vocab-sentence-score');
+            if (el) el.textContent = vocabSentenceCount;
+        }
+
+        function buildVocabFlashcardsHtml(vocabArray) {
+            let shuffled = [...vocabArray].sort(() => 0.5 - Math.random()).slice(0, 49);
+            let html = '';
+            shuffled.forEach(wordObj => {
+                html += '<div class="flashcard flashcard-eng-first" onclick="flipCard(this)">';
+                html += '<div class="eng-side"><span>' + wordObj.eng + '</span>';
+                html += '<button class="audio-btn" onclick="event.stopPropagation(); playAudio(\'' + prepareAudioText(wordObj.eng) + '\')" style="padding:2px;">🔊</button>';
+                html += '</div>';
+                html += '<span class="jpn-side jpn-text" style="font-weight:bold;">' + wordObj.jpn + '</span>';
+                html += '</div>';
+            });
+            return html;
+        }
+
+        function reshuffleVocabGame() {
+            if (!currentSummaryPage) return;
+            const grid = document.getElementById('vocab-review-49-grid');
+            if (grid) {
+                grid.innerHTML = buildVocabFlashcardsHtml(currentSummaryPage.summaryData.vocab);
+            }
+        }
+
+        function buildTeacherActivitiesHtml(vocabArray, randomize = false) {
+            const keptActivities = [
+                { num: 1, title: "Sentence Clustering", desc: "Select 3 to 5 unrelated words from your 10-word block and combine them into a single, grammatically correct sentence or short business email." },
+                { num: 2, title: "Taboo (Definition Challenge)", desc: "The teacher points to a word. Explain the concept or give examples without using the actual word or its root until the teacher guesses it." },
+                { num: 3, title: "Scenario Roleplay", desc: "The teacher assigns a specific situation (e.g., resolving a client complaint). Have a back-and-forth conversation weaving the 10 words into the dialogue." },
+                { num: 4, title: "Yes, and... Storytelling", desc: "The teacher starts a story using the first word. Continue the narrative by adding a sentence using the second word, going back and forth." }
+            ];
+
+            const pool = randomize ? [...vocabArray].sort(() => 0.5 - Math.random()) : vocabArray;
+            let html = '';
+
+            keptActivities.forEach((act, idx) => {
+                const startIndex = idx * 10;
+                const wordChunk = pool.slice(startIndex, startIndex + 10);
+                const rangeLabel = randomize ? '10 Random Words' : `Words ${startIndex + 1}-${startIndex + wordChunk.length}`;
+
+                html += '<div style="background: #f8fafc; border: 1px solid var(--border); padding: 16px; border-radius: 10px; border-left: 4px solid var(--primary); display: flex; flex-direction: column;">';
+                html += '<h4 style="margin-top: 0; color: var(--primary); font-size: 1.05rem; margin-bottom: 8px;">Activity ' + act.num + ': ' + act.title + ' <span style="color: var(--text-light); font-size: 0.85rem;">(' + rangeLabel + ')</span></h4>';
+                html += '<p style="margin: 0 0 12px 0; font-size: 0.95rem; color: var(--text-dark);">' + act.desc + '</p>';
+
+                if (wordChunk.length > 0) {
+                    html += '<div style="display: flex; flex-direction: column; gap: 6px; margin-top: 4px; border-top: 1px dashed var(--border); padding-top: 12px;">';
+                    wordChunk.forEach(w => {
+                        const cleanWord = stripHtmlTags(w.eng).trim();
+                        const yarnUrl = 'https://yarn.co/yarn-find?text=' + encodeURIComponent(cleanWord);
+                        html += '<div style="background: white; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center;">';
+                        html += '<div class="vocab-text">';
+                        html += '<span class="vocab-eng" style="font-size: 0.95rem;"><a href="' + yarnUrl + '" target="_blank" rel="noopener noreferrer" title="Search video clips on Yarn">' + w.eng + '</a></span>';
+                        html += '<span class="vocab-jpn jpn-text" style="font-size: 0.8rem;">' + w.jpn + '</span>';
+                        html += '</div>';
+                        html += '<button class="audio-btn" onclick="playAudio(\'' + prepareAudioText(w.eng) + '\')" style="font-size: 1rem; padding: 4px;">🔊</button>';
+                        html += '</div>';
+                    });
+                    html += '</div>';
+                }
+                html += '</div>';
+            });
+
+            return html;
+        }
+
+        function shuffleTeacherActivityWords() {
+            if (!currentSummaryPage) return;
+            const grid = document.getElementById('teacher-activities-4-grid');
+            if (grid) {
+                grid.innerHTML = buildTeacherActivitiesHtml(currentSummaryPage.summaryData.vocab, true);
+            }
+        }
+
+        /* --- PART 3: WHEEL OF FORTUNE FOR TRANSITIONAL EXPRESSIONS --- */
+        const WHEEL_COLORS = [
+            '#4f46e5', '#f59e0b', '#10b981', '#ec4899',
+            '#0ea5e9', '#8b5cf6', '#ef4444', '#14b8a6',
+            '#f97316', '#6366f1'
+        ];
+
+        function initTransitionWheel(expressions) {
+            const seen = new Set();
+            wheelItems = [];
+            (expressions || []).forEach(exp => {
+                const clean = stripHtmlTags(exp.eng).trim();
+                const key = clean.toLowerCase();
+                if (clean && !seen.has(key) && wheelItems.length < 20) {
+                    seen.add(key);
+                    wheelItems.push({ ...exp, cleanEng: clean });
+                }
+            });
+
+            wheelCurrentAngle = 0;
+            wheelSpinning = false;
+            wheelWinningIndex = -1;
+            drawTransitionWheel();
+        }
+
+        function drawTransitionWheel() {
+            const canvas = document.getElementById('transition-wheel-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            const dpr = window.devicePixelRatio || 1;
+            const size = 440;
+
+            if (canvas.width !== size * dpr) {
+                canvas.width = size * dpr;
+                canvas.height = size * dpr;
+            }
+
+            ctx.save();
+            ctx.scale(dpr, dpr);
+            ctx.clearRect(0, 0, size, size);
+
+            const cx = size / 2;
+            const cy = size / 2;
+            const radius = size / 2 - 10;
+            const n = wheelItems.length;
+
+            if (n === 0) {
+                ctx.fillStyle = '#e2e8f0';
+                ctx.beginPath();
+                ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = '#475569';
+                ctx.font = 'bold 16px Inter, sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('No expressions available', cx, cy);
+                ctx.restore();
+                return;
+            }
+
+            const arc = (Math.PI * 2) / n;
+
+            for (let i = 0; i < n; i++) {
+                const startAngle = wheelCurrentAngle + i * arc;
+                const endAngle = startAngle + arc;
+
+                ctx.beginPath();
+                ctx.moveTo(cx, cy);
+                ctx.arc(cx, cy, radius, startAngle, endAngle);
+                ctx.closePath();
+
+                ctx.fillStyle = WHEEL_COLORS[i % WHEEL_COLORS.length];
+                ctx.fill();
+
+                ctx.lineWidth = (i === wheelWinningIndex && !wheelSpinning) ? 4 : 1.8;
+                ctx.strokeStyle = (i === wheelWinningIndex && !wheelSpinning) ? '#fef08a' : '#ffffff';
+                ctx.stroke();
+
+                // Draw radial label
+                ctx.save();
+                ctx.translate(cx, cy);
+                ctx.rotate(startAngle + arc / 2);
+                ctx.textAlign = 'right';
+                ctx.textBaseline = 'middle';
+                ctx.fillStyle = '#ffffff';
+                const fontSize = n > 15 ? 11.5 : (n > 10 ? 12.5 : 14);
+                ctx.font = `700 ${fontSize}px Inter, -apple-system, sans-serif`;
+
+                let label = wheelItems[i].cleanEng;
+                const maxLen = n > 14 ? 20 : 24;
+                if (label.length > maxLen) {
+                    label = label.substring(0, maxLen - 1) + '…';
+                }
+                ctx.shadowColor = 'rgba(0,0,0,0.35)';
+                ctx.shadowBlur = 2;
+                ctx.fillText(label, radius - 16, 0);
+                ctx.restore();
+            }
+
+            // Outer rim ring
+            ctx.beginPath();
+            ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+            ctx.lineWidth = 6;
+            ctx.strokeStyle = '#1e293b';
+            ctx.stroke();
+
+            // Center hub cap
+            ctx.beginPath();
+            ctx.arc(cx, cy, 28, 0, Math.PI * 2);
+            ctx.fillStyle = '#ffffff';
+            ctx.fill();
+            ctx.lineWidth = 5;
+            ctx.strokeStyle = '#1e293b';
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.arc(cx, cy, 10, 0, Math.PI * 2);
+            ctx.fillStyle = '#f59e0b';
+            ctx.fill();
+
+            ctx.restore();
+        }
+
+        function spinTransitionWheel() {
+            if (wheelSpinning || wheelItems.length === 0) return;
+
+            const spinBtn = document.getElementById('wheel-spin-btn');
+            const resultArea = document.getElementById('wheel-result-area');
+            if (spinBtn) spinBtn.disabled = true;
+            wheelSpinning = true;
+            wheelWinningIndex = -1;
+
+            if (resultArea) {
+                resultArea.innerHTML = '<p style="margin: 0; font-size: 1.05rem; font-weight: 700; color: #b45309;">🎡 Spinning...</p>';
+            }
+
+            const startAngle = wheelCurrentAngle;
+            // 5 to 7 full rotations + random offset over 2.5 seconds (within 2-3s requirement)
+            const totalRotation = (5 + Math.random() * 2) * Math.PI * 2 + Math.random() * Math.PI * 2;
+            const duration = 2500;
+            const startTime = performance.now();
+
+            function animateWheel(now) {
+                const elapsed = now - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                // Smooth cubic ease-out
+                const eased = 1 - Math.pow(1 - progress, 3);
+                wheelCurrentAngle = startAngle + totalRotation * eased;
+                drawTransitionWheel();
+
+                if (progress < 1) {
+                    requestAnimationFrame(animateWheel);
+                } else {
+                    wheelSpinning = false;
+                    if (spinBtn) spinBtn.disabled = false;
+
+                    // Pointer sits at right edge (angle = 0 radians)
+                    const twoPi = Math.PI * 2;
+                    const normAngle = ((wheelCurrentAngle % twoPi) + twoPi) % twoPi;
+                    const pointerAngleInWheel = (twoPi - normAngle) % twoPi;
+                    const arc = twoPi / wheelItems.length;
+                    wheelWinningIndex = Math.floor(pointerAngleInWheel / arc) % wheelItems.length;
+
+                    drawTransitionWheel();
+                    renderWheelWinner(wheelItems[wheelWinningIndex]);
+                }
+            }
+
+            requestAnimationFrame(animateWheel);
+        }
+
+        function renderWheelWinner(winner) {
+            const resultArea = document.getElementById('wheel-result-area');
+            if (!resultArea || !winner) return;
+
+            let html = '<div style="font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #b45309; margin-bottom: 4px;">🎯 Landed Expression</div>';
+            html += '<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">';
+            html += '<span style="font-size: 1.5rem; font-weight: 900; color: var(--text-dark);">' + winner.eng + '</span>';
+            html += '<button class="audio-btn" onclick="playAudio(\'' + prepareAudioText(winner.eng) + '\')" style="font-size: 1.3rem;">🔊</button>';
+            html += '</div>';
+            html += '<p style="margin: 10px 0 8px 0; font-weight: 700; color: var(--primary); font-size: 1rem;">👉 Task: Make an example sentence using "' + winner.cleanEng + '"!</p>';
+            html += '<p class="jpn-text" style="margin: 0 0 10px 0; font-size: 0.88rem; color: var(--text-light);">この表現を使って例文を1つ作ってみましょう！</p>';
+
+            html += '<button type="button" class="deck-btn" onclick="toggleElement(\'wheel-winner-hint\')" style="font-size: 0.85rem;">💡 Show Meaning & Sample Sentence</button>';
+            html += '<div id="wheel-winner-hint" style="display: none; margin-top: 12px; padding: 12px; background: white; border-radius: 8px; border: 1px dashed #f59e0b;">';
+            html += '<div style="font-weight: 700; font-size: 0.95rem; color: var(--text-dark);">Meaning: <span style="color: var(--primary);">' + (winner.jpn || '') + '</span></div>';
+            if (winner.exampleEng) {
+                html += '<div style="margin-top: 6px; font-size: 0.95rem; font-style: italic; color: var(--text-dark);">"' + winner.exampleEng + '"</div>';
+                if (winner.exampleJpn) {
+                    html += '<div class="jpn-text" style="margin-top: 3px; font-size: 0.85rem; color: var(--text-light);">' + winner.exampleJpn + '</div>';
+                }
+            }
+            html += '</div>';
+
+            resultArea.innerHTML = html;
+        }
+
+        /* --- PART 4: SPEAKING FUNCTIONS 5-QUESTION RESPONSE GAME --- */
+        const GERUND_TO_INFINITIVE = {
+            asking: 'ask', giving: 'give', saying: 'say', making: 'make', telling: 'tell',
+            checking: 'check', confirming: 'confirm', explaining: 'explain', describing: 'describe',
+            requesting: 'request', offering: 'offer', suggesting: 'suggest', apologizing: 'apologize',
+            thanking: 'thank', greeting: 'greet', starting: 'start', opening: 'open',
+            closing: 'close', ending: 'end', wrapping: 'wrap', following: 'follow',
+            responding: 'respond', replying: 'reply', agreeing: 'agree', disagreeing: 'disagree',
+            expressing: 'express', sharing: 'share', reporting: 'report', updating: 'update',
+            introducing: 'introduce', inviting: 'invite', declining: 'decline', accepting: 'accept',
+            refusing: 'refuse', proposing: 'propose', scheduling: 'schedule', rescheduling: 'reschedule',
+            arranging: 'arrange', clarifying: 'clarify', verifying: 'verify', notifying: 'notify',
+            talking: 'talk', discussing: 'discuss', showing: 'show', using: 'use',
+            taking: 'take', getting: 'get', setting: 'set', handling: 'handle',
+            resolving: 'resolve', fixing: 'fix', ordering: 'order', paying: 'pay',
+            buying: 'buy', booking: 'book', calling: 'call', leaving: 'leave',
+            joining: 'join', welcoming: 'welcome', congratulating: 'congratulate', reacting: 'react',
+            commenting: 'comment', recommending: 'recommend', advising: 'advise', warning: 'warn',
+            reminding: 'remind', promising: 'promise', stating: 'state', Politeness: null,
+            politely: 'politely', negotiating: 'negotiate', comparing: 'compare', choosing: 'choose',
+            deciding: 'decide', planning: 'plan', troubleshooting: 'troubleshoot', Escalating: 'escalate',
+            escalating: 'escalate', asking: 'ask', answering: 'answer', polite: null
+        };
+
+        const PRESERVE_CAPS = new Set(['IT', 'AI', 'API', 'UI', 'UX', 'QA', 'PR', 'PC', 'ID', 'OK', 'TV', 'URL', 'VPN', 'SQL', 'AWS', 'CSS', 'HTML', 'English', 'Japanese', 'Japan', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']);
+
+        function smartLowerPhrase(words) {
+            return words.map(w => {
+                const stripped = w.replace(/[^a-zA-Z-]/g, '');
+                if (PRESERVE_CAPS.has(stripped)) return w;
+                return w.toLowerCase();
+            }).join(' ');
+        }
+
+        function createSpeakingQuestionPrompt(funcItem) {
+            const rawCat = stripHtmlTags(funcItem.category || '').trim();
+            const jpnMatch = rawCat.match(/[（(\[]([^）)\]]+)[）)\]]/);
+            const catJpn = jpnMatch ? jpnMatch[1].trim() : '';
+
+            // Remove parenthetical/bracketed Japanese and leading numbers like "1. "
+            let cleanCat = rawCat
+                .replace(/\s*[（(\[][^）)\]]*[）)\]]\s*/g, ' ')
+                .replace(/^\d+[\.\)]\s*/, '')
+                .replace(/\s+/g, ' ')
+                .trim();
+
+            if (!cleanCat) {
+                return {
+                    promptEng: 'You are in a workplace conversation from "' + funcItem.sourceLesson + '", what should you say?',
+                    promptJpn: catJpn ? `「${catJpn}」の場面で、英語で何と言えばよいでしょうか？` : 'この場面で英語で何と言えばよいでしょうか？'
+                };
+            }
+
+            if (/^how to\s+/i.test(cleanCat)) {
+                const rest = cleanCat.replace(/^how to\s+/i, '');
+                return {
+                    promptEng: `You want to ${rest}, what should you say?`,
+                    promptJpn: catJpn ? `「${catJpn}」をしたい時、何と言えばよいでしょうか？` : `この場面（${cleanCat}）で、何と言えばよいでしょうか？`
+                };
+            }
+
+            const words = cleanCat.split(' ');
+            const firstLower = words[0].toLowerCase().replace(/[^a-z]/g, '');
+
+            // Handle "Politely asking..." -> "politely ask..."
+            if (firstLower === 'politely' && words.length > 1) {
+                const secondLower = words[1].toLowerCase().replace(/[^a-z]/g, '');
+                if (GERUND_TO_INFINITIVE[secondLower]) {
+                    const tail = smartLowerPhrase(words.slice(2));
+                    const action = `politely ${GERUND_TO_INFINITIVE[secondLower]}${tail ? ' ' + tail : ''}`;
+                    return {
+                        promptEng: `You want to ${action}, what should you say?`,
+                        promptJpn: catJpn ? `「${catJpn}」をしたい時、何と言えばよいでしょうか？` : `「${cleanCat}」の場面で、何と言えばよいでしょうか？`
+                    };
+                }
+            }
+
+            // Convert leading gerund (and optional paired gerund e.g. "Greeting and Starting")
+            if (GERUND_TO_INFINITIVE[firstLower]) {
+                const base1 = GERUND_TO_INFINITIVE[firstLower];
+                let restWords = words.slice(1);
+                if (restWords.length >= 2 && /^(and|&|\/|or)$/i.test(restWords[0])) {
+                    const secondCand = restWords[1].toLowerCase().replace(/[^a-z]/g, '');
+                    if (GERUND_TO_INFINITIVE[secondCand]) {
+                        const connector = restWords[0] === '&' ? 'and' : restWords[0].toLowerCase();
+                        restWords = [connector, GERUND_TO_INFINITIVE[secondCand], ...restWords.slice(2)];
+                    }
+                }
+                const tail = smartLowerPhrase(restWords);
+                const action = `${base1}${tail ? ' ' + tail : ''}`;
+                return {
+                    promptEng: `You want to ${action}, what should you say?`,
+                    promptJpn: catJpn ? `「${catJpn}」を伝えたい時、何と言えばよいでしょうか？` : `「${cleanCat}」の場面で、何と言えばよいでしょうか？`
+                };
+            }
+
+            // Noun-phrase fallbacks
+            const lowerAll = cleanCat.toLowerCase();
+            let nounAction = '';
+            if (lowerAll.includes('greeting')) nounAction = 'greet someone politely';
+            else if (lowerAll.includes('small talk')) nounAction = 'make friendly small talk';
+            else if (lowerAll.includes('request')) nounAction = 'make a polite request';
+            else if (lowerAll.includes('apolog')) nounAction = 'apologize politely';
+            else if (lowerAll.includes('suggest')) nounAction = 'make a suggestion';
+            else if (lowerAll.includes('clarif')) nounAction = 'ask for clarification';
+            else if (lowerAll.includes('disagree')) nounAction = 'politely disagree';
+            else if (lowerAll.includes('agree')) nounAction = 'show that you agree';
+            else if (lowerAll.includes('confirm')) nounAction = 'confirm the details';
+            else if (lowerAll.includes('clos') || lowerAll.includes('sign-off')) nounAction = 'wrap up and end the conversation';
+
+            if (nounAction) {
+                return {
+                    promptEng: `You want to ${nounAction} (${cleanCat}), what should you say?`,
+                    promptJpn: catJpn ? `「${catJpn}」の場面で、何と言えばよいでしょうか？` : `「${cleanCat}」の場面で、何と言えばよいでしょうか？`
+                };
+            }
+
+            return {
+                promptEng: `Situation: "${cleanCat}" — You want to handle this part of the conversation, what should you say?`,
+                promptJpn: catJpn ? `「${catJpn}」の場面で、何と言えばよいでしょうか？` : `「${cleanCat}」の場面で、何と言えばよいでしょうか？`
+            };
+        }
+
+        function buildSpeakingFunctionsGameHtml(speakingFunctions) {
+            if (!speakingFunctions || speakingFunctions.length === 0) {
+                return '<p style="color: var(--text-light);">No speaking functions recorded for this chapter.</p>';
+            }
+
+            // Build candidate pool from speaking function groups; if fewer than 5 groups, expand individual options
+            let pool = [...speakingFunctions].sort(() => 0.5 - Math.random());
+            let selected = pool.slice(0, 5);
+
+            if (selected.length < 5) {
+                const extraPool = [];
+                speakingFunctions.forEach(fn => {
+                    (fn.options || []).forEach(opt => {
+                        const optEng = typeof opt === 'string' ? opt : opt.eng;
+                        const optJpn = typeof opt === 'object' ? (opt.jpn || '') : '';
+                        if (optJpn) {
+                            extraPool.push({
+                                isSingleOption: true,
+                                promptEng: `How would you express this in English: "${optJpn}" — what should you say?`,
+                                promptJpn: `「${optJpn}」と伝えたい時、英語で何と言えばよいでしょうか？`,
+                                sourceLesson: fn.sourceLesson,
+                                options: [opt]
+                            });
+                        }
+                    });
+                });
+                const shuffledExtras = extraPool.sort(() => 0.5 - Math.random());
+                while (selected.length < 5 && shuffledExtras.length > 0) {
+                    selected.push(shuffledExtras.shift());
+                }
+            }
+
+            let html = '';
+            selected.forEach((item, idx) => {
+                const qInfo = item.isSingleOption
+                    ? { promptEng: item.promptEng, promptJpn: item.promptJpn }
+                    : createSpeakingQuestionPrompt(item);
+                const ansId = `speaking-game-ans-${idx}`;
+
+                html += '<div class="speaking-q-card">';
+                html += '<div style="font-size: 0.78rem; font-weight: 800; color: #be185d; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">Question ' + (idx + 1) + ' of ' + selected.length + ' • ' + item.sourceLesson + '</div>';
+                html += '<p class="speaking-q-prompt">' + qInfo.promptEng + '</p>';
+                html += '<p class="jpn-text" style="margin: 0 0 8px 0; font-size: 0.88rem; color: var(--text-light);">' + qInfo.promptJpn + '</p>';
+                html += '<input type="text" class="speaking-q-input" placeholder="Type or say your response aloud...">';
+
+                html += '<div style="margin-top: 12px;">';
+                html += '<button type="button" class="deck-btn" onclick="toggleElement(\'' + ansId + '\')" style="font-size: 0.85rem; border-color: #f472b6; color: #be185d;">💡 Show Sample Responses</button>';
+                html += '<div id="' + ansId + '" style="display: none; margin-top: 10px; background: white; border-radius: 8px; padding: 12px 15px; border: 1px solid #fbcfe8;">';
+                html += '<div style="font-size: 0.8rem; font-weight: 700; color: var(--text-light); margin-bottom: 6px;">Sample Chapter Expressions:</div>';
+                html += '<ul class="expression-list">';
+                (item.options || []).forEach(opt => {
+                    const optEng = typeof opt === 'string' ? opt : opt.eng;
+                    const optJpn = typeof opt === 'object' ? opt.jpn : '';
+                    html += '<li>';
+                    html += '<div><span style="display:block; color: var(--text-dark); font-weight: 600;">' + optEng + '</span>';
+                    if (optJpn) html += '<span class="jpn-text" style="display:block; font-size:0.85rem; color:var(--text-light); font-weight:normal;">' + optJpn + '</span>';
+                    html += '</div>';
+                    html += '<button class="audio-btn" onclick="playAudio(\'' + prepareAudioText(optEng) + '\')" style="padding:2px; font-size:0.95rem;">🔊</button>';
+                    html += '</li>';
+                });
+                html += '</ul></div></div></div>';
+            });
+
+            return html;
+        }
+
+        function refreshSpeakingQuestionsGame() {
+            if (!currentSummaryPage) return;
+            const container = document.getElementById('speaking-functions-game-list');
+            if (container) {
+                container.innerHTML = buildSpeakingFunctionsGameHtml(currentSummaryPage.summaryData.speakingFunctions);
+            }
+        }
+
         function initApp() {
             if (typeof a2Curriculum === 'undefined') {
                 document.getElementById("lessonContent").innerHTML = "<p style='color:red;'>Error: curriculum.js not found or a2Curriculum is missing.</p>";
@@ -1504,27 +2349,167 @@ function toggleComplete(checkbox, elementId) {
         }
 
         function renderChapterSummary(summaryPage, pageIndex, currArray) {
+            clearVocabTimer();
+            vocabTimeRemaining = 180;
+            vocabSentenceCount = 0;
+            currentSummaryPage = summaryPage;
+
             const container = document.getElementById("lessonContent");
             const data = summaryPage.summaryData;
+            const chNum = summaryPage.chapterNum;
 
             let html = '<div class="chapter-label">' + summaryPage.chapter + '</div>';
             html += '<h2>📘 ' + summaryPage.title + '</h2>';
             html += '<div class="goal-overview"><p><strong>Unit Review (ユニット総復習):</strong> ' + summaryPage.goal + '</p></div>';
 
-            // Summary Metrics Bar
+            // 4-Part Quick-Jump Navigation Bar
             html += '<div class="summary-stat-bar">';
-            html += '<div class="summary-stat-box"><span class="summary-stat-num">' + data.vocab.length + '</span><span class="summary-stat-label">Vocabulary Items</span></div>';
-            html += '<div class="summary-stat-box"><span class="summary-stat-num">' + data.grammarPoints.length + '</span><span class="summary-stat-label">Grammar Points</span></div>';
-            html += '<div class="summary-stat-box"><span class="summary-stat-num">' + data.transitionalExpressions.length + '</span><span class="summary-stat-label">Transitional Expressions</span></div>';
-            html += '<div class="summary-stat-box"><span class="summary-stat-num">' + data.speakingFunctions.length + '</span><span class="summary-stat-label">Speaking Function Groups</span></div>';
+            html += '<div class="summary-stat-box" onclick="scrollToReviewPart(\'review-part-1\')">';
+            html += '<span class="summary-stat-part" style="background:#4f46e5;">Part 1</span>';
+            html += '<span class="summary-stat-num">' + data.vocab.length + '</span>';
+            html += '<span class="summary-stat-label">Vocabulary Items</span>';
             html += '</div>';
 
-            // 1. Grammar Points & 2. Transitional Expressions & 3. Speaking Functions
-            html += '<div class="layout-2col">';
-            
-            // Grammar Points Card
+            html += '<div class="summary-stat-box" onclick="scrollToReviewPart(\'review-part-2\')">';
+            html += '<span class="summary-stat-part" style="background:#059669;">Part 2</span>';
+            html += '<span class="summary-stat-num" style="color:#059669;">' + data.grammarPoints.length + '</span>';
+            html += '<span class="summary-stat-label">Grammar Points</span>';
+            html += '</div>';
+
+            html += '<div class="summary-stat-box" onclick="scrollToReviewPart(\'review-part-3\')">';
+            html += '<span class="summary-stat-part" style="background:#d97706;">Part 3</span>';
+            html += '<span class="summary-stat-num" style="color:#d97706;">' + data.transitionalExpressions.length + '</span>';
+            html += '<span class="summary-stat-label">Transitional Expressions</span>';
+            html += '</div>';
+
+            html += '<div class="summary-stat-box" onclick="scrollToReviewPart(\'review-part-4\')">';
+            html += '<span class="summary-stat-part" style="background:#db2777;">Part 4</span>';
+            html += '<span class="summary-stat-num" style="color:#db2777;">' + data.speakingFunctions.length + '</span>';
+            html += '<span class="summary-stat-label">Speaking Functions</span>';
+            html += '</div>';
+            html += '</div>';
+
+            /* =========================================================
+               PART 1: VOCABULARY ITEMS
+               ========================================================= */
+            html += '<section id="review-part-1" class="review-part-block">';
+            html += '<div class="review-part-banner part-1">';
+            html += '<div class="review-part-title-wrap">';
+            html += '<span class="review-part-badge">Part 1</span>';
+            html += '<h3 class="review-part-heading">Vocabulary Items</h3>';
+            html += '<span class="review-part-jpn jpn-text">（語彙アイテム）</span>';
+            html += '</div></div>';
+
+            // 1A. Vocabulary Review Game (49 Random Words + 3-Minute Timer)
             html += '<div class="section-card">';
-            html += '<h3>1. Grammar Points Introduced (導入された文法ポイント)</h3>';
+            html += '<div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px; margin-bottom:10px;">';
+            html += '<div>';
+            html += '<h3 style="margin:0;">⏱️ Vocabulary Review Game (English First — 49 Words)</h3>';
+            html += '<p style="margin:8px 0 4px 0; font-size:1.05rem; font-weight:700; color:var(--primary);">Instructions: See how many example sentences you can make in 3 minutes!</p>';
+            html += '<p class="jpn-text" style="color:var(--text-light); margin:0; font-size:0.92rem;">3分間でいくつ例文を作れるかチャレンジしましょう！カードをクリックすると日本語の意味を確認できます。</p>';
+            html += '</div>';
+            html += '<button type="button" class="deck-btn" onclick="reshuffleVocabGame()">🔀 New 49 Words</button>';
+            html += '</div>';
+
+            // 3-Minute Timer Controls
+            html += '<div class="vocab-timer-panel">';
+            html += '<div class="timer-clock-box">';
+            html += '<div id="vocab-timer-display" class="timer-digits">03:00</div>';
+            html += '<div>';
+            html += '<div style="display:flex; gap:8px; flex-wrap:wrap;">';
+            html += '<button type="button" class="deck-btn primary" onclick="startVocabTimer()">▶️ Start</button>';
+            html += '<button type="button" class="deck-btn" onclick="pauseVocabTimer()">⏸️ Pause</button>';
+            html += '<button type="button" class="deck-btn" onclick="resetVocabTimer()">🔄 Reset</button>';
+            html += '</div>';
+            html += '<div id="vocab-timer-status" style="font-size:0.85rem; color:var(--text-light); margin-top:6px;">Ready for the 3-minute challenge</div>';
+            html += '</div></div>';
+
+            html += '<div class="sentence-counter-box">';
+            html += '<span style="font-size:0.9rem; color:var(--text-light);">Sentences Made:</span>';
+            html += '<button type="button" class="deck-btn" style="padding:4px 10px;" onclick="adjustSentenceCount(-1)">−</button>';
+            html += '<span id="vocab-sentence-score" style="font-size:1.35rem; font-weight:900; color:var(--primary); min-width:28px; text-align:center;">0</span>';
+            html += '<button type="button" class="deck-btn primary" style="padding:4px 10px;" onclick="adjustSentenceCount(1)">+1</button>';
+            html += '</div></div>';
+
+            html += '<div class="vocab-grid" id="vocab-review-49-grid">';
+            html += buildVocabFlashcardsHtml(data.vocab);
+            html += '</div></div>';
+
+            // 1B. Teacher Review Activities (Only Activities 1, 2, 5, and 8)
+            html += '<div class="section-card">';
+            html += '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:8px;">';
+            html += '<h3 style="margin:0;">👩‍🏫 Teacher Review Activities</h3>';
+            html += '<button type="button" class="deck-btn" onclick="shuffleTeacherActivityWords()">🔀 Shuffle Activity Words</button>';
+            html += '</div>';
+            html += '<p class="jpn-text" style="color:var(--text-light); margin-top:0;">Use these 4 activities with your teacher to practice the chapter vocabulary in context.</p>';
+            html += '<div id="teacher-activities-4-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; width: 100%; margin-top: 15px;">';
+            html += buildTeacherActivitiesHtml(data.vocab, false);
+            html += '</div></div>';
+
+            // 1C. Complete Chapter Vocabulary (Hidden by default)
+            html += '<div class="section-card" style="padding: 18px 26px;">';
+            html += '<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">';
+            html += '<h3 style="margin: 0; font-size: 1.15rem;">📚 Complete Chapter Vocabulary (' + data.vocab.length + ' Words / Phrases)</h3>';
+            html += '<button class="action-btn" style="margin: 0; background: var(--primary-light); font-size: 0.9rem; padding: 8px 16px;" onclick="toggleElement(\'summary-vocab-collapse\')">👁️ Show / Hide Full List</button>';
+            html += '</div>';
+            html += '<div id="summary-vocab-collapse" style="display: none; margin-top: 20px;">';
+            html += '<p class="jpn-text" style="color:var(--text-light); margin-top:0;">All target and homework vocabulary introduced across ' + summaryPage.chapter + '.</p>';
+            html += '<input type="text" class="vocab-filter-input" placeholder="🔍 Search chapter vocabulary (English or Japanese)..." oninput="filterSummaryVocab(this.value)">';
+            html += '<div class="vocab-grid" id="summary-vocab-grid">';
+            data.vocab.forEach(wordObj => {
+                html += renderVocabItem(wordObj);
+            });
+            html += '</div></div></div>';
+            html += '</section>';
+
+            /* =========================================================
+               PART 2: GRAMMAR POINTS
+               ========================================================= */
+            html += '<section id="review-part-2" class="review-part-block">';
+            html += '<div class="review-part-banner part-2">';
+            html += '<div class="review-part-title-wrap">';
+            html += '<span class="review-part-badge">Part 2</span>';
+            html += '<h3 class="review-part-heading">Grammar Points</h3>';
+            html += '<span class="review-part-jpn jpn-text">（文法ポイント）</span>';
+            html += '</div></div>';
+
+            html += '<div class="section-card">';
+            html += '<div class="millionaire-card">';
+            html += '<div style="font-size:0.85rem; font-weight:800; letter-spacing:0.1em; color:#fbbf24; text-transform:uppercase; margin-bottom:6px;">🏆 Grammar Quiz Show Review</div>';
+            html += '<h3 style="color:white; border:none; padding:0; margin:0 0 10px 0; font-size:1.55rem;">Review Unit Grammar with the Millionaire Game!</h3>';
+            html += '<p style="margin:0 0 8px 0; font-size:1.05rem; color:#e2e8f0;">Use the interactive game below to review the grammar points from this unit.</p>';
+            html += '<p class="jpn-text" style="margin:0 0 16px 0; font-size:0.92rem; color:#cbd5e1;">以下のゲームを使って、このユニットで学んだ文法を復習しましょう。</p>';
+
+            html += '<div class="millionaire-roles">';
+            html += '<div class="millionaire-role-item">';
+            html += '<div style="font-size:0.8rem; color:#fbbf24; font-weight:800; text-transform:uppercase;">🎙️ Host Role</div>';
+            html += '<div style="font-size:1.05rem; font-weight:700; margin-top:4px;">The Teacher is the Host</div>';
+            html += '<div class="jpn-text" style="font-size:0.85rem; color:#cbd5e1; margin-top:2px;">講師が司会者（ホスト）になります</div>';
+            html += '</div>';
+
+            html += '<div class="millionaire-role-item">';
+            html += '<div style="font-size:0.8rem; color:#34d399; font-weight:800; text-transform:uppercase;">🙋 Contestant Role</div>';
+            html += '<div style="font-size:1.05rem; font-weight:700; margin-top:4px;">The Student is the Contestant</div>';
+            html += '<div class="jpn-text" style="font-size:0.85rem; color:#cbd5e1; margin-top:2px;">受講生が挑戦者（回答者）になります</div>';
+            html += '</div>';
+
+            html += '<div class="millionaire-role-item">';
+            html += '<div style="font-size:0.8rem; color:#93c5fd; font-weight:800; text-transform:uppercase;">⚙️ Game Setup</div>';
+            html += '<div style="font-size:1.05rem; font-weight:700; margin-top:4px;">Choose <span style="color:#fbbf24;">CEFR A2</span> &rarr; Chapter <span style="color:#fbbf24;">' + chNum + '</span></div>';
+            html += '<div class="jpn-text" style="font-size:0.85rem; color:#cbd5e1; margin-top:2px;">「CEFR A2」を選択 &rarr; 対応するチャプター（' + chNum + '）を選択</div>';
+            html += '</div>';
+            html += '</div>';
+
+            html += '<a href="https://n2-millionaire.ai.studio/" target="_blank" rel="noopener noreferrer" class="millionaire-launch-btn">🎮 Open Grammar Millionaire Game &rarr;</a>';
+            html += '</div>';
+
+            // Hidden Grammar Reference List
+            html += '<div class="collapse-toggle-bar">';
+            html += '<span style="font-weight:700; color:var(--text-dark);">📖 Chapter Grammar Reference (' + data.grammarPoints.length + ' Grammar Points)</span>';
+            html += '<button class="action-btn" style="margin:0; background:#059669; font-size:0.9rem; padding:8px 16px;" onclick="toggleElement(\'summary-grammar-collapse\')">👁️ Show / Hide Grammar List</button>';
+            html += '</div>';
+
+            html += '<div id="summary-grammar-collapse" style="display: none; margin-top: 18px;">';
             if (data.grammarPoints.length > 0) {
                 data.grammarPoints.forEach((g, idx) => {
                     const detailId = `sum-gram-${summaryPage.chapterNum}-${idx}`;
@@ -1548,14 +2533,45 @@ function toggleComplete(checkbox, elementId) {
             } else {
                 html += '<p style="color: var(--text-light);">No grammar points recorded for this chapter.</p>';
             }
+            html += '</div></div>';
+            html += '</section>';
+
+            /* =========================================================
+               PART 3: TRANSITIONAL EXPRESSIONS (WHEEL OF FORTUNE)
+               ========================================================= */
+            html += '<section id="review-part-3" class="review-part-block">';
+            html += '<div class="review-part-banner part-3">';
+            html += '<div class="review-part-title-wrap">';
+            html += '<span class="review-part-badge">Part 3</span>';
+            html += '<h3 class="review-part-heading">Transitional Expressions</h3>';
+            html += '<span class="review-part-jpn jpn-text">（トランジション表現）</span>';
+            html += '</div></div>';
+
+            html += '<div class="section-card">';
+            html += '<h3 style="margin-top:0;">🎡 Expression Wheel Challenge</h3>';
+            html += '<p style="margin-top:0; font-size:1.05rem; color:var(--text-dark);">Spin the wheel! Whichever transitional expression lands on the red pointer, make an original example sentence with it.</p>';
+            html += '<p class="jpn-text" style="margin-top:-8px; margin-bottom:22px; font-size:0.92rem; color:var(--text-light);">ルーレットを回しましょう！赤いポインターが止まったトランジション表現を使って、オリジナルの例文を作ってください。</p>';
+
+            html += '<div class="wheel-game-grid">';
+            html += '<div class="wheel-stage">';
+            html += '<canvas id="transition-wheel-canvas" width="440" height="440"></canvas>';
+            html += '<div class="wheel-pointer" title="Winning Slice Pointer"></div>';
             html += '</div>';
 
-            // Transitional Expressions & Speaking Functions Column
-            html += '<div style="display: flex; flex-direction: column; gap: 25px;">';
-            
-            // Transitional Expressions Card
-            html += '<div class="section-card" style="margin-bottom: 0;">';
-            html += '<h3>2. Transitional Expressions (トランジション表現)</h3>';
+            html += '<div>';
+            html += '<button type="button" id="wheel-spin-btn" class="wheel-spin-btn" onclick="spinTransitionWheel()">🎡 SPIN THE WHEEL!</button>';
+            html += '<div id="wheel-result-area" class="wheel-result-box">';
+            html += '<p style="margin:0; font-size:1.05rem; color:#92400e; font-weight:600;">Click <strong>SPIN THE WHEEL!</strong> to pick a transitional expression from this chapter (up to 20 expressions on the wheel).</p>';
+            html += '<p class="jpn-text" style="margin:6px 0 0 0; font-size:0.88rem; color:#b45309;">ボタンを押してルーレットをスタート！（最大20個の表現がセットされています）</p>';
+            html += '</div></div></div>';
+
+            // Hidden Transitional Expressions Reference List
+            html += '<div class="collapse-toggle-bar">';
+            html += '<span style="font-weight:700; color:var(--text-dark);">📋 All Transitional Expressions (' + data.transitionalExpressions.length + ' Items)</span>';
+            html += '<button class="action-btn" style="margin:0; background:#d97706; font-size:0.9rem; padding:8px 16px;" onclick="toggleElement(\'summary-transitional-collapse\')">👁️ Show / Hide Full List</button>';
+            html += '</div>';
+
+            html += '<div id="summary-transitional-collapse" style="display:none; margin-top:16px;">';
             if (data.transitionalExpressions.length > 0) {
                 html += '<ul style="list-style: none; padding-left: 0; margin: 0;">';
                 data.transitionalExpressions.forEach(exp => {
@@ -1573,11 +2589,41 @@ function toggleComplete(checkbox, elementId) {
             } else {
                 html += '<p style="color: var(--text-light);">No transitional expressions recorded for this chapter.</p>';
             }
+            html += '</div></div>';
+            html += '</section>';
+
+            /* =========================================================
+               PART 4: SPEAKING FUNCTIONS (5-QUESTION GAME)
+               ========================================================= */
+            html += '<section id="review-part-4" class="review-part-block">';
+            html += '<div class="review-part-banner part-4">';
+            html += '<div class="review-part-title-wrap">';
+            html += '<span class="review-part-badge">Part 4</span>';
+            html += '<h3 class="review-part-heading">Speaking Functions</h3>';
+            html += '<span class="review-part-jpn jpn-text">（スピーキング機能）</span>';
+            html += '</div></div>';
+
+            html += '<div class="section-card">';
+            html += '<div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px; margin-bottom:14px;">';
+            html += '<div>';
+            html += '<h3 style="margin:0;">💬 Situation Response Challenge (5 Questions)</h3>';
+            html += '<p style="margin:8px 0 4px 0; font-size:1.02rem; color:var(--text-dark);">Read each situation prompt below and come up with an appropriate English response!</p>';
+            html += '<p class="jpn-text" style="margin:0; font-size:0.9rem; color:var(--text-light);">それぞれのシチュエーションを読み、適切な英語の返答・フレーズを考えて発話しましょう！</p>';
+            html += '</div>';
+            html += '<button type="button" class="deck-btn" onclick="refreshSpeakingQuestionsGame()">🔄 New 5 Questions</button>';
             html += '</div>';
 
-            // Speaking Functions Card
-            html += '<div class="section-card" style="margin-bottom: 0;">';
-            html += '<h3>3. Speaking Functions (スピーキング機能)</h3>';
+            html += '<div id="speaking-functions-game-list">';
+            html += buildSpeakingFunctionsGameHtml(data.speakingFunctions);
+            html += '</div>';
+
+            // Hidden Speaking Functions Reference List
+            html += '<div class="collapse-toggle-bar">';
+            html += '<span style="font-weight:700; color:var(--text-dark);">🗣️ All Speaking Functions (' + data.speakingFunctions.length + ' Function Groups)</span>';
+            html += '<button class="action-btn" style="margin:0; background:#db2777; font-size:0.9rem; padding:8px 16px;" onclick="toggleElement(\'summary-speaking-collapse\')">👁️ Show / Hide Speaking Functions List</button>';
+            html += '</div>';
+
+            html += '<div id="summary-speaking-collapse" style="display:none; margin-top:18px;">';
             if (data.speakingFunctions.length > 0) {
                 data.speakingFunctions.forEach(func => {
                     html += '<div class="expression-category" style="margin-bottom: 15px;">';
@@ -1599,92 +2645,8 @@ function toggleComplete(checkbox, elementId) {
             } else {
                 html += '<p style="color: var(--text-light);">No speaking functions recorded for this chapter.</p>';
             }
-            html += '</div>';
-
-            html += '</div></div>'; // End layout-2col
-
-            // 4. Complete Chapter Vocabulary List - Hidden by default to save space
-            html += '<div class="section-card" style="padding: 18px 30px;">';
-            html += '<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">';
-            html += '<h3 style="margin: 0;">4. Complete Chapter Vocabulary (' + data.vocab.length + ' Words / Phrases)</h3>';
-            html += '<button class="action-btn" style="margin: 0; background: var(--primary-light); font-size: 0.9rem; padding: 8px 16px;" onclick="toggleElement(\'summary-vocab-collapse\')">👁️ Show / Hide Full List</button>';
-            html += '</div>';
-            html += '<div id="summary-vocab-collapse" style="display: none; margin-top: 20px;">';
-            html += '<p class="jpn-text" style="color:var(--text-light); margin-top:0;">All target and homework vocabulary introduced across ' + summaryPage.chapter + '.</p>';
-            html += '<input type="text" class="vocab-filter-input" placeholder="🔍 Search chapter vocabulary (English or Japanese)..." oninput="filterSummaryVocab(this.value)">';
-            html += '<div class="vocab-grid" id="summary-vocab-grid">';
-            data.vocab.forEach(wordObj => {
-                html += renderVocabItem(wordObj);
-            });
-            html += '</div></div></div>';
-
-            // 5. Vocabulary Review Game (32 Random Words)
-            html += '<div class="section-card">';
-            html += '<h3>5. Vocabulary Review Game (English First)</h3>';
-            html += '<p class="jpn-text" style="color:var(--text-light); margin-top:0;">Test yourself with 32 random words from this chapter. Click to reveal the Japanese meaning.</p>';
-            html += '<div class="vocab-grid">';
-            let shuffledVocab = [...data.vocab].sort(() => 0.5 - Math.random()).slice(0, 32);
-            shuffledVocab.forEach(wordObj => {
-                html += '<div class="flashcard flashcard-eng-first" onclick="flipCard(this)">';
-                html += '<div class="eng-side"><span>' + wordObj.eng + '</span>';
-                html += '<button class="audio-btn" onclick="event.stopPropagation(); playAudio(\'' + prepareAudioText(wordObj.eng) + '\')" style="padding:2px;">🔊</button>';
-                html += '</div>';
-                html += '<span class="jpn-side jpn-text" style="font-weight:bold;">' + wordObj.jpn + '</span>';
-                html += '</div>';
-            });
             html += '</div></div>';
-
-            // 6. Teacher Review Activities (21 blocks for up to 210 words)
-            html += '<div class="section-card">';
-            html += '<h3>6. Teacher Review Activities</h3>';
-            html += '<p class="jpn-text" style="color:var(--text-light); margin-top:0;">Use these 21 activities with your teacher to practice the vocabulary above (10 words per activity).</p>';
-
-            const activities = [
-                { title: "Sentence Clustering", desc: "Select 3 to 5 unrelated words from your 10-word block and combine them into a single, grammatically correct sentence or short business email." },
-                { title: "Taboo (Definition Challenge)", desc: "The teacher points to a word. Explain the concept or give examples without using the actual word or its root until the teacher guesses it." },
-                { title: "The Elevator Pitch", desc: "You have two minutes to prepare a short pitch for a fake product or project, utilizing all 10 words in your presentation." },
-                { title: "Rapid-Fire Synonyms & Antonyms", desc: "The teacher says a word from the block. Immediately respond with a valid synonym, an antonym, or a common collocation." },
-                { title: "Scenario Roleplay", desc: "The teacher assigns a specific situation (e.g., resolving a client complaint). Have a back-and-forth conversation weaving the 10 words into the dialogue." },
-                { title: "Categorization & Justification", desc: "Group the 10 words into categories of your choosing (e.g., positive/negative) and explain your rationale to the teacher." },
-                { title: "Spot the Error", desc: "The teacher creates sentences using the words but intentionally uses 3 or 4 incorrectly. Stop the teacher, identify the error, and explain the correct usage." },
-                { title: "Yes, and... Storytelling", desc: "The teacher starts a story using the first word. Continue the narrative by adding a sentence using the second word, going back and forth." },
-                { title: "Debate Prompts", desc: "The teacher asks a controversial question. Defend your opinion while incorporating at least 5 words from the 10-word block." },
-                { title: "The Cloze Conversation", desc: "The teacher speaks naturally but deliberately leaves a 'blank' at the end of a sentence. Provide the word that best fits the blank." }
-            ];
-
-            // Repeat the 10 activities twice plus 1 more to make 21 blocks (210 words)
-            const allActivities = [...activities, ...activities, activities[0]];
-
-            html += '<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; width: 100%; margin-top: 20px;">';
-            allActivities.forEach((act, idx) => {
-                const startIndex = idx * 10;
-                const endIndex = startIndex + 10;
-                const wordStart = startIndex + 1;
-                const wordChunk = data.vocab.slice(startIndex, endIndex);
-                const wordEnd = startIndex + 10;
-
-                html += '<div style="background: #f8fafc; border: 1px solid var(--border); padding: 15px; border-radius: 8px; border-left: 4px solid var(--accent); display: flex; flex-direction: column;">';
-                html += '<h4 style="margin-top: 0; color: var(--primary); font-size: 1.05rem; margin-bottom: 8px;">Activity ' + (idx + 1) + ': ' + act.title + ' <span style="color: var(--text-light); font-size: 0.9rem;">(Words ' + wordStart + '-' + wordEnd + ')</span></h4>';
-                html += '<p style="margin: 0 0 12px 0; font-size: 0.95rem; color: var(--text-dark);">' + act.desc + '</p>';
-                
-                if (wordChunk.length > 0) {
-                    html += '<div style="display: flex; flex-direction: column; gap: 6px; margin-top: 4px; border-top: 1px dashed var(--border); padding-top: 12px;">';
-                    wordChunk.forEach(w => {
-                        const cleanWord = stripHtmlTags(w.eng).trim();
-                        const yarnUrl = 'https://yarn.co/yarn-find?text=' + encodeURIComponent(cleanWord);
-                        html += '<div style="background: white; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center;">';
-                        html += '<div class="vocab-text">';
-                        html += '<span class="vocab-eng" style="font-size: 0.95rem;"><a href="' + yarnUrl + '" target="_blank" rel="noopener noreferrer" title="Search video clips on Yarn">' + w.eng + '</a></span>';
-                        html += '<span class="vocab-jpn jpn-text" style="font-size: 0.8rem;">' + w.jpn + '</span>';
-                        html += '</div>';
-                        html += '<button class="audio-btn" onclick="playAudio(\'' + prepareAudioText(w.eng) + '\')" style="font-size: 1rem; padding: 4px;">🔊</button>';
-                        html += '</div>';
-                    });
-                    html += '</div>';
-                }
-                html += '</div>';
-            });
-            html += '</div></div>';
+            html += '</section>';
 
             // Bottom Navigation
             let navHtml = '<div style="display: flex; justify-content: space-between; margin-top: 40px; padding-top: 20px; border-top: 2px solid var(--border);">';
@@ -1700,10 +2662,14 @@ function toggleComplete(checkbox, elementId) {
             html += navHtml;
 
             container.innerHTML = html;
+
+            // Initialize the Canvas Wheel of Fortune after DOM injection
+            initTransitionWheel(data.transitionalExpressions);
         }
 
         function loadLesson(internalCall = false) {
             try {
+                clearVocabTimer();
                 if (currentMp3Audio) {
                     currentMp3Audio.pause();
                     currentMp3Audio = null;
@@ -2274,7 +3240,7 @@ function toggleComplete(checkbox, elementId) {
 
                     html += '<div class="homework-box" style="background: white;">';
                     html += '<p id="task4-eng-text" style="font-size: 1.05rem; font-weight: 500; white-space: pre-wrap; margin-top: 0;">' + lesson.homework.extendedReading.eng + '</p>';
-                    html += '<p id="task4-jpn-text" class="jpn-text" style="font-size: 0.95rem; color: var(--text-light); border-top: 1px solid var(--border); padding-top: 10px; margin-top: 10px; white-space: pre-wrap;">' + lesson.homework.extendedReading.jpn + '</p>';
+html += '<p id="task4-jpn-text" class="jpn-text" style="font-size: 0.95rem; color: var(--text-light); border-top: 1px solid var(--border); padding-top: 10px; margin-top: 10px; white-space: pre-wrap;">' + lesson.homework.extendedReading.jpn + '</p>';
                     html += '</div>';
                 }
                 html += '</div>';
@@ -2289,7 +3255,7 @@ function toggleComplete(checkbox, elementId) {
             }
             if (lessonIndex < currArray.length - 1) {
                 const nextItem = currArray[lessonIndex + 1];
-                const nextBtnLabel = nextItem.type === "chaptersummary" ? "Chapter Summary →" : "Next Lesson →";
+                const nextBtnLabel = nextItem.type === "chaptersummary" ? "Chapter Review →" : "Next Lesson →";
                 navHtml += `<button class="action-btn" onclick="navigateLesson(${lessonIndex + 1})">${nextBtnLabel}</button>`;
             }
             navHtml += '</div>';
