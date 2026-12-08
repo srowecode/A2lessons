@@ -218,18 +218,18 @@ expressions: [
             { eng: "Make a phone call", jpn: "電話をかける", exEng: "I need to make a phone call to our supplier.", exJpn: "仕入先に電話をかける必要があります。" },
         ],
         "dialogue": [
-            { "speaker": "Manager", "eng": "Good morning. Do you have a minute to talk?", "jpn": "おはようございます。少し話す時間はありますか？" },
-            { "speaker": "Staff", "eng": "Yes, I am free right now.", "jpn": "はい、今は空いています。" },
-            { "speaker": "Manager", "eng": "You're working on the ABC project, right?", "jpn": "あなたはABCプロジェクトに取り組んでいるんですよね？" },
-            { "speaker": "Staff", "eng": "Yup.", "jpn": "そうです" },
-            { "speaker": "Manager", "eng": "How is it going?", "jpn": "調子はどうですか" },
-            { "speaker": "Staff", "eng": "<span class='swappable'>Everything is going according to plan</span>. <i class='grammar-target'>I will finish the main task today</i>.", "jpn": "すべて計画通りに進んでいます。今日中にメインのタスクを終わらせます。" },
-            { "speaker": "Manager", "eng": "That is good to hear. <span class='swappable'>Are there any blockers for your work?</span>", "jpn": "それを聞いて安心しました。作業の障害（ブロッカー）はありますか？" },
-            { "speaker": "Staff", "eng": "Yes. <span class='swappable'>We need more people</span> for the testing phase.", "jpn": "はい。テスト工程でもっと人が必要です。" },
-            { "speaker": "Manager", "eng": "I understand. <span class='swappable'>I'll see what I can do.</span> .", "jpn": "わかりました。できることをやってみます。" },
-            { "speaker": "Staff", "eng": "Thanks. Do you have time to discuss the next phase <i class='grammar-target'>tomorrow?</i>", "jpn": "ありがとう。明日、次の段階について話し合う時間はありますか" },
-            { "speaker": "Manager", "eng": "I'm busy tomorrow morning because <i class='grammar-target'>I'm meeting a client </i>, but I have time tomorrow afternoon.", "jpn": "明日の朝はクライアントとの打ち合わせがあるので忙しいですが、午後は時間があります。" },
-            { "speaker": "Staff", "eng": "Understood. Let's meet tomorrow afternoon then.", "jpn": "承知しました。それじゃあ、明日の午後、会いましょう。" }
+            { "speaker": "A", "eng": "Good morning. <span class='swappable'>Do you have a minute to talk?</span>", "jpn": "おはようございます。少し話す時間はありますか？" },
+            { "speaker": "B", "eng": "<span class='swappable'>Yes, I am free right now.</span>", "jpn": "はい、今は空いています。" },
+            { "speaker": "A", "eng": "You're working on the ABC project, right?", "jpn": "あなたはABCプロジェクトに取り組んでいるんですよね？" },
+            { "speaker": "B", "eng": "Yup.", "jpn": "そうです" },
+            { "speaker": "A", "eng": "<span class='swappable'>How is it going?</span>", "jpn": "調子はどうですか" },
+            { "speaker": "B", "eng": "<span class='swappable'>Everything is going according to plan</span>. <i class='grammar-target'>I will finish the main task today</i>.", "jpn": "すべて計画通りに進んでいます。今日中にメインのタスクを終わらせます。" },
+            { "speaker": "A", "eng": "That is good to hear. <span class='swappable'>Are there any blockers for your work?</span>", "jpn": "それを聞いて安心しました。作業の障害（ブロッカー）はありますか？" },
+            { "speaker": "B", "eng": "Yes. <span class='swappable'>We need more people</span> for the testing phase.", "jpn": "はい。テスト工程でもっと人が必要です。" },
+            { "speaker": "A", "eng": "I understand. <span class='swappable'>I'll see what I can do.</span> .", "jpn": "わかりました。できることをやってみます。" },
+            { "speaker": "B", "eng": "Thanks. Do you have time to discuss the next phase <i class='grammar-target'>tomorrow?</i>", "jpn": "ありがとう。明日、次の段階について話し合う時間はありますか" },
+            { "speaker": "A", "eng": "I'm busy tomorrow morning because <i class='grammar-target'>I'm meeting a client </i>, but I have time tomorrow afternoon.", "jpn": "明日の朝はクライアントとの打ち合わせがあるので忙しいですが、午後は時間があります。" },
+            { "speaker": "B", "eng": "Understood. <span class='swappable'>Let's meet tomorrow afternoon then.</span>", "jpn": "承知しました。それじゃあ、明日の午後、会いましょう。" }
         ],
         "dialogueStructure": [
             "Greet + Ask if they are free <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 空いているか尋ねる)</span>",
@@ -245,39 +245,73 @@ expressions: [
             "State a confirmed future plan + Free time <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(確定した将来の計画 ＋ 空き時間を述べる)</span>",
             "> Confirm the meeting time <span class='jpn-text'>(会議の時間を確定する)</span>"
         ],
-        "expressions": [
+     "expressions": [
             { 
-               "category": "1. Saying the project is going well (プロジェクトが順調であることを伝える)", 
+                "category": "1. [A] Asking if someone is free (空いているか尋ねる)", 
                 "options": [
-                    { "eng": "Everything is going according to plan.", "jpn": "すべて計画通りに進んでいます。" },
-                    { "eng": "It is going well.", "jpn": "順調です。" },
-                    { "eng": "We are making good progress.", "jpn": "私たちは順調に進捗しています。" }
+                    { "eng": "Do you have a minute to talk?", "jpn": "少し話す時間はありますか？" },
+                    { "eng": "Do you have a quick second?", "jpn": "ちょっとだけお時間よろしいですか？" },
+                    { "eng": "Are you free to chat for a moment?", "jpn": "少しお話しする時間はありますか？" }
                 ] 
             },
             { 
-                "category": "2. Asking about issues (問題について尋ねる)", 
+                "category": "2. [A] Asking for a status update (進捗状況を尋ねる)", 
                 "options": [
-                    { "eng": "Is anything holding you up?", "jpn": "何か滞っていることはありますか？" },
-                    { "eng": "Are you stuck on anything?", "jpn": "何か行き詰まっていることはありますか？" },
-                    { "eng": "Are there any obstacles or issues?", "jpn": "障害となるものはありますでしょうか？" }
+                    { "eng": "How is it going?", "jpn": "調子はどうですか？" },
+                    { "eng": "How are things coming along?", "jpn": "進み具合はどうですか？" },
+                    { "eng": "What is the current status?", "jpn": "現在の状況はどうなっていますか？" }
                 ] 
             },
             { 
-                "category": "3. Saying you don't have enough of something (何かが足りないことを伝える)", 
+                "category": "3. [A] Asking if there are any blockers (障害がないか尋ねる)", 
                 "options": [
-                    { "eng": "We need more people.", "jpn": "もっと人が必要です。" },
-                    { "eng": "We don't have enough time.", "jpn": "時間が足りません。" },
-                    { "eng": "We are short on resources.", "jpn": "リソースが不足しています。" }
+                    { "eng": "Are there any blockers for your work?", "jpn": "作業の障害（ブロッカー）はありますか？" },
+                    { "eng": "Is anything holding you up?", "jpn": "何か作業を滞らせているものはありますか？" },
+                    { "eng": "Are you running into any issues?", "jpn": "何か問題に直面していますか？" }
                 ] 
-              },
+            },
             { 
-                "category": "4. Say you will try to help (「手伝うように努めます」と言う)", 
+                "category": "4. [A] Saying you will try to help (手伝うように努めると伝える)", 
                 "options": [
                     { "eng": "I'll see what I can do.", "jpn": "できることをやってみます。" },
-                    { "eng": "Let me see what I can do.", "jpn": "できることをやってみます。" },
-                    { "eng": "I will look into it.", "jpn": "善処いたします。" }
+                    { "eng": "Let me see how I can help.", "jpn": "私にどう手伝えるか考えてみます。" },
+                    { "eng": "I will look into it right away.", "jpn": "すぐに確認して対応してみます。" }
+                ] 
+            },
+            { 
+                "category": "5. [B] Saying you are free (空いていると伝える)", 
+                "options": [
+                    { "eng": "Yes, I am free right now.", "jpn": "はい、今は空いています。" },
+                    { "eng": "Sure, I have a few minutes.", "jpn": "もちろん、数分なら大丈夫です。" },
+                    { "eng": "Yeah, now is a good time.", "jpn": "ええ、今なら大丈夫ですよ。" }
+                ] 
+            },
+            { 
+                "category": "6. [B] Saying the project is going well (プロジェクトが順調であることを伝える)", 
+                "options": [
+                    { "eng": "Everything is going according to plan.", "jpn": "すべて計画通りに進んでいます。" },
+                    { "eng": "Things are moving along smoothly.", "jpn": "物事はスムーズに進んでいます。" },
+                    { "eng": "We are making great progress.", "jpn": "とても順調に進捗しています。" }
+                ] 
+            },
+            { 
+                "category": "7. [B] Saying you don't have enough staff (人手が足りないことを伝える)", 
+                "options": [
+                    { "eng": "We need more people", "jpn": "もっと人が必要です" },
+                    { "eng": "We are short on staff", "jpn": "スタッフが不足しています" },
+                    { "eng": "We don't have enough team members", "jpn": "チームメンバーが足りません" }
+                ] 
+            },
+            { 
+                "category": "8. [B] Confirming the meeting time (会議の時間を確定する)", 
+                "options": [
+                    { "eng": "Understood. Let's meet tomorrow afternoon then.", "jpn": "承知しました。それじゃあ、明日の午後に会いましょう。" },
+                    { "eng": "Got it. Tomorrow afternoon works for me.", "jpn": "わかりました。明日の午後で都合がいいです。" },
+                    { "eng": "Sounds good. Let's talk tomorrow afternoon.", "jpn": "いいですね。明日の午後に話しましょう。" }
                 ] 
             }
+        
+        
         ],
         "grammarPoints": [
             { 
@@ -314,9 +348,9 @@ expressions: [
                 ] 
             }
         ],
-        "roleplay": {
-            "a": "You are a Manager. Ask your staff if they are free to talk. Ask for a status update. Ask if they have any blockers. Suggest reviewing the work together. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたはマネージャーです。スタッフに話す時間があるか尋ねてください。進捗状況を尋ねてください。障害がないか尋ねてください。一緒に作業を見直すことを提案してください。)</span>",
-            "b": "You are a Staff member. Say you are free. State your current action using an adverb of time. Answer the manager's questions and say when you will finish. Confirm a scheduled future meeting using the present continuous tense. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたはスタッフです。時間が空いていると伝えてください。時の副詞を使って現在のアクションを述べてください。マネージャーの質問に答え、いつ終わるか言ってください。現在進行形を使って、予定されている将来の会議を確認してください。)</span>"
+"roleplay": {
+            "a": "You are a Product Manager at a tech company in Tokyo (e.g., in Shibuya or Roppongi). Ask a developer on your team if they are free for a quick sync. Ask for a status update on the new app feature or sprint. Ask if they have any blockers. Say you will try to help, and confirm your availability for tomorrow afternoon using the present continuous tense for your morning schedule. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたは東京（渋谷や六本木など）のIT企業のプロダクトマネージャーです。チームのエンジニアに少し話す時間があるか尋ねてください。新しいアプリ機能やスプリントの進捗状況を尋ねてください。ブロッカー（障害）がないか尋ねてください。手伝うように努めると伝え、明日の午後の空き時間を伝える際、午前の予定には現在進行形を使ってください。)</span>",
+            "b": "You are a Software Engineer at a tech company in Tokyo. Say you are free right now. Report that the project is going well and state when you will finish the main coding or testing task using 'will' and an adverb of time (e.g., today). Explain a blocker (e.g., needing more QA engineers or server resources) and ask to meet tomorrow to discuss the next release phase. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたは東京のIT企業のソフトウェアエンジニアです。今時間が空いていると伝えてください。プロジェクトが順調であることを報告し、「will」と時の副詞（例：today）を使って、メインのコーディングやテストのタスクがいつ終わるか言ってください。ブロッカー（例：QAエンジニアやサーバーリソースの不足）を説明し、次のリリース段階について話し合うために明日会えないか尋ねてください。)</span>"
         },
         "homework": {
             "vocab": [
@@ -374,8 +408,8 @@ introArticle: [
                 jpn: "仕事のあり方は速く変わっています。昔は、誰もが毎日オフィスに行っていました。今日では、多くの会社が家で働くことを許しています。自分の時間を選べるため、在宅勤務はとても人気があります。満員の電車に乗る必要がありません。これで多くの時間が節約できます。あなたの家は、忙しいオフィスよりも快適であることが多いです。"
             },
             {
-                eng: "But, working from home is not always perfect. You are free, but you can feel alone. Some people want to talk to the people they work with. Working in a normal office has many good points, too. Talking is much faster. If you have a problem, you can walk to your boss and ask a question. Team meetings are often better when everyone is in the same room. It is easier to share ideas.",
-                jpn: "しかし、在宅勤務はいつも完璧というわけではありません。自由ですが、一人ぼっちに感じることもあります。一緒に働く人と話したいと思う人もいます。普通のオフィスで働くことにも、良い点がたくさんあります。話すほうがずっと早いです。問題があれば、上司のところに歩いて行って質問できます。チームの会議は、みんなが同じ部屋にいるときのほうが良くなることが多いです。アイデアを共有するのがもっと簡単になります。"
+                eng: "Working from home is not always perfect. You are free, but you can feel alone. Some people want to talk to the people they work with. Working in a normal office has many good points, too. Talking is much faster. If you have a problem, you can walk to your boss and ask a question. Team meetings are often better when everyone is in the same room. It is easier to share ideas.",
+                jpn: "在宅勤務はいつも完璧というわけではありません。自由ですが、一人ぼっちに感じることもあります。一緒に働く人と話したいと思う人もいます。普通のオフィスで働くことにも、良い点がたくさんあります。話すほうがずっと早いです。問題があれば、上司のところに歩いて行って質問できます。チームの会議は、みんなが同じ部屋にいるときのほうが良くなることが多いです。アイデアを共有するのがもっと簡単になります。"
             },
             {
                 eng: "The office is busy but exciting. But the morning train is terrible. Trains are full and make people tired. Also, buying lunch near the office is more expensive than eating at home. Both ways of working have good points. Working at home is cheaper and more comfortable. Working in the office is faster and better for teamwork. Many businesses now use a mix. People work at home for three days and go to the office for two days. This way is modern and good for everyone.",
@@ -527,17 +561,17 @@ pronunciation: {
 { eng: "Eat at your desk", jpn: "自分の机で食べる", exEng: "When I am very busy, I eat at my desk.", exJpn: "とても忙しいときは、自分の机で食べます。" },																									
         ],
         dialogue: [
-            { speaker: "Colleague", eng: "Hello, <span class='swappable'>can I speak to IT Support?</span>", jpn: "こんにちは、ITサポートの方にお繋ぎいただけますか？" },
-            { speaker: "Support", eng: "Yes, this is IT Support. How can I help you?", jpn: "はい、ITサポートです。どうなさいましたか？" },
-            { speaker: "Colleague", eng: "Hi. <span class='swappable'>I have a problem with the system. </span>The website is not working.", jpn: "こんにちは。システムに問題があります。ウェブサイトが機能していません。" },
-            { speaker: "Support", eng: "I see. Many people are calling us about this today.", jpn: "なるほど。今日は多くの方がこの件で私たちに電話してきています。" },
-            { speaker: "Colleague", eng: "What happened? Is it a big issue?", jpn: "何が起きたの？大きな問題ですか？" },
-            { speaker: "Support", eng: "I am sorry. <span class='swappable'>The website is down  <i class='grammar-target'>because </i>there is a server error.</span>", jpn: "申し訳ありません。サーバーエラーが発生しているため、ウェブサイトが利用できません。" },
-            { speaker: "Colleague", eng: "<span class='swappable'>That's not good.</span> I have a lot of work to do.", jpn: "それはひどいですね。やるべき仕事がたくさんあるのですが。" },
-            { speaker: "Support", eng: "I understand your frustration. We are fixing the server now.", jpn: "ご不満は理解できます。今、サーバーを修理しています。" },
-            { speaker: "Colleague", eng: "Okay. When will it work again?", jpn: "わかりました。いつまた使えるようになりますか？" },
-            { speaker: "Support", eng: "We are checking it. <i class='grammar-target'>However</i>, it will take maybe 10 to 30 minutes.", jpn: "現在確認中です。しかしながら、おそらく10分から30分ほどかかるでしょう" },
-            { speaker: "Colleague", eng: "Okay. Thanks.", jpn: "了解。ありがとう。" }
+            { speaker: "A", eng: "Hello, <span class='swappable'>can I speak to IT Support?</span>", jpn: "こんにちは、ITサポートの方にお繋ぎいただけますか？" },
+            { speaker: "B", eng: "Yes, this is IT Support. <span class='swappable'>How can I help you?</span>", jpn: "はい、ITサポートです。どうなさいましたか？" },
+            { speaker: "A", eng: "Hi. <span class='swappable'>I have a problem with the system.</span> The website is not working.", jpn: "こんにちは。システムに問題があります。ウェブサイトが機能していません。" },
+            { speaker: "B", eng: "I see. Many people are calling us about this today.", jpn: "なるほど。今日は多くの方がこの件で私たちに電話してきています。" },
+            { speaker: "A", eng: "<span class='swappable'>What happened?</span> Is it a big issue?", jpn: "何が起きたの？大きな問題ですか？" },
+            { speaker: "B", eng: "I am sorry. <span class='swappable'>The website is down <i class='grammar-target'>because</i> there is a server error.</span>", jpn: "申し訳ありません。サーバーエラーが発生しているため、ウェブサイトが利用できません。" },
+            { speaker: "A", eng: "<span class='swappable'>That's not good.</span> I have a lot of work to do.", jpn: "それはひどいですね。やるべき仕事がたくさんあるのですが。" },
+            { speaker: "B", eng: "<span class='swappable'>I understand your frustration.</span> We are fixing the server now.", jpn: "ご不満は理解できます。今、サーバーを修理しています。" },
+            { speaker: "A", eng: "Okay. When will it work again?", jpn: "わかりました。いつまた使えるようになりますか？" },
+            { speaker: "B", eng: "We are checking it. <i class='grammar-target'>However</i>, <span class='swappable'>it will take maybe 10 to 30 minutes.</span>", jpn: "現在確認中です。しかしながら、おそらく10分から30分ほどかかるでしょう。" },
+            { speaker: "A", eng: "Okay. Thanks.", jpn: "了解。ありがとう。" }
         ],
         dialogueStructure: [
             "Greet + Ask if they are there <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 相手がいるか尋ねる)</span>",
@@ -554,36 +588,68 @@ pronunciation: {
  
         ],
         expressions: [
-  { 
-                category: "1. Asking to speak to someone on the phone (電話で特定の相手と話をしたいと伝える)", 
+            { 
+                category: "1. [A] Asking to speak to a department (部署に取り次ぎをお願いする)", 
                 options: [
-                    { eng: "May I speak to someone in IT support?", jpn: "ITサポートの方にお話しできますか？" },
-                    { eng: "Is this IT support?", jpn: "ここはITサポートですか？" },
-                    { eng: "I'd like to speak with someone in IT suport, please.", jpn: "ITサポートの方とお話ししたいのですが。" }
-                ] 
-            },            
-{ 
-                category: "2. Stating a problem (問題の提示)", 
-                options: [
-                    { eng: "I'm having a problem with the system.", jpn: "システムに問題が発生しています。" },
-                    { eng: "There is an issue with the system.", jpn: "システムに問題が発生しています。" },
-                    { eng: "There seems to be an issue with the system.", jpn: "システムに何らかの問題があるようです。" }
+                    { eng: "Can I speak to IT Support?", jpn: "ITサポートの方にお繋ぎいただけますか？" },
+                    { eng: "May I speak with IT Support, please?", jpn: "ITサポートの方とお話しできますか？" },
+                    { eng: "Could you connect me to IT Support?", jpn: "ITサポートに繋いでいただけますか？" }
                 ] 
             },
             { 
-                category: "3. Explaining causes (原因を説明する)", 
+                category: "2. [A] Stating a problem (問題を伝える)", 
                 options: [
-                    { eng: "The website is down due to a server error.", jpn: "サーバーのエラーにより、ウェブサイトが利用できません。" },
-                    { eng: "The website is down because of a server error.", jpn: "サーバーのエラーにより、ウェブサイトが利用できません。" },
-                    { eng: "A system error is causing the issue." , jpn: "この問題はシステムエラーが原因です。" }
+                    { eng: "I have a problem with the system.", jpn: "システムに問題があります。" },
+                    { eng: "I'm having an issue with the system.", jpn: "システムにトラブルが発生しています。" },
+                    { eng: "There is a problem with the system.", jpn: "システムに不具合があります。" }
                 ] 
             },
             { 
-                category: "4. Reacting to bad news (悪い知らせに反応する)", 
+                category: "3. [A] Asking what happened (何が起きたのか尋ねる)", 
                 options: [
-                    { eng: "That's a pain.", jpn: "それは参ったね。…" },
-                    { eng: "That's not great.", jpn: "それは良くないですね。" },
-                    { eng: "That's going to be a problem.", jpn: "それは困りましたね。" }
+                    { eng: "What happened?", jpn: "何が起きたのですか？" },
+                    { eng: "What went wrong?", jpn: "何がうまくいかなかったのですか？" },
+                    { eng: "What is the cause of the problem?", jpn: "問題の原因は何ですか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Reacting to bad news (悪い知らせに反応する)", 
+                options: [
+                    { eng: "That's not good.", jpn: "それは良くないですね。" },
+                    { eng: "That's a big problem.", jpn: "それは大きな問題ですね。" },
+                    { eng: "That's terrible.", jpn: "それはひどいですね。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Offering help on the phone (電話で助けを申し出る)", 
+                options: [
+                    { eng: "How can I help you?", jpn: "どうなさいましたか（どのようなご用件でしょうか）？" },
+                    { eng: "What can I do for you?", jpn: "何かお手伝いできることはありますか？" },
+                    { eng: "How may I assist you today?", jpn: "本日はどのようなご用件でしょうか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Explaining the cause of a problem (問題の原因を説明する)", 
+                options: [
+                    { eng: "The website is down because there is a server error.", jpn: "サーバーエラーが発生しているため、ウェブサイトが利用できません。" },
+                    { eng: "The site isn't working because we have a server error.", jpn: "サーバーエラーが起きているため、サイトが機能していません。" },
+                    { eng: "The website stopped working because of a server error.", jpn: "サーバーエラーのせいで、ウェブサイトが止まってしまいました。" }
+                ] 
+            },
+            { 
+                category: "7. [B] Showing empathy (共感を示す)", 
+                options: [
+                    { eng: "I understand your frustration.", jpn: "ご不満はよくわかります。" },
+                    { eng: "I know how frustrating this is.", jpn: "どれほどイライラされるかよくわかります。" },
+                    { eng: "I completely understand how you feel.", jpn: "お気持ちはよく理解できます。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Giving an estimated wait time (予想される待ち時間を伝える)", 
+                options: [
+                    { eng: "It will take maybe 10 to 30 minutes.", jpn: "おそらく10分から30分ほどかかります。" },
+                    { eng: "It should take about 10 to 30 minutes.", jpn: "だいたい10分から30分くらいかかるはずです。" },
+                    { eng: "We will need around 10 to 30 minutes.", jpn: "10分から30分ほどお時間が必要です。" }
                 ] 
             }
         ],
@@ -676,19 +742,21 @@ pronunciation: {
         "eng": "Adding 'est' or 'most' never changes the original stress of the base adjective: FAST > FAS-test.",
         "jpn": "「est」や「most」を付けても、基本となる形容詞の元のアクセントが変わることはありません：FAST > FAS-test。"
     },
-    "introArticle": [
-        { 
-            "eng": "Many people travel to work or school every day. This trip is called a commute. In big cities, people usually take the train or the bus. The train is often the fastest way to travel. However, it is also the busiest in the morning. Many people stand on the train.", 
-            "jpn": "多くの人が毎日仕事や学校へ通います。この移動を通勤（通学）と呼びます。大都市では、人々はたいてい電車やバスに乗ります。電車は多くの場合、移動するのに最も速い方法です。しかし、朝は最も混雑します。多くの人が電車の中で立っています。" 
-        },
-        { 
-            "eng": "Some people like to drive their cars. Driving is comfortable, but traffic can be very bad. On rainy days, the roads are the slowest. Other people ride bicycles. A bicycle is the cheapest way to travel, and it is very good for your health.", 
-            "jpn": "車を運転するのが好きな人もいます。運転は快適ですが、交通渋滞がとてもひどいこともあります。雨の日は、道が最も遅くなります。他の人は自転車に乗ります。自転車は移動するのに最も安い方法であり、健康にもとても良いです。" 
-        },
-        { 
-            "eng": "Every city is different. In some places, walking is the easiest option. In other places, you need a car. What is the best way to commute? It depends on where you live. Finding the best route makes your morning happy.", 
-            "jpn": "どの都市も違います。歩くことが最も簡単な選択肢である場所もあれば、車が必要な場所もあります。通勤するのに最も良い方法は何でしょうか？それはあなたがどこに住んでいるかによります。最も良いルートを見つけることで、朝が楽しいものになります。" 
-        }
+    "introArticle": 
+[
+    { 
+        "eng": "I live in a big city, so I take the train to work every day. My commute takes about forty minutes. In my opinion, the train is the fastest way to travel here. It is very convenient because there are many stations near my office. However, the train is also the busiest in the morning. Many people go to work at the same time, so I usually have to stand. Sometimes it is noisy, and I feel a little tired before my work starts. Even so, I still prefer the train because I can listen to music or read a book on my phone.", 
+        "jpn": "私は大都市に住んでいるので、毎日電車で仕事に通っています。通勤には40分ほどかかります。私の意見では、ここでは電車が移動するのに最も速い方法です。オフィスの近くに駅がたくさんあるので、とても便利です。しかし、電車は朝に最も混雑もします。多くの人が同じ時間に仕事へ行くので、私はたいてい立っていなければなりません。時々うるさくて、仕事が始まる前に少し疲れてしまいます。それでも、スマホで音楽を聴いたり本を読んだりできるので、やはり電車の方が好きです。" 
+    },
+    { 
+        "eng": "I do not like taking the bus or driving a car. Driving is comfortable, and you can listen to the radio, but the traffic is often very bad. On rainy days, the roads are the slowest, and I hate waiting in my car. That is why I prefer riding my bicycle to work. For me, a bicycle is the best choice. First, it is the cheapest way to travel because I do not need to buy gas or a train ticket. Second, riding a bike every day is very good for my health. When the weather is sunny and warm, cycling makes me feel great!", 
+        "jpn": "私はバスに乗ったり車を運転したりするのが好きではありません。運転は快適でラジオも聴けますが、交通渋滞がとてもひどいことがよくあります。雨の日は道が最も遅くなり、車の中で待つのが大嫌いです。だから、私は自転車で仕事に行く方が好きです。私にとって自転車は一番良い選択です。まず、ガソリンや電車の切符を買う必要がないので、移動するのに最も安い方法です。次に、毎日自転車に乗ることは健康にとても良いです。天気が良くて暖かい日は、サイクリングをすると最高の気分になります！" 
+    },
+    { 
+        "eng": "I think the best way to commute depends on where you live. Every city is different, and people have different needs. In my town, the streets are safe and clean, so walking is the easiest option for me. I walk to school every morning with my friend, and it only takes fifteen minutes. We like talking together and looking at the shops on our way. In bigger cities, maybe you need a car or a subway, so you should try different ways first. Finding the best route in your city really makes your morning better!", 
+        "jpn": "通勤（通学）するのに最も良い方法は、どこに住んでいるかによると思います。どの都市も違いますし、人にはそれぞれ違うニーズがあります。私の町は通りが安全できれいなので、私にとっては歩くことが最も簡単な選択肢です。毎朝友達と歩いて学校に行きますが、15分しかかかりません。途中でおしゃべりをしたり、お店を見たりするのが好きです。もっと大きな都市では車や地下鉄が必要かもしれないので、最初はいろいろな方法を試してみるべきです。自分の街に合った最も良いルートを見つけると、本当に朝が楽しくなりますよ！" 
+    }
+
     ],
     "discussionTopics": [
         { "titleEng": "Taking the Train", "titleJpn": "電車に乗る", "subtopics": [{ "eng": "Fast travel", "jpn": "速い移動" }, { "eng": "Busy stations", "jpn": "混雑した駅" }, { "eng": "Buying tickets", "jpn": "切符を買う" }] },
@@ -938,32 +1006,11 @@ pronunciation: {
     }
 },
 {
-        id: 7, 
-        chapter: "Chapter 1: Everyday Office Routines", 
-        type: "speakingtest", 
+        id: 7,
+        chapter: "Chapter 1: Everyday Office Routines",
+        type: "speakingtest",
         title: "Lesson 007: Speaking Test - A good routine",
         goal: "Prepare and deliver a short speech about your routine using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を用いて、自分の日課について短いスピーチを準備し、発表してください。。)</span>",
-pronunciation: {
-    title: "Pronunciation: Chunking and Pausing",
-    eng: "Mark natural pauses (/) in your speech. Read your speech and stop only at the slash marks (e.g., Today, / I want to talk about / a positive change...).",
-    jpn: "スピーチの中に自然な間（/）を書き込みましょう。スラッシュの記号のところだけで立ち止まって読む練習をします。"
-},
-        vocab: [
-          { eng: "Stay focused", jpn: "集中力を保つ", exEng: "I listen to soft music to stay focused while coding.", exJpn: "コーディング中に集中力を保つために静かな音楽を聴きます。" },																									
-{ eng: "Get distracted", jpn: "気が散る", exEng: "I easily get distracted when people talk loudly nearby.", exJpn: "近くで人が大声で話していると、簡単に気が散ってしまいます。" },																									
-{ eng: "Feel tired", jpn: "疲れを感じる", exEng: "If you feel tired, stand up and stretch your legs.", exJpn: "疲れを感じたら、立ち上がって足を伸ばしてください。" },																									
-{ eng: "Feel stressed", jpn: "ストレスを感じる", exEng: "Many workers feel stressed before a big presentation.", exJpn: "多くの労働者が大きなプレゼンの前にストレスを感じます。" },																									
-{ eng: "Stay calm", jpn: "落ち着いている", exEng: "Try to stay calm even when the office gets very busy.", exJpn: "オフィスがとても忙しくなっても、落ち着いているようにしましょう。" },																									
-{ eng: "Manage your time", jpn: "時間を管理する", exEng: "Learning to manage your time well is a great habit.", exJpn: "時間を上手に管理することを学ぶのは素晴らしい習慣です。" },																									
-{ eng: "Waste time", jpn: "時間を無駄にする", exEng: "Don't waste time checking social media during work hours.", exJpn: "勤務時間中にSNSをチェックして時間を無駄にしないでください。" },																									
-{ eng: "Save time", jpn: "時間を節約する", exEng: "Using keyboard shortcuts can help you save time.", exJpn: "キーボードショートカットを使うと時間を節約できます。" },																									
-{ eng: "Be busy", jpn: "忙しい", exEng: "Monday mornings are always the busiest time of the week.", exJpn: "月曜日の朝はいつも一週間で一番忙しい時間です。" },																									
-{ eng: "Have free time", jpn: "空き時間がある", exEng: "Let me know when you have free time for a quick chat.", exJpn: "ちょっとおしゃべりできる空き時間があるときに教えてください。" },																									
-{ eng: "Work under pressure", jpn: "プレッシャーの中で働く", exEng: "She is very good at working under pressure.", exJpn: "彼女はプレッシャーの中で働くのがとても得意です。" },																									
-{ eng: "Take responsibility", jpn: "責任を取る", exEng: "Good team members take responsibility for their tasks.", exJpn: "良いチームメンバーは自分の仕事に責任を持ちます。" },																									
-{ eng: "Solve a technical issue", jpn: "技術的な問題を解決する", exEng: "The help desk solved a technical issue with my email.", exJpn: "ヘルプデスクが私のメールの技術的な問題を解決してくれました。" },																									
-{ eng: "Restart the computer", jpn: "パソコンを再起動する", exEng: "If the screen freezes, try to restart the computer.", exJpn: "画面が固まったら、パソコンを再起動してみてください。" },																									
-        ],
         prompt: { 
  main: "Describe a daily routine or habit that you have.", 
             bulletPoints: [
@@ -973,58 +1020,12 @@ pronunciation: {
                 "Say why this routine is important for your lifestyle"
             ] 
         },
-exampleSpeech: { 
-          },
-    exampleSpeech: { 
+        exampleSpeech: { 
             eng: "Today, I want to talk about my daily routine. Usually, I wake up early and do some simple exercises. Then, I prepare a healthy breakfast. I eat eggs and drink hot coffee.\n\nI always do this every morning at 7 o'clock, before I leave my house. It takes about 45 minutes. At first, it was difficult to change my habit. But now, I feel very relaxed and positive when I do this activity. The morning is quiet and peaceful.\n\nThis routine is very useful for me because it gives me energy. Before, I was often tired and stressed. Now, I feel comfortable and ready for the day. For example, yesterday I had a busy meeting, but I felt strong because of my healthy morning lifestyle.\n\nI believe having a good routine is very important.", 
             jpn: "今日は、私の毎日のルーティンについて話したいと思います。普段、私は早く起きて、簡単な運動をします。それから、健康的な朝食を準備します。卵を食べて、温かいコーヒーを飲みます。\n\n私はいつも毎朝7時、家を出る前にこれをします。だいたい45分かかります。最初は、習慣を変えるのは難しかったです。でも今は、この活動をしているとき、とてもリラックスして前向きな気持ちになります。朝は静かで穏やかです。\n\nこのルーティンは私にエネルギーをくれるので、とても役に立ちます。以前は、よく疲れてストレスを感じていました。今は、心地よく、1日の準備ができたと感じます。例えば、昨日は忙しい会議がありましたが、健康的な朝のライフスタイルのおかげで元気でした。\n\n良いルーティンを持つことはとても大切だと信じています。" 
-        },       homework: {
-            vocab: [
-        { eng: "Back up data", jpn: "データのバックアップを取る", exEng: "We back up data to the cloud every night automatically.", exJpn: "毎晩自動的にクラウドにデータのバックアップを取っています。" },																									
-{ eng: "Change a password", jpn: "パスワードを変更する", exEng: "The system asks us to change a password every three months.", exJpn: "システムは3ヶ月ごとにパスワードを変更するよう求めてきます。" },																									
-{ eng: "Forget a password", jpn: "パスワードを忘れる", exEng: "Click here if you forget a password for your account.", exJpn: "アカウントのパスワードを忘れた場合はここをクリックしてください。" },																									
-{ eng: "Check the internet connection", jpn: "インターネット接続を確認する", exEng: "The page won't load, so check the internet connection.", exJpn: "ページが読み込まれないので、インターネット接続を確認してください。" },																									
-{ eng: "Use a mouse", jpn: "マウスを使う", exEng: "I prefer to use a mouse rather than a trackpad.", exJpn: "トラックパッドよりもマウスを使うほうが好きです。" },																									
-{ eng: "Type on a keyboard", jpn: "キーボードで入力する", exEng: "She can type on a keyboard very fast without looking.", exJpn: "彼女はキーボードを見ずにとても速く入力できます。" },																									
-{ eng: "Look at the screen", jpn: "画面を見る", exEng: "Looking at the screen all day can make your eyes tired.", exJpn: "一日中画面を見ていると目が疲れることがあります。" },																									
-{ eng: "Rest your eyes", jpn: "目を休める", exEng: "Look out the window for a minute to rest your eyes.", exJpn: "目を休めるために1分間窓の外を見てください。" },																									
-{ eng: "Sit at a desk", jpn: "机に座る", exEng: "Office workers sit at a desk for many hours a day.", exJpn: "オフィスワーカーは一日に何時間も机に座っています。" },																									
-{ eng: "Stand up", jpn: "立ち上がる", exEng: "I use a standing desk so I can stand up while working.", exJpn: "仕事中に立ち上がれるようにスタンディングデスクを使っています。" },																									
-{ eng: "Deliver a package", jpn: "荷物を配達する", exEng: "The courier arrived to deliver a package to reception.", exJpn: "宅配業者が受付に荷物を配達しに到着しました。" },																									
-{ eng: "Sign for a delivery", jpn: "配達	物の受け取りサインをする", exEng: "Could you sign for a delivery at the front desk?", exJpn: "フロントで配達物の受け取りサインをしてもらえますか？" },																									
-{ eng: "Send a letter", jpn: "手紙を送る", exEng: "We still send a letter by post for official documents.", exJpn: "公式書類については今でも郵送で手紙を送っています。" },																									
-{ eng: "Open the mail", jpn: "郵便物を開封する", exEng: "The assistant opens the mail every morning at nine.", exJpn: "アシスタントは毎朝9時に郵便物を開封します。" },																									
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a positive change you saw at work or school. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "職場や学校で見た前向きな変化を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 1-6)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "私は新しい習慣を始めたいです。", target: "I want to start a new habit.", words: ["I", "want", "to", "start", "a", "new", "habit."] },
-                { prompt: "彼女は夜に本を読むのを楽しんでいます。", target: "She enjoys reading books at night.", words: ["She", "enjoys", "reading", "books", "at", "night."] },
-                { prompt: "あなたは在宅で働くのを好みますか？", target: "Do you prefer to work from home?", words: ["Do", "you", "prefer", "to", "work", "from", "home?"] },
-                { prompt: "私たちは地元のビジネス向けのソフトウェアを作成しています。", target: "We create software for local businesses.", words: ["We", "create", "software", "for", "local", "businesses."] },
-                { prompt: "私たちの本社は東京に位置しています。", target: "Our headquarters is located in Tokyo.", words: ["Our", "headquarters", "is", "located", "in", "Tokyo."] },
-                { prompt: "私はメインオフィスで働いています。", target: "I work at the main office.", words: ["I", "work", "at", "the", "main", "office."] },
-                { prompt: "新しいシステムはより信頼できます。", target: "The new system is more reliable.", words: ["The", "new", "system", "is", "more", "reliable."] },
-                { prompt: "彼女は私よりも生産的です。", target: "She is more productive than I am.", words: ["She", "is", "more", "productive", "than", "I", "am."] },
-                { prompt: "彼らは私たちよりも疲れています。", target: "They are more tired than us.", words: ["They", "are", "more", "tired", "than", "us."] },
-                { prompt: "私たちは今日、より速いコンピューターが必要です。", target: "We need a faster computer today.", words: ["We", "need", "a", "faster", "computer", "today."] },
-                { prompt: "時間を節約するためにこれが必要です。", target: "I need this to save time.", words: ["I", "need", "this", "to", "save", "time."] },
-                { prompt: "明日それを注文する予定です。", target: "I plan to order it tomorrow.", words: ["I", "plan", "to", "order", "it", "tomorrow."] },
-                { prompt: "彼女はここで最も賢いリーダーです。", target: "She is the smartest leader here.", words: ["She", "is", "the", "smartest", "leader", "here."] },
-                { prompt: "彼はオフィスで最も忙しい人です。", target: "He is the busiest person in the office.", words: ["He", "is", "the", "busiest", "person", "in", "the", "office."] },
-                { prompt: "それは今日最高のアイデアですね。", target: "That is the best idea today.", words: ["That", "is", "the", "best", "idea", "today."] },
-                { prompt: "これは企業が犯す可能性のある最悪のミスです。", target: "This is the worst mistake a company can make.", words: ["This", "is", "the", "worst", "mistake", "a", "company", "can", "make."] },
-                { prompt: "これは最も難しい問題です。", target: "This is the most difficult problem.", words: ["This", "is", "the", "most", "difficult", "problem."] },
-                { prompt: "新しいアプリは最も煩わしいシステムです。", target: "The new app is the most annoying system.", words: ["The", "new", "app", "is", "the", "most", "annoying", "system."] },
-                { prompt: "明確なコミュニケーションが最も重要なツールです。", target: "Clear communication is the most important tool.", words: ["Clear", "communication", "is", "the", "most", "important", "tool."] },
-                { prompt: "あれは最大の問題です。", target: "That is the biggest issue.", words: ["That", "is", "the", "biggest", "issue."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (Adapting to Change)",
-                eng: "Change is a normal part of life. In business, companies must grow and improve to keep their workers happy. However, people usually do not like change. Even if a change is positive, the first feeling is often fear. Learning how to change is a very important skill for your job. If you can change quickly, you will feel less stress.\n\nThink about a time when your company introduced a new plan. Maybe they changed the working hours, bought a new computer system, or moved the office desks. At first, you probably felt bad. You had to break your old habits and learn a new routine. Your coworkers might have complained because they felt confused. But after a few weeks, people usually learn. If the change was truly a good idea, the team begins to see the good results. For example, a new software might save three hours of work every week. A new office shape might help you talk to your team more easily. \n\nWhen we describe a positive change, it is important to explain the steps. A good speech will explain the past situation, the reason for the change, and the positive results. Using a clear example helps listeners understand. Remember, the next time your manager shares a new rule or a new system, try to stay positive. Instead of complaining, look for the good points. A good attitude will make you a great member of any team.",
-                jpn: "変化は人生において当たり前のことです。ビジネスにおいて、企業は労働者を満足させ続けるために成長し、改善しなければなりません。しかし、人々は通常、変化を好みません。たとえ変化が前向きなものであっても、最初の感情はしばしば恐怖です。変化する方法を学ぶことは、あなたの仕事にとって非常に重要なスキルです。もし素早く変化できれば、感じるストレスは減るでしょう。\n\nあなたの会社が新しい計画を導入した時のことを考えてみてください。おそらく労働時間を変更したり、新しいコンピューターシステムを買ったり、オフィスのデスクを動かしたりしたでしょう。最初は、あなたはおそらく嫌な気分になったはずです。古い習慣を破り、新しいルーティンを学ばなければなりませんでした。同僚たちは混乱して文句を言ったかもしれません。しかし数週間後、人々はたいてい学びます。もしその変化が本当に良いアイデアだったなら、チームは良い結果を見始めます。例えば、新しいソフトウェアは毎週3時間の作業を節約するかもしれません。新しいオフィスの形は、チームとより簡単に話すのに役立つかもしれません。\n\n前向きな変化を描写するとき、その手順を説明することが重要です。良いスピーチは、過去の状況、変化の理由、そして前向きな結果を説明します。明確な例を使うことは、聞き手が理解するのに役立ちます。次にマネージャーが新しいルールや新しいシステムを共有したときは、前向きであり続けるよう努めることを忘れないでください。文句を言う代わりに、良い点を探しましょう。良い態度は、あなたをどのチームにとっても素晴らしいメンバーにしてくれるでしょう。"
-            }
+        },
+        homework: {
+            writingTask: { promptEng: "Write your own short speech describing a positive change you saw at work or school. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "職場や学校で見た前向きな変化を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -1175,40 +1176,40 @@ pronunciation: {
         type: "transactional", 
         title: "Lesson 009: Buying Clothes in a Store",
         goal: "Request and describe specific clothing in a store and state payment methods. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(店舗で特定の服をリクエストして説明し、支払い方法を述べる。)</span>",
-pronunciation: {
-    title: "Pronunciation: Polite Request Intonation",
-    eng: "Link the words 'Can_I' /kə.naɪ/ and raise your intonation at the end of the question (e.g., Can_I try_it_on? ↗).",
-    jpn: "「Can_I /kə.naɪ/」の単語を繋げ、質問の最後でイントネーションを上げましょう（例：Can_I try_it_on? ↗）。"
-},
+        pronunciation: {
+            title: "Pronunciation: Polite Request Intonation",
+            eng: "Link the words 'Can_I' /kə.naɪ/ and raise your intonation at the end of the question (e.g., Can_I try_it_on? ↗).",
+            jpn: "「Can_I /kə.naɪ/」の単語を繋げ、質問の最後でイントネーションを上げましょう（例：Can_I try_it_on? ↗）。"
+        },
         vocab: [
-          { eng: "Swipe a card", jpn: "カードをスワイプする", exEng: "The cashier asked me to swipe a card through the machine.", exJpn: "レジ係は私に機械にカードを通すよう求めました。" },																									
-{ eng: "Stand in line", jpn: "列に並ぶ", exEng: "We had to stand in line for twenty minutes to pay.", exJpn: "支払うために20分間列に並ばなければなりませんでした。" },																									
-{ eng: "Wait at the checkout", jpn: "レジで待つ", exEng: "There were only two people waiting at the checkout.", exJpn: "レジで待っている人は2人だけでした。" },																									
-{ eng: "Scan the barcode", jpn: "バーコードをスキャンする", exEng: "At self-checkout, you scan the barcode yourself.", exJpn: "セルフレジでは、自分でバーコードをスキャンします。" },																									
-{ eng: "Get a receipt", jpn: "レシートを受け取る", exEng: "Make sure you get a receipt in case you want to return it.", exJpn: "返品したくなった場合に備えて、必ずレシートを受け取ってください。" },																									
-{ eng: "Keep the receipt", jpn: "レシートを保管する", exEng: "Keep the receipt until you are sure the shirt fits.", exJpn: "シャツのサイズが合うと確信できるまでレシートを保管しておいてください。" },																									
-{ eng: "Get your change", jpn: "お釣りを受け取る", exEng: "Don't walk away before you get your change.", exJpn: "お釣りを受け取る前に立ち去らないでください。" },																									
-{ eng: "Count your change", jpn: "お釣りを数える", exEng: "Always count your change carefully at the counter.", exJpn: "カウンターではいつも注意深くお釣りを数えてください。" },																									
-{ eng: "Ask for a bag", jpn: "袋をもらう", exEng: "In many shops, you have to pay if you ask for a bag.", exJpn: "多くの店では、袋をもらうと料金を払わなければなりません。" },																									
-{ eng: "Bring a reusable bag", jpn: "エコバッグを持参する", exEng: "I always bring a reusable bag when I go to the supermarket.", exJpn: "スーパーに行くときはいつもエコバッグを持参します。" },																									
-{ eng: "Pack your groceries", jpn: "食料品を袋に詰める", exEng: "Put the heavy cans at the bottom when you pack your groceries.", exJpn: "食料品を袋に詰めるときは、重い缶詰を一番下に入れてください。" },																									
-{ eng: "Try on clothes", jpn: "服を試着する", exEng: "Can I try on clothes in the fitting room over there?", exJpn: "あちらの試着室で服を試着してもいいですか？" },																									
-{ eng: "Go to the fitting room", jpn: "試着室に行く", exEng: "She took three pairs of jeans and went to the fitting room.", exJpn: "彼女はジーンズを3本持って試着室に行きました。" },																									
-{ eng: "Fit well", jpn: "サイズがぴったり合う", exEng: "This jacket fits well around the shoulders.", exJpn: "このジャケットは肩のあたりがぴったり合います。" },																									
+            { eng: "Swipe a card", jpn: "カードをスワイプする", exEng: "The cashier asked me to swipe a card through the machine.", exJpn: "レジ係は私に機械にカードを通すよう求めました。" },
+            { eng: "Stand in line", jpn: "列に並ぶ", exEng: "We had to stand in line for twenty minutes to pay.", exJpn: "支払うために20分間列に並ばなければなりませんでした。" },
+            { eng: "Wait at the checkout", jpn: "レジで待つ", exEng: "There were only two people waiting at the checkout.", exJpn: "レジで待っている人は2人だけでした。" },
+            { eng: "Scan the barcode", jpn: "バーコードをスキャンする", exEng: "At self-checkout, you scan the barcode yourself.", exJpn: "セルフレジでは、自分でバーコードをスキャンします。" },
+            { eng: "Get a receipt", jpn: "レシートを受け取る", exEng: "Make sure you get a receipt in case you want to return it.", exJpn: "返品したくなった場合に備えて、必ずレシートを受け取ってください。" },
+            { eng: "Keep the receipt", jpn: "レシートを保管する", exEng: "Keep the receipt until you are sure the shirt fits.", exJpn: "シャツのサイズが合うと確信できるまでレシートを保管しておいてください。" },
+            { eng: "Get your change", jpn: "お釣りを受け取る", exEng: "Don't walk away before you get your change.", exJpn: "お釣りを受け取る前に立ち去らないでください。" },
+            { eng: "Count your change", jpn: "お釣りを数える", exEng: "Always count your change carefully at the counter.", exJpn: "カウンターではいつも注意深くお釣りを数えてください。" },
+            { eng: "Ask for a bag", jpn: "袋をもらう", exEng: "In many shops, you have to pay if you ask for a bag.", exJpn: "多くの店では、袋をもらうと料金を払わなければなりません。" },
+            { eng: "Bring a reusable bag", jpn: "エコバッグを持参する", exEng: "I always bring a reusable bag when I go to the supermarket.", exJpn: "スーパーに行くときはいつもエコバッグを持参します。" },
+            { eng: "Pack your groceries", jpn: "食料品を袋に詰める", exEng: "Put the heavy cans at the bottom when you pack your groceries.", exJpn: "食料品を袋に詰めるときは、重い缶詰を一番下に入れてください。" },
+            { eng: "Try on clothes", jpn: "服を試着する", exEng: "Can I try on clothes in the fitting room over there?", exJpn: "あちらの試着室で服を試着してもいいですか？" },
+            { eng: "Go to the fitting room", jpn: "試着室に行く", exEng: "She took three pairs of jeans and went to the fitting room.", exJpn: "彼女はジーンズを3本持って試着室に行きました。" },
+            { eng: "Fit well", jpn: "サイズがぴったり合う", exEng: "This jacket fits well around the shoulders.", exJpn: "このジャケットは肩のあたりがぴったり合います。" }
         ],
         dialogue: [
-            { speaker: "Clerk", eng: "Hello, welcome to our store. Are you looking for something special?", jpn: "こんにちは、当店へようこそ。何か特別なものをお探しですか？" },
-            { speaker: "Customer", eng: "Yes, I am. <span class='swappable'><i class='grammar-target'>I am looking </i> for a warm winter coat</span>.", jpn: "はい。暖かい冬用のコートを探しています。" },
-            { speaker: "Clerk", eng: "We have many coats over here. Do you like this black one?", jpn: "こちらにたくさんのコートがありますよ。こちらの黒いものはいかがですか？" },
-            { speaker: "Customer", eng: "It looks very nice. However, I think it is too big for me.", jpn: "とても素敵に見えます。しかしながら、私には大きすぎると思います。" },
-            { speaker: "Clerk", eng: "I see. <span class='swappable'>Do you need a <i class='grammar-target'>smaller</i> size</span>?", jpn: "なるほど。より小さいサイズが必要ですか？" },
-            { speaker: "Customer", eng: "Yes, please. Do you have a medium size?", jpn: "はい、お願いします。Mサイズはありますか？" },
-            { speaker: "Clerk", eng: "Let me check the back room. Yes, we have one medium coat.", jpn: "奥の部屋を確認させてください。はい、Mサイズのコートが1着あります。" },
-            { speaker: "Customer", eng: "Excellent. <span class='swappable'><i class='grammar-target'>Can I </i>try it on?</span>", jpn: "素晴らしい。試着してもいいですか？" },
-            { speaker: "Clerk", eng: "Of course. The fitting room is right behind you.", jpn: "もちろんです。試着室はすぐあなたの後ろにあります。" },
-            { speaker: "Customer", eng: "Thank you. ... It fits perfectly. I will buy this coat.", jpn: "ありがとう。…サイズがぴったり合います。このコートを買います。" },
-            { speaker: "Clerk", eng: "Great. How would you like to pay today?", jpn: "素晴らしいですね。本日はどのようにお支払いされますか？" },
-            { speaker: "Customer", eng: "I will pay with my credit card, please.", jpn: "クレジットカードで支払います、お願いします。" }
+            { speaker: "A", eng: "Hello, welcome to our store. <span class='swappable'>Are you looking for something special?</span>", jpn: "こんにちは、当店へようこそ。何か特別なものをお探しですか？" },
+            { speaker: "B", eng: "Yes, I am. <span class='swappable'>I am looking for a warm winter coat</span>.", jpn: "はい。暖かい冬用のコートを探しています。" },
+            { speaker: "A", eng: "We have many coats over here. Do you like this black <i class='grammar-target'>one</i>?", jpn: "こちらにたくさんのコートがありますよ。こちらの黒いものはいかがですか？" },
+            { speaker: "B", eng: "It looks very nice. However, <span class='swappable'>I think it is <i class='grammar-target'>too big for me</i>.</span>", jpn: "とても素敵に見えます。しかしながら、私には大きすぎると思います。" },
+            { speaker: "A", eng: "I see. <span class='swappable'>Do you need a smaller size</span>?", jpn: "なるほど。より小さいサイズが必要ですか？" },
+            { speaker: "B", eng: "Yes, please. Do you have a medium size?", jpn: "はい、お願いします。Mサイズはありますか？" },
+            { speaker: "A", eng: "<i class='grammar-target'>Let me</i> check the back room. Yes, we have one medium coat.", jpn: "奥の部屋を確認させてください。はい、Mサイズのコートが1着あります。" },
+            { speaker: "B", eng: "Excellent. <span class='swappable'>Can I try it on?</span>", jpn: "素晴らしい。試着してもいいですか？" },
+            { speaker: "A", eng: "Of course. <span class='swappable'>The fitting room is right behind you.</span>", jpn: "もちろんです。試着室はすぐあなたの後ろにあります。" },
+            { speaker: "B", eng: "Thank you. ... It fits perfectly. I will buy this coat.", jpn: "ありがとう。…サイズがぴったり合います。このコートを買います。" },
+            { speaker: "A", eng: "Great. <span class='swappable'>How would you like to pay today?</span>", jpn: "素晴らしいですね。本日はどのようにお支払いされますか？" },
+            { speaker: "B", eng: "<span class='swappable'>I will pay with my credit card, please.</span>", jpn: "クレジットカードで支払います、お願いします。" }
         ],
         dialogueStructure: [
             "Greet + Ask if they need help <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 助けが必要か尋ねる)</span>",
@@ -1226,71 +1227,102 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Looking for an item (商品を探す)", 
+                category: "1. [A] Offering help to a customer (客に助けを申し出る)", 
                 options: [
+                    { eng: "Are you looking for something special?", jpn: "何か特別なものをお探しですか？" },
+                    { eng: "Can I help you find anything today?", jpn: "本日何かお探しするのをお手伝いしましょうか？" },
+                    { eng: "Is there anything I can help you find?", jpn: "何かお探しのものはございますか？" }
+                ] 
+            },
+            { 
+                category: "2. [A] Offering a different size (別のサイズを提案する)", 
+                options: [
+                    { eng: "Do you need a smaller size?", jpn: "より小さいサイズが必要ですか？" },
+                    { eng: "Would you like to try a smaller size?", jpn: "より小さいサイズを試してみますか？" },
+                    { eng: "Shall I get you a smaller size?", jpn: "もっと小さいサイズをお持ちしましょうか？" }
+                ] 
+            },
+            { 
+                category: "3. [A] Directing someone to the fitting room (試着室へ案内する)", 
+                options: [
+                    { eng: "The fitting room is right behind you.", jpn: "試着室はすぐあなたの後ろにあります。" },
+                    { eng: "The changing rooms are right over there.", jpn: "試着室はすぐあちらにございます。" },
+                    { eng: "You can use the fitting room in the back.", jpn: "奥にある試着室をご利用いただけます。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Asking about payment methods (支払い方法を尋ねる)", 
+                options: [
+                    { eng: "How would you like to pay today?", jpn: "本日はどのようにお支払いされますか？" },
+                    { eng: "How are you paying today?", jpn: "本日のお支払い方法はいかがなさいますか？" },
+                    { eng: "Will that be cash or card?", jpn: "現金とカードのどちらでお支払いされますか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Saying what you are looking for (探しているものを伝える)", 
+                options: [
+                    { eng: "I am looking for a warm winter coat.", jpn: "暖かい冬用のコートを探しています。" },
                     { eng: "I'm trying to find a warm winter coat.", jpn: "暖かい冬用のコートを探しています。" },
-                    { eng: "I want to find a warm winter coat.", jpn: "暖かい冬用のコートを見つけたいです。" },
-                    { eng: "I'm in the market for a warm winter coat.", jpn: "暖かい冬用のコートを探しています。" }
+                    { eng: "I want to buy a warm winter coat.", jpn: "暖かい冬用のコートを買いたいのですが。" }
                 ] 
             },
             { 
-                category: "2. Offering a different size (別のサイズのシャツを提案する)", 
+                category: "6. [B] Saying clothes don't fit (服のサイズが合わないと伝える)", 
                 options: [
-                    { eng: "Shall I get you a smaller size?", jpn: "もっと小さいサイズにしましょうか？" },
-                    { eng: "Would you like a smaller size?", jpn: "より小さいサイズになさいますか？" },
-                    { eng: "Do you want me to get you a smaller size?", jpn: "もっと小さいサイズを用意しましょうか？" }
+                    { eng: "I think it is too big for me.", jpn: "私には大きすぎると思います。" },
+                    { eng: "This one is a little too large.", jpn: "これは少し大きすぎます。" },
+                    { eng: "It doesn't fit me very well.", jpn: "私にはあまりサイズが合いません。" }
                 ] 
             },
             { 
-                category: "3. Asking to try clothes on (服の試着をお願いする)", 
+                category: "7. [B] Asking to try clothes on (試着をお願いする)", 
                 options: [
-                    { eng: "Is it OK if I try this on?", jpn: "試着してもいいですか？" },
-                    { eng: "May I use the fitting room?", jpn: "試着室を使ってもいいですか？" },
-                    { eng: "I'd like to try this on.", jpn: "これを試着したいのですが。" }
+                    { eng: "Can I try it on?", jpn: "試着してもいいですか？" },
+                    { eng: "May I try this on, please?", jpn: "これを試着してもよろしいですか？" },
+                    { eng: "Is it okay if I try it on?", jpn: "試着しても大丈夫ですか？" }
                 ] 
             },
-{ 
-                category: "4. Asking about payment methods (お支払い方法についてのお問い合わせ)", 
+            { 
+                category: "8. [B] Stating your payment method (支払い方法を伝える)", 
                 options: [
-                    { eng: "Credit, please.", jpn: "クレジットカードでお願いします。" },
-                    { eng: "Do you take JCB?", jpn: "JCBは使えますか？" },
-                    { eng: "I'll just pay cash.", jpn: "現金で払います。" }
+                    { eng: "I will pay with my credit card, please.", jpn: "クレジットカードで支払います、お願いします。" },
+                    { eng: "I'd like to pay by credit card, please.", jpn: "クレジットカードで支払いたいのですが。" },
+                    { eng: "I'll use my credit card, thanks.", jpn: "クレジットカードを使います、ありがとう。" }
                 ] 
             }
-
         ],
         grammarPoints: [
             { 
-                point: "1. Present Continuous: Expressing current actions (現在進行形で表す現在の動作)", 
-                hint: "Use 'am/is/are + verb-ing' for things happening right now.", 
-                shortExample: "I am looking for a jacket.", 
-                explanation: "In the dialogue, the customer says 'I am looking for a warm winter coat.' The present continuous tense is used here to describe an action that is happening right now, at the moment of speaking.", 
-                explanationJpn: "対話の中で、客は「I am looking for a warm winter coat.（暖かい冬用のコートを探しています。）」と言います。ここでの現在進行形は、話しているまさに今起きている動作を描写するために使われています。", 
+                point: "1. Using 'one' to replace a noun (名詞の繰り返しを避ける代名詞 'one')", 
+                hint: "Use 'one' (or 'ones' for plural) instead of repeating a countable noun.", 
+                shortExample: "Do you like this black one?", 
+                explanation: "In the dialogue, the clerk says 'We have many coats over here. Do you like this black one?' Instead of repeating the word 'coat', we use 'one' after an adjective (like 'black' or 'smaller') to avoid sounding repetitive.", 
+                explanationJpn: "対話の中で、店員は「We have many coats over here. Do you like this black one?」と言っています。「coat」という言葉を繰り返す代わりに、形容詞（blackやsmallerなど）の後ろに「one」を使うことで、同じ言葉の繰り返しを避けます。", 
                 examples: [
-                    { eng: "I am looking for a new shirt.", jpn: "新しいシャツを探しています。" }, 
-                    { eng: "She is trying on the blue dress.", jpn: "彼女は青いドレスを試着しています。" }
+                    { eng: "I don't like the red shirt. I prefer the blue one.", jpn: "赤いシャツは好きではありません。青いほう（シャツ）が好きです。" }, 
+                    { eng: "These shoes are nice, but I want cheaper ones.", jpn: "これらの靴は素敵ですが、もっと安いもの（靴）が欲しいです。" }
                 ] 
             },
             { 
-                point: "2. Adjectives: Comparing 2 things (+ ER) (比較級 + ER)", 
-                hint: "Add '-er' to short adjectives to compare items.", 
-                shortExample: "Do you need a smaller size?", 
-                explanation: "The clerk asks for a 'smaller' size. When comparing two things (the coat they have vs. the coat they want), we add '-er' to one-syllable or short adjectives.", 
-                explanationJpn: "店員は「smaller（より小さい）」サイズが必要か尋ねています。2つのもの（持っているコートと欲しいコート）を比較するとき、1音節または短い形容詞には「-er」を付けます。", 
+                point: "2. Expressing problems: too + adjective + for + object pronoun (〜にとって…すぎる)", 
+                hint: "Use 'too + adjective + for + me/you/him/her/us/them' to explain why something doesn't work.", 
+                shortExample: "I think it is too big for me.", 
+                explanation: "When something is more than what is needed or wanted, use 'too + adjective'. Add 'for + object pronoun' (me, you, him, her, us, them) to show who has the problem.", 
+                explanationJpn: "何かが必要以上・望む以上であるときは「too + 形容詞」を使います。誰にとって問題なのかを示すために、後ろに「for + 目的格代名詞（me, you, him, her, us, them）」を付けます。", 
                 examples: [
-                    { eng: "Do you have a larger size?", jpn: "より大きなサイズはありますか？" }, 
-                    { eng: "I want a smaller one.", jpn: "より小さなものが欲しいです。" }
+                    { eng: "This jacket is too expensive for me.", jpn: "このジャケットは私には高すぎます。" }, 
+                    { eng: "Those trousers are too long for him.", jpn: "あのズボンは彼には長すぎます。" }
                 ] 
             },
             { 
-                point: "3. Modal Verbs: Polite Offers and Requests (丁寧な申し出と依頼)", 
-                hint: "Use 'Can I' to offer help or ask for permission.", 
-                shortExample: "Can I try it on?", 
-                explanation: "In the dialogue, the customer says 'Can I try it on?' to ask for permission. We use 'can' to make these polite everyday requests in stores.", 
-                explanationJpn: "対話の中で、客は許可を求めるために「Can I try it on?」と言います。店でのこうした丁寧な日常の依頼や許可を求める際には「can」を使います。", 
+                point: "3. Offering immediate action: 'Let me + verb' (すぐに〜します／〜させてください)", 
+                hint: "Use 'Let me + base verb' to say you will do something right now, similar to 'I will'.", 
+                shortExample: "Let me check the back room.", 
+                explanation: "In the dialogue, the clerk says 'Let me check the back room.' In customer service and everyday conversation, 'Let me + base verb' is a polite, natural way to say 'I will do this for you right now.'", 
+                explanationJpn: "対話の中で、店員は「Let me check the back room.（奥の部屋を確認させてください）」と言います。接客や日常会話では、「Let me + 動詞の原形」を使うと、「今すぐ私が〜します（I will）」と丁寧かつ自然に伝えることができます。", 
                 examples: [
-                    { eng: "Can I try this on?", jpn: "これを試着してもいいですか？" }, 
-                    { eng: "Can I help you find something?", jpn: "何かお探しするのをお手伝いしましょうか？" }
+                    { eng: "Let me find a medium size for you.", jpn: "Mサイズをお探ししますね。" }, 
+                    { eng: "Let me pack your items in a bag.", jpn: "商品を袋にお詰めしますね。" }
                 ] 
             }
         ],
@@ -1300,20 +1332,38 @@ pronunciation: {
         },
         homework: {
             vocab: [
-{ eng: "Be too tight", jpn: "きつすぎる", exEng: "These trousers are too tight; I need a larger size.", exJpn: "このズボンはきつすぎるので、もっと大きいサイズが必要です。" },																									
-{ eng: "Be too loose", jpn: "ゆるすぎる", exEng: "The sweater is too loose, so let's try a medium.", exJpn: "そのセーターはゆるすぎるので、Mサイズを試してみましょう。" },																									
-{ eng: "Match your shoes", jpn: "靴に合う（調和する）", exEng: "This brown belt will match your shoes nicely.", exJpn: "この茶色のベルトはあなたの靴にうまく合うでしょう。" },																									
-{ eng: "Suit someone", jpn: "人に似合う", exEng: "Bright yellow really suits you!", exJpn: "鮮やかな黄色はあなたに本当によく似合いますね！" },																									
-{ eng: "Check the size", jpn: "サイズを確認する", exEng: "Check the size on the label before buying the T-shirt.", exJpn: "Tシャツを買う前にラベルのサイズを確認してください。" },																									
-{ eng: "Find the right size", jpn: "ちょうどいいサイズを見つける", exEng: "I couldn't find the right size in blue, so I bought black.", exJpn: "青色でちょうどいいサイズが見つからなかったので、黒を買いました。" },																									
-{ eng: "Be out of stock", jpn: "在庫切れである", exEng: "I am sorry, that popular toy is currently out of stock.", exJpn: "申し訳ありませんが、その人気のおもちゃは現在在庫切れです。" },																									
-{ eng: "Be in stock", jpn: "在庫がある", exEng: "Let me check if the white sneakers are in stock.", exJpn: "白いスニーカーの在庫があるか確認させてください。" },																									
-{ eng: "Return an item", jpn: "商品を返品する", exEng: "You can return an item within thirty days of purchase.", exJpn: "購入から30日以内であれば商品を返品できます。" },																									
-{ eng: "Exchange an item", jpn: "商品を交換する", exEng: "I want to exchange an item for a smaller size.", exJpn: "商品を小さいサイズと交換したいです。" },																									
-{ eng: "Get a refund", jpn: "返金を受ける", exEng: "The toy was broken, so I went back to get a refund.", exJpn: "おもちゃが壊れていたので、返金を受けに戻りました。" },																									
-{ eng: "Show proof of purchase", jpn: "購入証明を見せる", exEng: "You must show proof of purchase to get your money back.", exJpn: "返金を受けるには購入証明を見せる必要があります。" },																									
-{ eng: "Speak to a salesperson", jpn: "販売員と話す", exEng: "Let's speak to a salesperson if we can't find the shoes.", exJpn: "靴が見つからなければ販売員と話しましょう。" },																									
-{ eng: "Ask for a recommendation", jpn: "おすすめを聞く", exEng: "I asked for a recommendation for a good birthday gift.", exJpn: "良い誕生日プレゼントのおすすめを聞きました。" },																									
+                { eng: "Be too tight", jpn: "きつすぎる", exEng: "These trousers are too tight; I need a larger size.", exJpn: "このズボンはきつすぎるので、もっと大きいサイズが必要です。" },
+                { eng: "Be too loose", jpn: "ゆるすぎる", exEng: "The sweater is too loose, so let's try a medium.", exJpn: "そのセーターはゆるすぎるので、Mサイズを試してみましょう。" },
+                { eng: "Match your shoes", jpn: "靴に合う（調和する）", exEng: "This brown belt will match your shoes nicely.", exJpn: "この茶色のベルトはあなたの靴にうまく合うでしょう。" },
+                { eng: "Suit someone", jpn: "人に似合う", exEng: "Bright yellow really suits you!", exJpn: "鮮やかな黄色はあなたに本当によく似合いますね！" },
+                { eng: "Check the size", jpn: "サイズを確認する", exEng: "Check the size on the label before buying the T-shirt.", exJpn: "Tシャツを買う前にラベルのサイズを確認してください。" },
+                { eng: "Find the right size", jpn: "ちょうどいいサイズを見つける", exEng: "I couldn't find the right size in blue, so I bought black.", exJpn: "青色でちょうどいいサイズが見つからなかったので、黒を買いました。" },
+                { eng: "Be out of stock", jpn: "在庫切れである", exEng: "I am sorry, that popular toy is currently out of stock.", exJpn: "申し訳ありませんが、その人気のおもちゃは現在在庫切れです。" },
+                { eng: "Be in stock", jpn: "在庫がある", exEng: "Let me check if the white sneakers are in stock.", exJpn: "白いスニーカーの在庫があるか確認させてください。" },
+                { eng: "Return an item", jpn: "商品を返品する", exEng: "You can return an item within thirty days of purchase.", exJpn: "購入から30日以内であれば商品を返品できます。" },
+                { eng: "Exchange an item", jpn: "商品を交換する", exEng: "I want to exchange an item for a smaller size.", exJpn: "商品を小さいサイズと交換したいです。" },
+                { eng: "Get a refund", jpn: "返金を受ける", exEng: "The toy was broken, so I went back to get a refund.", exJpn: "おもちゃが壊れていたので、返金を受けに戻りました。" },
+                { eng: "Show proof of purchase", jpn: "購入証明を見せる", exEng: "You must show proof of purchase to get your money back.", exJpn: "返金を受けるには購入証明を見せる必要があります。" },
+                { eng: "Speak to a salesperson", jpn: "販売員と話す", exEng: "Let's speak to a salesperson if we can't find the shoes.", exJpn: "靴が見つからなければ販売員と話しましょう。" },
+                { eng: "Ask for a recommendation", jpn: "おすすめを聞く", exEng: "I asked for a recommendation for a good birthday gift.", exJpn: "良い誕生日プレゼントのおすすめを聞きました。" }
+            ],
+            writingTask: { 
+                promptEng: "Write a short dialogue between a customer and a store clerk buying a jacket or shoes. Make sure to include: (1) 'too + adjective + for + object pronoun', (2) 'one' to replace a noun, and (3) 'Let me + verb'.", 
+                promptJpn: "ジャケットや靴を買う客と店員の短い対話を書いてください。(1)「too + 形容詞 + for + 目的格代名詞」、(2) 名詞の代わりになる「one」、(3)「Let me + 動詞」を必ず使ってください。" 
+            },
+            clickingGamesTitle: "Task 3: Grammar Practice (Sentence Builder)",
+            clickingGamesDesc: "Translate the 10 sentences to practice 'too + adjective + for + pronoun', 'one', and 'Let me'.",
+            clickingGames: [
+                { prompt: "それは私には大きすぎると思います。", target: "I think it is too big for me.", words: ["I", "think", "it", "is", "too", "big", "for", "me."] },
+                { prompt: "こちらの黒いもの（コート）はいかがですか？", target: "Do you like this black one?", words: ["Do", "you", "like", "this", "black", "one?"] },
+                { prompt: "奥の部屋を確認させてください（確認します）。", target: "Let me check the back room.", words: ["Let", "me", "check", "the", "back", "room."] },
+                { prompt: "このシャツは私にはきつすぎます。", target: "This shirt is too tight for me.", words: ["This", "shirt", "is", "too", "tight", "for", "me."] },
+                { prompt: "より小さいもの（サイズ）が欲しいです。", target: "I want a smaller one.", words: ["I", "want", "a", "smaller", "one."] },
+                { prompt: "別のサイズをお探ししますね（探させてください）。", target: "Let me find another size.", words: ["Let", "me", "find", "another", "size."] },
+                { prompt: "あの靴は彼には高すぎます。", target: "Those shoes are too expensive for him.", words: ["Those", "shoes", "are", "too", "expensive", "for", "him."] },
+                { prompt: "私は青いもの（ドレス）を試着したいです。", target: "I want to try on the blue one.", words: ["I", "want", "to", "try", "on", "the", "blue", "one."] },
+                { prompt: "在庫があるか確認させてください（確認します）。", target: "Let me check if it is in stock.", words: ["Let", "me", "check", "if", "it", "is", "in", "stock."] },
+                { prompt: "このセーターは彼女にはゆるすぎます。", target: "This sweater is too loose for her.", words: ["This", "sweater", "is", "too", "loose", "for", "her."] }
             ],
             extendedReading: {
                 title: "Task 4: Extended Reading (Customer Service in Retail)",
@@ -1495,18 +1545,18 @@ pronunciation: {
 { eng: "Pay in installments", jpn: "分割払いで支払う", exEng: "The store lets you pay in installments for expensive laptops.", exJpn: "その店では高価なノートパソコンを分割払いで支払うことができます。" },																									
         ],
         dialogue: [
-            { speaker: "Clerk", eng: "Hello, how can I help you today?", jpn: "こんにちは、本日はどのようなご用件でしょうか？" },
-            { speaker: "Customer", eng: "Hi. <span class='swappable'>I want to return this coffee machine.</span>", jpn: "こんにちは。このコーヒーマシンを返品したいです。" },
-            { speaker: "Clerk", eng: "I am sorry to hear that. <span class='swappable'>What is the problem with it?</span>", jpn: "それは残念です。それの何が問題ですか？" },
-            { speaker: "Customer", eng: "<i class='grammar-target'>I bought it yesterday</i>, but <span class='swappable'>it is broken. It does not turn on.</span>", jpn: "昨日買ったのですが、壊れています。電源が入りません。" },
-            { speaker: "Clerk", eng: "I apologize for the trouble. Do you have the receipt?", jpn: "ご迷惑をおかけして申し訳ありません。レシートはお持ちですか？" },
-            { speaker: "Customer", eng: "Yes, here is the receipt and the box.", jpn: "はい、こちらがレシートと箱です。" },
-            { speaker: "Clerk", eng: "Thank you. <i class='grammar-target'>Would you like a new machine</i>, or a refund?", jpn: "ありがとうございます。新しいマシンになさいますか、それとも返金になさいますか？" },
-            { speaker: "Customer", eng: "<span class='swappable'>I would like a refund, please.</span> I found a cheaper one online.", jpn: "返金をお願いします。オンラインでより安いものを見つけましたので。" },
-            { speaker: "Clerk", eng: "I understand. I will refund the money to your credit card.", jpn: "かしこまりました。クレジットカードにお金を返金いたします。" },
-            { speaker: "Customer", eng: "How long will that take?", jpn: "それはどれくらい時間がかかりますか？" },
-            { speaker: "Clerk", eng: "<i class='grammar-target'>It will take about three days</i>.", jpn: "約3日かかります。" },
-            { speaker: "Customer", eng: "Thank you for your help. Have a good day.", jpn: "助けていただきありがとうございます。良い一日を。" }
+            { speaker: "A", eng: "Hello, <span class='swappable'>how can I help you today?</span>", jpn: "こんにちは、本日はどのようなご用件でしょうか？" },
+            { speaker: "B", eng: "Hi. <span class='swappable'>I want to return this coffee machine.</span>", jpn: "こんにちは。このコーヒーマシンを返品したいです。" },
+            { speaker: "A", eng: "I am sorry to hear that. <span class='swappable'>What is the problem with it?</span>", jpn: "それは残念です。それの何が問題ですか？" },
+            { speaker: "B", eng: "<i class='grammar-target'>I bought it yesterday</i>, but <span class='swappable'>it is broken. It does not turn on.</span>", jpn: "昨日買ったのですが、壊れています。電源が入りません。" },
+            { speaker: "A", eng: "I apologize for the trouble. <span class='swappable'>Do you have the receipt?</span>", jpn: "ご迷惑をおかけして申し訳ありません。レシートはお持ちですか？" },
+            { speaker: "B", eng: "Yes, <span class='swappable'>here is the receipt and the box.</span>", jpn: "はい、こちらがレシートと箱です。" },
+            { speaker: "A", eng: "Thank you. <span class='swappable'><i class='grammar-target'>Would you like a new machine</i>, or a refund?</span>", jpn: "ありがとうございます。新しいマシンになさいますか、それとも返金になさいますか？" },
+            { speaker: "B", eng: "<span class='swappable'>I would like a refund, please.</span> I found a cheaper one online.", jpn: "返金をお願いします。オンラインでより安いものを見つけましたので。" },
+            { speaker: "A", eng: "I understand. I will refund the money to your credit card.", jpn: "かしこまりました。クレジットカードにお金を返金いたします。" },
+            { speaker: "B", eng: "How long will that take?", jpn: "それはどれくらい時間がかかりますか？" },
+            { speaker: "A", eng: "<i class='grammar-target'>It will take about three days</i>.", jpn: "約3日かかります。" },
+            { speaker: "B", eng: "Thank you for your help. Have a good day.", jpn: "助けていただきありがとうございます。良い一日を。" }
         ],
         dialogueStructure: [
             "Greet + Offer help <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 助けを申し出る)</span>",
@@ -1524,35 +1574,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating your goal (目的を述べる)", 
+                category: "1. [A] Offering help at the counter (カウンターで助けを申し出る)", 
                 options: [
-                    { eng: "Can I return this?", jpn: "これ、返品できますか？" },
-                    { eng: "I would like to return this item.", jpn: "このアイテムを返品したいのですが。" },
-                    { eng: "I need to return this.", jpn: "これを返品する必要があります。" }
-                ] 
-            },
-   { 
-                category: "2. Asking about the problem (問題について尋ねる)", 
-                options: [
-                    { eng: "What seems to be the problem?", jpn: "何が問題なのでしょうか？" },
-                    { eng: "What's wrong with it?", jpn: "それのどこが悪いんですか？" },
-                    { eng: "Why do you want to return it?", jpn: "なぜ返品したいのですか？" }
-                ] 
-            },          
-  { 
-                category: "3. Explaining the problem (問題を説明する)", 
-                options: [
-                    { eng: "It won't turn on.", jpn: "電源が入らない。" },
-                    { eng: "It's missing some parts.", jpn: "部品がいくつか欠けています。" },
-                    { eng: "It suddenly stopped working.", jpn: "突然動かなくなってしまいました。" }
+                    { eng: "How can I help you today?", jpn: "本日はどのようなご用件でしょうか？" },
+                    { eng: "What can I do for you today?", jpn: "本日はどのようなご用件でしょうか？" },
+                    { eng: "How may I assist you?", jpn: "何かお手伝いできることはございますか？" }
                 ] 
             },
             { 
-                category: "4. Choosing a refund (返金を選ぶ)", 
+                category: "2. [A] Asking about the problem (問題について尋ねる)", 
                 options: [
-                    { eng: "I'll just get the refund, thanks. ", jpn: "返金で大丈夫です。" },
-                    { eng: "Can I get a refund?", jpn: "返金してもらえますか？" },
-                    { eng: "I prefer to get my money back.", jpn: "お金を返してもらう方がいいです。" }
+                    { eng: "What is the problem with it?", jpn: "それの何が問題ですか？" },
+                    { eng: "What seems to be wrong with it?", jpn: "どこに不具合があるのでしょうか？" },
+                    { eng: "What is the issue with the item?", jpn: "その商品の問題点は何ですか？" }
+                ] 
+            },
+            { 
+                category: "3. [A] Asking for the receipt (レシートを求める)", 
+                options: [
+                    { eng: "Do you have the receipt?", jpn: "レシートはお持ちですか？" },
+                    { eng: "May I see your receipt, please?", jpn: "レシートを見せていただけますか？" },
+                    { eng: "Did you bring the receipt with you?", jpn: "レシートはご持参されましたか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Offering an exchange or a refund (交換か返金を提案する)", 
+                options: [
+                    { eng: "Would you like a new machine, or a refund?", jpn: "新しいマシンになさいますか、それとも返金になさいますか？" },
+                    { eng: "Do you want to exchange it, or get a refund?", jpn: "交換になさいますか、それとも返金をご希望ですか？" },
+                    { eng: "Would you prefer a replacement or your money back?", jpn: "交換品と返金のどちらがよろしいですか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Stating that you want to return an item (商品を返品したいと伝える)", 
+                options: [
+                    { eng: "I want to return this coffee machine.", jpn: "このコーヒーマシンを返品したいです。" },
+                    { eng: "I would like to return this item.", jpn: "この商品を返品したいのですが。" },
+                    { eng: "I need to return this coffee machine.", jpn: "このコーヒーマシンを返品する必要があります。" }
+                ] 
+            },
+            { 
+                category: "6. [B] Explaining that an item is broken (商品が壊れていると説明する)", 
+                options: [
+                    { eng: "It is broken. It does not turn on.", jpn: "壊れています。電源が入りません。" },
+                    { eng: "It doesn't work. It won't turn on.", jpn: "動きません。電源がつかないんです。" },
+                    { eng: "It stopped working and won't start.", jpn: "動かなくなってしまい、起動しません。" }
+                ] 
+            },
+            { 
+                category: "7. [B] Handing over the receipt (レシートを渡す)", 
+                options: [
+                    { eng: "Here is the receipt and the box.", jpn: "こちらがレシートと箱です。" },
+                    { eng: "Yes, I have the receipt right here.", jpn: "はい、ここにレシートがあります。" },
+                    { eng: "Here you go. Everything is in the box.", jpn: "どうぞ。すべて箱の中に入っています。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Requesting a refund (返金を希望する)", 
+                options: [
+                    { eng: "I would like a refund, please.", jpn: "返金をお願いします。" },
+                    { eng: "Can I get a refund, please?", jpn: "返金してもらえますか？" },
+                    { eng: "I'd prefer to get my money back.", jpn: "お金を返してもらう方がいいです。" }
                 ] 
             }
         ],
@@ -1908,32 +1990,11 @@ pronunciation: {
         }
     },
     {
-        id: 14, 
-        chapter: "Chapter 2: Shopping", 
-        type: "speakingtest", 
+        id: 14,
+        chapter: "Chapter 2: Shopping",
+        type: "speakingtest",
         title: "Lesson 014: Speaking Test - My Favorite Store",
         goal: "Prepare and deliver a short speech about your favorite store or shopping experience using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、お気に入りの店や買い物の経験についての短いスピーチを準備し、発表する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Sentence Stress for Contrast",
-    eng: "Put heavy vocal stress on the single most important noun in your opening sentence to grab attention (e.g., I want to talk about my FAVORITE store).",
-    jpn: "注意を引くために、最初の文の中で最も重要な名詞一つに強いアクセントを置きましょう（例：I want to talk about my FAVORITE store）。"
-},
-        vocab: [
-  { eng: "Receive a package", jpn: "荷物を受け取る", exEng: "I stayed home all morning to receive a package.", exJpn: "荷物を受け取るために午前中ずっと家にいました。" },																									
-{ eng: "Open a box", jpn: "箱を開ける", exEng: "Use scissors carefully when you open a box.", exJpn: "箱を開けるときは注意してハサミを使ってください。" },																									
-{ eng: "Check for damage", jpn: "破損がないか確認する", exEng: "Check for damage as soon as your new mirror arrives.", exJpn: "新しい鏡が届いたらすぐに破損がないか確認してください。" },																									
-{ eng: "Send something back", jpn: "商品を返送する", exEng: "If the shoes don't fit, you can send them back for free.", exJpn: "靴が合わなければ、無料で返送することができます。" },																									
-{ eng: "Print a return label", jpn: "返品用ラベルを印刷する", exEng: "Log into your account to print a return label.", exJpn: "返品用ラベルを印刷するにはアカウントにログインしてください。" },																									
-{ eng: "Drop off a return", jpn: "返品物を預ける（発送する）", exEng: "I need to drop off a return at the post office today.", exJpn: "今日、郵便局で返品物を発送する必要があります。" },																									
-{ eng: "Get store credit", jpn: "ストアクレジット（店内の金券）を受け取る", exEng: "Without a receipt, they can only give you store credit.", exJpn: "レシートがない場合は、ストアクレジットしかお渡しできません。" },																									
-{ eng: "Use a gift voucher", jpn: "商品券を使う", exEng: "I used a gift voucher to buy three new novels.", exJpn: "新しい小説を3冊買うために商品券を使いました。" },																									
-{ eng: "Save receipts", jpn: "レシートを取っておく", exEng: "My dad saves receipts in an envelope to track his spending.", exJpn: "父は支出を記録するために封筒にレシートを取っておいています。" },																									
-{ eng: "Check your bill", jpn: "明細（請求額）を確認する", exEng: "Check your bill to make sure you weren't charged twice.", exJpn: "二重請求されていないか明細を確認してください。" },																									
-{ eng: "Spot a pricing error", jpn: "価格の間違いに気づく", exEng: "I spotted a pricing error and told the cashier politely.", exJpn: "価格の間違いに気づいたので、レジ係に丁寧に伝えました。" },																									
-{ eng: "Ask for a price match", jpn: "他店対抗価格（価格合わせ）を頼む", exEng: "This store will give a price match if you show a cheaper ad.", exJpn: "もっと安い広告を見せれば、この店は他店対抗価格にしてくれます。" },																									
-{ eng: "Buy seasonal fruit", jpn: "旬の果物を買う", exEng: "It is cheaper and tastier to buy seasonal fruit.", exJpn: "旬の果物を買うほうが安くて美味しいです。" },																									
-{ eng: "Shop at a night market", jpn: "ナイトマーケットで買い物をする", exEng: "We loved shopping at a night market during our trip to Taiwan.", exJpn: "台湾旅行中、ナイトマーケットで買い物をするのが大好きでした。" },																									
-        ],
         prompt: { 
             main: "Describe your favorite store or a great shopping experience.", 
             bulletPoints: [
@@ -1948,52 +2009,7 @@ pronunciation: {
   jpn: "今日は、私のお気に入りの店について話します。それは「シティ・ブックス」という大きな本屋です。私の町の駅の隣にあります。\n\n静かで、本がたくさんあるので、私はこの店が好きです。中には小さなカフェがあり、静かな音楽が流れています。人が多すぎないので、ゆっくり歩くことができます。店員さんはとても親切です。いつも本を探すのを手伝ってくれます。\n\n例えば先月、私は料理の本が欲しかったです。店員さんが、きれいな写真があるいい本を見つけてくれました。私はそれを買い、カフェでお茶を飲みながら新しい本を読みました。とてもいい午後でした。\n\n静かで店員さんが優しいので、シティ・ブックスは私のお気に入りの店です。週末にリラックスするのに一番いい場所です。" 
 },
         homework: {
-            vocab: [
-               { eng: "Taste street food", jpn: "屋台の食べ物を味わう", exEng: "You can taste street food while browsing the outdoor stalls.", exJpn: "屋外の屋台を見て回りながら、屋台の食べ物を味わうことができます。" },																									
-{ eng: "Bargain with a vendor", jpn: "露天商と値段交渉する", exEng: "She smiled and bargained with a vendor for a handmade scarf.", exJpn: "彼女は笑顔で露天商と手作りのスカーフの値段交渉をしました。" },																									
-{ eng: "Buy handmade crafts", jpn: "手作り工芸品を買う", exEng: "Tourists like to buy handmade crafts as special memories.", exJpn: "観光客は特別な思い出として手作り工芸品を買うのが好きです。" },																									
-{ eng: "Support small businesses", jpn: "小規模ビジネスを応援する", exEng: "Shopping at the local bookshop helps support small businesses.", exJpn: "地元の本屋で買い物をすることは小規模ビジネスを応援することにつながります。" },																									
-{ eng: "Avoid plastic bags", jpn: "レジ袋を避ける（使わない）", exEng: "I carry a backpack when shopping to avoid plastic bags.", exJpn: "レジ袋を使わないように、買い物のときはリュックサックを持ち歩きます。" },																									
-{ eng: "Buy eco-friendly products", jpn: "環境に優しい製品を買う", exEng: "Many shoppers now choose to buy eco-friendly products.", exJpn: "現在、多くの買い物客が環境に優しい製品を選ぶようになっています。" },																									
-{ eng: "Refill a container", jpn: "容器に詰め替える", exEng: "At zero-waste shops, you can refill a container with soap.", exJpn: "ゼロウェイスト店では、容器に石鹸を詰め替えることができます。" },																									
-{ eng: "Browse online catalogs", jpn: "オンラインカタログを閲覧する", exEng: "I often browse online catalogs while riding the train.", exJpn: "電車に乗っている間、よくオンラインカタログを閲覧します。" },																									
-{ eng: "Save items to a wishlist", jpn: "欲しいものリストに商品を保存する", exEng: "Save items to a wishlist and wait for them to go on sale.", exJpn: "欲しいものリストに商品を保存して、セールになるのを待ちましょう。" },																									
-{ eng: "Get a back-in-stock alert", jpn: "再入荷通知を受け取る", exEng: "Sign up with your email to get a back-in-stock alert.", exJpn: "再入荷通知を受け取るためにメールアドレスを登録してください。" },																									
-{ eng: "Checkout as a guest", jpn: "ゲストとして会計する", exEng: "You don't need an account; just checkout as a guest.", exJpn: "アカウントは必要ありません。ゲストとして会計してください。" },																									
-{ eng: "Save your shipping address", jpn: "配送先住所を保存する", exEng: "Save your shipping address to make future orders faster.", exJpn: "今後の注文を速くするために配送先住所を保存してください。" },																									
-{ eng: "Choose express delivery", jpn: "速達配送を選ぶ", exEng: "Choose express delivery if you need the gift by tomorrow.", exJpn: "明日までにプレゼントが必要な場合は速達配送を選んでください。" },																									
-{ eng: "Pick up in store", jpn: "店舗で受け取る", exEng: "Order online and pick up in store within two hours.", exJpn: "オンラインで注文して、2時間以内に店舗で受け取れます。" },																									
-            ],
-            writingTask: { promptEng: "Write your own short speech describing your favorite store. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたのお気に入りの店を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 8-13)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "これは私の新しいシャツです。", target: "This is my new shirt.", words: ["This", "is", "my", "new", "shirt."] },
-                { prompt: "これらは私の靴です。", target: "These are my shoes.", words: ["These", "are", "my", "shoes."] },
-                { prompt: "あれはとても大きな店です。", target: "That is a very big store.", words: ["That", "is", "a", "very", "big", "store."] },
-                { prompt: "両方のシャツが美しいです。", target: "Both shirts are beautiful.", words: ["Both", "shirts", "are", "beautiful."] },
-                { prompt: "どちらの選択肢も安くありません。", target: "Neither option is cheap.", words: ["Neither", "option", "is", "cheap."] },
-                { prompt: "私は暖かいジャケットを探しています。", target: "I am looking for a warm jacket.", words: ["I", "am", "looking", "for", "a", "warm", "jacket."] },
-                { prompt: "これを試着してもいいですか？", target: "Can I try this on?", words: ["Can", "I", "try", "this", "on?"] },
-                { prompt: "より大きなサイズはありますか？", target: "Do you have a larger size?", words: ["Do", "you", "have", "a", "larger", "size?"] },
-                { prompt: "今日は昨日より良いです。", target: "Today is better than yesterday.", words: ["Today", "is", "better", "than", "yesterday."] },
-                { prompt: "この映画はあの映画より悪いです。", target: "This movie is worse than that movie.", words: ["This", "movie", "is", "worse", "than", "that", "movie."] },
-                { prompt: "これは私のものです。", target: "This is mine.", words: ["This", "is", "mine."] },
-                { prompt: "私は100円しか持っていません。", target: "I have only 100 yen.", words: ["I", "have", "only", "100", "yen."] },
-                { prompt: "私は昨日それを買いました。", target: "I bought it yesterday.", words: ["I", "bought", "it", "yesterday."] },
-                { prompt: "新しいマシンになさいますか？", target: "Would you like a new machine?", words: ["Would", "you", "like", "a", "new", "machine?"] },
-                { prompt: "約3日かかります。", target: "It will take about three days.", words: ["It", "will", "take", "about", "three", "days."] },
-                { prompt: "あなたの服装はかっこよく見えます。", target: "Your outfit looks cool.", words: ["Your", "outfit", "looks", "cool."] },
-                { prompt: "彼女は俳優のように見えます。", target: "She looks like an actor.", words: ["She", "looks", "like", "an", "actor."] },
-                { prompt: "私はファッションに興味があります。", target: "I am interested in fashion.", words: ["I", "am", "interested", "in", "fashion."] },
-                { prompt: "私がこれまでに見た中で最悪の状況です。", target: "It is the worst situation I have ever seen.", words: ["It", "is", "the", "worst", "situation", "I", "have", "ever", "seen."] },
-                { prompt: "トラックが遅れるので、食べ物がありません。", target: "Because the trucks are late, we have no food.", words: ["Because", "the", "trucks", "are", "late,", "we", "have", "no", "food."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Value of Local Shops)",
-                eng: "Shopping districts are the heart of many cities. When you visit a new town, walking down the main shopping street is a great way to learn about the local culture. In big cities, you can find massive shopping malls. These malls are like small indoor cities. They have hundreds of stores, movie theaters, and large food courts. You can spend the whole day there without going outside. Malls are very convenient, especially when the weather is rainy or cold.\n\nHowever, many people prefer small, local shops. Small neighborhoods usually have special streets with independent bakeries, bookstores, and clothing shops. The owners of these shops often know their customers by name. When you buy bread from the local baker, you can chat about the weather or the daily news. This creates a strong feeling of community. Small shops might not have everything, but they offer unique items that you cannot find in a big mall. The staff will give you excellent service because they truly care about their business.\n\nToday, local shops are fighting to survive against online shopping. Buying things on the internet is very fast, but it does not support your local town. If everyone shops online, the small neighborhood stores will have to close. Because of this, many people are choosing to 'shop local'. They buy their fruit at the weekend market and their books at the corner store. By spending money in our own neighborhoods, we can keep our towns lively, colorful, and full of friendly faces. A good local shop is much more than just a place to buy things; it is a place to connect with other people.",
-                jpn: "ショッピング地区は多くの都市の心臓部です。新しい町を訪れたとき、メインの商店街を歩くことは、地元の文化について学ぶための素晴らしい方法です。大都市では、巨大なショッピングモールを見つけることができます。これらのモールは小さな屋内の都市のようなものです。そこには何百もの店、映画館、そして大きなフードコートがあります。外に出ることなく、一日中そこで過ごすことができます。特に天気が雨や寒い時、モールはとても便利です。\n\nしかし、多くの人が小さな地元のお店を好みます。小さな近隣地域には通常、独立したパン屋、書店、服屋が並ぶ特別な通りがあります。これらの店のオーナーはしばしば顧客を名前で知っています。地元のパン屋でパンを買うとき、天気や日々のニュースについておしゃべりすることができます。これは強いコミュニティの感覚を生み出します。小さな店には全てが揃っているわけではないかもしれませんが、大きなモールでは見つけられないユニークなアイテムを提供しています。彼らは自分たちのビジネスを本当に大切にしているため、スタッフは素晴らしいサービスを提供してくれます。\n\n今日、地元のお店はオンラインショッピングに対抗して生き残るために戦っています。インターネットで物を買うのはとても速いですが、あなたの地元の町をサポートすることにはなりません。もし全員がオンラインで買い物をすれば、近所の小さな店は閉めなければならなくなります。このため、多くの人が「地元で買い物をする（ショップ・ローカル）」ことを選んでいます。彼らは週末の市場で果物を買い、角の店で本を買います。自分たちの近所でお金を使うことで、私たちは町を活気に満ち、カラフルで、親しみやすい顔でいっぱいに保つことができます。良い地元のお店は、単に物を買う場所というだけでなく、他の人々とつながる場所なのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing your favorite store. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたのお気に入りの店を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -2166,18 +2182,18 @@ pronunciation: {
 { eng: "Get a virus", jpn: "ウイルスに感染する", exEng: "Do not click strange links, or your PC might get a virus.", exJpn: "変なリンクをクリックしないでください、パソコンがウイルスに感染するかもしれません。" },																									
         ],
         dialogue: [
-            { speaker: "Developer A", eng: "Hi. Do you have a minute? I <i class='grammar-target'>need to </i>talk to you.", jpn: "こんにちは。ちょっといいですか？お話しする必要があります。" },
-            { speaker: "QA Tester B", eng: "Sure. <span class='swappable'>What's up?</span>", jpn: "もちろん。どうしたの？" },
-            { speaker: "Developer A", eng: "<span class='swappable'>The new app <i class='grammar-target'>stopped</i> working yesterday.</span>", jpn: "新しいアプリが昨日、動かなくなりました。" },
-            { speaker: "QA Tester B", eng: "Really? Did you test it <i class='grammar-target'>yourself</i>?", jpn: "本当ですか？あなた自身でテストしましたか？" },
-            { speaker: "Developer A", eng: "Yes, <span class='swappable'>I <i class='grammar-target'>checked</i> it last night.", jpn: "はい、昨夜確認しました。" },
-            { speaker: "QA Tester B", eng: "What did the screen show?", jpn: "画面には何が表示されましたか？" },
-            { speaker: "Developer A", eng: "<span class='swappable'>It <i class='grammar-target'>showed</i> a black error screen.</span>", jpn: "黒いエラー画面が表示されました。" },
-            { speaker: "QA Tester B", eng: "Did the app fix <i class='grammar-target'>itself</i>?", jpn: "アプリは自然に（それ自体で）直りましたか？" },
-            { speaker: "Developer A", eng: "No, it stayed black for an hour.", jpn: "いいえ、1時間黒いままでした。" },
-            { speaker: "QA Tester B", eng: "Okay, <span class='swappable'>I will look at the code today</span>.", jpn: "わかりました、今日コードを見てみます。" },
-            { speaker: "Developer A", eng: "Thank you. Please tell me the result.", jpn: "ありがとう。結果を教えてください。" },
-            { speaker: "QA Tester B", eng: "I will send you a message later.", jpn: "後でメッセージを送ります。" }
+            { speaker: "A", eng: "Hi. <span class='swappable'>Do you have a minute?</span> I <i class='grammar-target'>need to</i> talk to you.", jpn: "こんにちは。ちょっといいですか？お話しする必要があります。" },
+            { speaker: "B", eng: "Sure. <span class='swappable'>What's up?</span>", jpn: "もちろん。どうしたの？" },
+            { speaker: "A", eng: "<span class='swappable'>The new app <i class='grammar-target'>stopped</i> working yesterday.</span>", jpn: "新しいアプリが昨日、動かなくなりました。" },
+            { speaker: "B", eng: "Really? <span class='swappable'>Did you test it <i class='grammar-target'>yourself</i>?</span>", jpn: "本当ですか？あなた自身でテストしましたか？" },
+            { speaker: "A", eng: "Yes, <span class='swappable'>I <i class='grammar-target'>checked</i> it last night.</span>", jpn: "はい、昨夜確認しました。" },
+            { speaker: "B", eng: "<span class='swappable'>What did the screen show?</span>", jpn: "画面には何が表示されましたか？" },
+            { speaker: "A", eng: "<span class='swappable'>It <i class='grammar-target'>showed</i> a black error screen.</span>", jpn: "黒いエラー画面が表示されました。" },
+            { speaker: "B", eng: "Did the app fix <i class='grammar-target'>itself</i>?", jpn: "アプリは自然に（それ自体で）直りましたか？" },
+            { speaker: "A", eng: "No, it stayed black for an hour.", jpn: "いいえ、1時間黒いままでした。" },
+            { speaker: "B", eng: "Okay, <span class='swappable'>I will look at the code today.</span>", jpn: "わかりました、今日コードを見てみます。" },
+            { speaker: "A", eng: "Thank you. Please tell me the result.", jpn: "ありがとう。結果を教えてください。" },
+            { speaker: "B", eng: "I will send you a message later.", jpn: "後でメッセージを送ります。" }
         ],
         dialogueStructure: [
             "Greet + Ask for time to talk <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 話す時間を求める)</span>",
@@ -2195,35 +2211,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Asking what the topic of conversatio  is (会話の話題が何なのかを尋ねる)", 
+                category: "1. [A] Asking if a colleague is free (同僚に時間があるか尋ねる)", 
                 options: [
-                    { eng: "What would you like to talk about?", jpn: "どんなことについてお話ししましょうか？" },
-                    { eng: "What do you need?", jpn: "ご用件は何でしょうか？" },
-                    { eng: "How can I help?", jpn: "何かお手伝いできることはありますか？" }
-                ] 
-            },
- { 
-                category: "2. Saying something isn't working correctly (「何かが正しく機能していない」と言うこと)", 
-                options: [
-                    { eng: "The website is playing up.", jpn: "ウェブサイトがうまく動いていません。" },
-                    { eng: "The website isn't working correctly.", jpn: "ウェブサイトが正常に動作していません。" },
-                    { eng: "The website is acting strange.", jpn: "このウェブサイトが何かおかしい。" }
-                ] 
-            },           
- { 
-                category: "3. Reporting what you saw (目撃したことを報告する)", 
-                options: [
-                    { eng: "All I saw was a black error screen.", jpn: "目に入ったのは、真っ黒なエラー画面だけだった." },
-                    { eng: "The screen displayed an error message.", jpn: "画面にエラーメッセージが表示された。" },
-                    { eng: "There was just a black error screen.", jpn: "ただ、黒いエラー画面が表示されただけだった。" }
+                    { eng: "Do you have a minute?", jpn: "ちょっといいですか（1分ほど時間がありますか）？" },
+                    { eng: "Are you free for a second?", jpn: "少しだけ時間がありますか？" },
+                    { eng: "Do you have a moment to talk?", jpn: "少し話す時間はありますか？" }
                 ] 
             },
             { 
-                category: "4. Saying you will try to solve a problem 「問題を解決するよう努める」と言うこと", 
+                category: "2. [A] Reporting that software stopped working (ソフトが動かなくなったと報告する)", 
                 options: [
-                    { eng: "I'll see what I can do.", jpn: "できることをやってみます。" },
-                    { eng: "I have a look at it.", jpn: "ちょっと見てみます。" },
-                    { eng: "Let me take a look and see what I can do.", jpn: "ちょっと確認してみますので、できることがあれば対応させていただきます。" }
+                    { eng: "The new app stopped working yesterday.", jpn: "新しいアプリが昨日、動かなくなりました。" },
+                    { eng: "The new app crashed yesterday.", jpn: "新しいアプリが昨日、クラッシュしました。" },
+                    { eng: "The new app broke down yesterday.", jpn: "新しいアプリが昨日、故障しました。" }
+                ] 
+            },
+            { 
+                category: "3. [A] Confirming that you checked the issue (問題を確認したと伝える)", 
+                options: [
+                    { eng: "I checked it last night.", jpn: "昨夜確認しました。" },
+                    { eng: "I tested it last night.", jpn: "昨夜テストしました。" },
+                    { eng: "I looked at it last night.", jpn: "昨夜見てみました。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Describing what appeared on the screen (画面に表示されたものを説明する)", 
+                options: [
+                    { eng: "It showed a black error screen.", jpn: "黒いエラー画面が表示されました。" },
+                    { eng: "A black error screen appeared.", jpn: "黒いエラー画面が現れました。" },
+                    { eng: "The screen displayed an error message.", jpn: "画面にエラーメッセージが表示されました。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking what a colleague wants to talk about (用件を尋ねる)", 
+                options: [
+                    { eng: "What's up?", jpn: "どうしたの？" },
+                    { eng: "What's going on?", jpn: "何かあったの？" },
+                    { eng: "What do you want to talk about?", jpn: "どんなことについて話したいの？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking if they tested it themselves (自分でテストしたか尋ねる)", 
+                options: [
+                    { eng: "Did you test it yourself?", jpn: "あなた自身でテストしましたか？" },
+                    { eng: "Did you check it on your own?", jpn: "自分で確認しましたか？" },
+                    { eng: "Did you try running it yourself?", jpn: "自分で動かしてみましたか？" }
+                ] 
+            },
+            { 
+                category: "7. [B] Asking what was on the screen (画面に何が表示されたか尋ねる)", 
+                options: [
+                    { eng: "What did the screen show?", jpn: "画面には何が表示されましたか？" },
+                    { eng: "What appeared on your screen?", jpn: "画面に何が現れましたか？" },
+                    { eng: "What kind of error did you see?", jpn: "どんな種類のエラーが見えましたか？" }
+                ] 
+            },
+            { 
+                category: "8. [B] Promising to check the code (コードを確認すると約束する)", 
+                options: [
+                    { eng: "I will look at the code today.", jpn: "今日コードを見てみます。" },
+                    { eng: "I'll check the code today.", jpn: "今日コードを確認します。" },
+                    { eng: "Let me inspect the code today.", jpn: "今日コードを調査させてください。" }
                 ] 
             }
         ],
@@ -2475,18 +2523,18 @@ pronunciation: {
 { eng: "Turn up the volume", jpn: "音量を上げる", exEng: "Turn up the volume; I cannot hear what she is saying.", exJpn: "音量を上げてください。彼女が何を言っているか聞こえません。" },																									
         ],
         dialogue: [
-            { speaker: "Manager", eng: "I heard you just finished the project. <span class='swappable'>How did it go?</span>", jpn: "「そのプロジェクト、ちょうど終わったって聞いたんだけど。どうだった？" },
-            { speaker: "Worker", eng: "It went very <i class='grammar-target'>well</i>.", jpn: "大変順調に進みました。" },
-            { speaker: "Manager", eng: "But we had a small delay last week. What happened?", jpn: "しかし、先週小さな遅れがありました。何があったのですか？" },
-            { speaker: "Worker", eng: "We lost</i> two days <i class='grammar-target'>because of</i> a network error.", jpn: "ネットワークエラーのせいで2日間を失いました。" },
-            { speaker: "Manager", eng: "I see. Did the team fix it <i class='grammar-target'>quickly?</i>", jpn: "なるほど。チームはそれを素早く直しましたか？" },
-            { speaker: "Worker", eng: "Yes, they did</i> a great job. They found</i> a simple solution.", jpn: "はい、彼らは素晴らしい仕事をしました。シンプルな解決策を見つけました。" },
-            { speaker: "Manager", eng: "<span class='swappable'>Good stuff!</span> What did the client say?", jpn: "それは良いですね。クライアントは何と言っていましたか？" },
-            { speaker: "Worker", eng: "I <i class='grammar-target'>just</i> spoke to the client. <span class='swappable'>They love the new design.</span>", jpn: "ちょうどクライアントと話しました。彼らは新しいデザインを気に入っています。" },
-            { speaker: "Manager", eng: "Excellent. Did we stay under the budget?", jpn: "素晴らしい。予算内に収まりましたか？" },
-            { speaker: "Worker", eng: "<span class='swappable'>We spent</i> a little extra money </span><i class='grammar-target'>because of</i> the overtime.", jpn: "残業のせいで、少し余分にお金を使いました。" },
-            { speaker: "Manager", eng: "That is okay. We made</i> a great product.", jpn: "それは大丈夫です。私たちは素晴らしい製品を作りました。" },
-            { speaker: "Worker", eng: "Thank you. I will write the final report now.", jpn: "ありがとうございます。今から最終報告書を書きます。" }
+            { speaker: "A", eng: "I heard you just finished the project. <span class='swappable'>How did it go?</span>", jpn: "そのプロジェクト、ちょうど終わったって聞いたんだけど。どうだった？" },
+            { speaker: "B", eng: "<span class='swappable'>It went very <i class='grammar-target'>well</i>.</span>", jpn: "大変順調に進みました。" },
+            { speaker: "A", eng: "But we had a small delay last week. <span class='swappable'>What happened?</span>", jpn: "しかし、先週小さな遅れがありました。何があったのですか？" },
+            { speaker: "B", eng: "<span class='swappable'>We lost two days <i class='grammar-target'>because of</i> a network error.</span>", jpn: "ネットワークエラーのせいで2日間を失いました。" },
+            { speaker: "A", eng: "I see. Did the team fix it <i class='grammar-target'>quickly</i>?", jpn: "なるほど。チームはそれを素早く直しましたか？" },
+            { speaker: "B", eng: "Yes, they did a great job. They found a simple solution.", jpn: "はい、彼らは素晴らしい仕事をしました。シンプルな解決策を見つけました。" },
+            { speaker: "A", eng: "<span class='swappable'>Good stuff!</span> What did the client say?", jpn: "それは良いですね。クライアントは何と言っていましたか？" },
+            { speaker: "B", eng: "I <i class='grammar-target'>just</i> spoke to the client. <span class='swappable'>They love the new design.</span>", jpn: "ちょうどクライアントと話しました。彼らは新しいデザインを気に入っています。" },
+            { speaker: "A", eng: "Excellent. <span class='swappable'>Did we stay under the budget?</span>", jpn: "素晴らしい。予算内に収まりましたか？" },
+            { speaker: "B", eng: "<span class='swappable'>We spent a little extra money</span> <i class='grammar-target'>because of</i> the overtime.", jpn: "残業のせいで、少し余分にお金を使いました。" },
+            { speaker: "A", eng: "That is okay. We made a great product.", jpn: "それは大丈夫です。私たちは素晴らしい製品を作りました。" },
+            { speaker: "B", eng: "Thank you. I will write the final report now.", jpn: "ありがとうございます。今から最終報告書を書きます。" }
         ],
         dialogueStructure: [
             "Ask about recently completed project <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(最近完了したプロジェクトについてお問い合わせください)</span>",
@@ -2504,40 +2552,69 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Asking about the status of a finished poject (プロジェクトの結果を述べる)", 
+                category: "1. [A] Asking how a project went (プロジェクトの進み具合を尋ねる)", 
                 options: [
-                    { eng: "How did the project go?", jpn: "プロジェクトはどのように進みましたか？" },
-                    { eng: "How was the project?", jpn: "プロジェクトはどうでしたか？" },
-                    { eng: "How did the project turn out?", jpn: "そのプロジェクトは、どうなったのですか？" }
+                    { eng: "How did it go?", jpn: "どうでしたか？" },
+                    { eng: "How did the project turn out?", jpn: "プロジェクトはどうなりましたか？" },
+                    { eng: "How was the project?", jpn: "プロジェクトはどうでしたか？" }
                 ] 
             },
             { 
-                category: "2. Reacting to good news (遅延の理由を説明する)", 
+                category: "2. [A] Asking what caused a problem (何が起きたのか尋ねる)", 
                 options: [
-                    { eng: "That's good to hear.", jpn: "それはよかったですね。" },
-                    { eng: "Glad to hear it!.", jpn: "それはよかったですね！" },
-                    { eng: "I’m pleased to hear that.", jpn: "それは嬉しいですね。" }
+                    { eng: "What happened?", jpn: "何があったのですか？" },
+                    { eng: "What went wrong?", jpn: "何がうまくいかなかったのですか？" },
+                    { eng: "What caused the delay?", jpn: "遅れの原因は何でしたか？" }
                 ] 
             },
-{ 
-                category: "3. Reporting what someone said (誰かの発言を伝える))", 
-                options: [
-                   { eng: "They said [We love it!]. ", jpn: "「すごく気に入ったよ！」って言ってたよ。" },
-                    { eng: "They said that they love it.", jpn: "彼らは「すごく気に入った」と言っていました。" },
-                    { eng: "They told me that they love it.", jpn: "彼らは、それが大好きだと言ってくれました。" }
-                ] 
-            },
-
             { 
-                category: "4. Saying you went over budget (予算を超えたと言うこと)", 
+                category: "3. [A] Reacting to good news (良い知らせに反応する)", 
                 options: [
-                    { eng: "We went a little over budget. ", jpn: "予算を少しオーバーしてしまいました。" },
-                    { eng: "We ran a bit over budget.", jpn: "予算を少しオーバーしてしまいました。" },
-                    { eng: "We spent a bit more than planned.", jpn: "予定より少し多く使ってしまった。。" }
+                    { eng: "Good stuff!", jpn: "それは良いですね！" },
+                    { eng: "That's good to hear.", jpn: "それを聞いて安心しました。" },
+                    { eng: "Glad to hear it!", jpn: "それはよかったです！" }
                 ] 
-
+            },
+            { 
+                category: "4. [A] Asking about the budget (予算について尋ねる)", 
+                options: [
+                    { eng: "Did we stay under the budget?", jpn: "予算内に収まりましたか？" },
+                    { eng: "Were we within budget?", jpn: "予算の範囲内でしたか？" },
+                    { eng: "Did we keep to the budget?", jpn: "予算通りに収まりましたか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Reporting that a project went well (プロジェクトが順調だったと報告する)", 
+                options: [
+                    { eng: "It went very well.", jpn: "大変順調に進みました。" },
+                    { eng: "Everything went smoothly.", jpn: "すべてスムーズに進みました。" },
+                    { eng: "The project was a big success.", jpn: "プロジェクトは大成功でした。" }
+                ] 
+            },
+            { 
+                category: "6. [B] Explaining the reason for a delay (遅れの理由を説明する)", 
+                options: [
+                    { eng: "We lost two days because of a network error.", jpn: "ネットワークエラーのせいで2日間を失いました。" },
+                    { eng: "We were delayed because of a network error.", jpn: "ネットワークエラーのために遅れました。" },
+                    { eng: "We fell behind schedule because of a network error.", jpn: "ネットワークエラーのせいで予定より遅れました。" }
+                ] 
+            },
+            { 
+                category: "7. [B] Reporting positive client feedback (クライアントの好評を伝える)", 
+                options: [
+                    { eng: "They love the new design.", jpn: "彼らは新しいデザインを気に入っています。" },
+                    { eng: "They are really happy with the new design.", jpn: "彼らは新しいデザインにとても満足しています。" },
+                    { eng: "They liked the new design a lot.", jpn: "彼らは新しいデザインをとても気に入っていました。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Saying you went slightly over budget (予算を少し超えたと伝える)", 
+                options: [
+                    { eng: "We spent a little extra money", jpn: "少し余分にお金を使いました" },
+                    { eng: "We went a little over budget", jpn: "予算を少しオーバーしてしまいました" },
+                    { eng: "We spent a bit more than planned", jpn: "予定より少し多く使ってしまいました" }
+                ] 
             }
-
         ],
         grammarPoints: [
             { 
@@ -2891,32 +2968,11 @@ expressions: [
         }
     },
     {
-        id: 21, 
-        chapter: "Chapter 3: IT Problems", 
-        type: "speakingtest", 
+        id: 21,
+        chapter: "Chapter 3: IT Problems",
+        type: "speakingtest",
         title: "Lesson 021: Speaking Test - An Incident Report",
         goal: "Give an incident report for a resolved tech issue using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、解決した技術的な問題についての障害レポート（インシデントレポート）を発表する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Phrasing and Thought Groups",
-    eng: "Break long explanatory sentences into smaller 'thought groups'. Pause briefly between these groups so your listener can easily understand the problem.",
-    jpn: "長い説明の文は、小さな「意味のまとまり」に分割しましょう。聞き手が問題を簡単に理解できるように、これらのまとまりの間で短くポーズを置きます。"
-},
-        vocab: [
-  { eng: "Clean the camera lens", jpn: "カメラのレンズを拭く", exEng: "Clean the camera lens if your photos look cloudy.", exJpn: "写真が曇って見える場合はカメラのレンズを拭いてください。" },																									
-{ eng: "Camera is blurry", jpn: "カメラがぼやけている", exEng: "Tap the screen to focus when the camera is blurry.", exJpn: "カメラがぼやけているときはピントを合わせるために画面をタップしてください。" },																									
-{ eng: "Run out of battery", jpn: "バッテリーがなくなる", exEng: "Bring a charger so you do not run out of battery.", exJpn: "バッテリーがなくならないように充電器を持ってきてください。" },																									
-{ eng: "Use a power bank", jpn: "モバイルバッテリーを使う", exEng: "I use a power bank when I travel all day.", exJpn: "一日中旅行するときはモバイルバッテリーを使います。" },																									
-{ eng: "Cable is too short", jpn: "ケーブルが短すぎる", exEng: "This charging cable is too short to reach my bed.", exJpn: "この充電ケーブルは短すぎてベッドまで届きません。" },																									
-{ eng: "Cable is broken", jpn: "ケーブルが断線している（壊れている）", exEng: "My phone is not charging because the cable is broken.", exJpn: "ケーブルが壊れているため、スマホが充電されません。" },																									
-{ eng: "Plug into the wall", jpn: "壁のコンセントに差し込む", exEng: "Plug into the wall to charge your laptop faster.", exJpn: "ノートパソコンを速く充電するには壁のコンセントに差し込んでください。" },																									
-{ eng: "Check the plug", jpn: "プラグを確認する", exEng: "Check the plug if the printer has no power.", exJpn: "プリンターの電源が入らない場合はプラグを確認してください。" },																									
-{ eng: "Turn off the monitor", jpn: "モニターの電源を切る", exEng: "Turn off the monitor before you leave the room.", exJpn: "部屋を出る前にモニターの電源を切ってください。" },																									
-{ eng: "Computer is noisy", jpn: "パソコンがうるさい", exEng: "My computer is noisy when I play big games.", exJpn: "大きなゲームをするとき、パソコンがうるさくなります。" },																									
-{ eng: "Fan is loud", jpn: "ファン（冷却装置）の音が大きい", exEng: "The fan is loud because the laptop is working very hard.", exJpn: "ノートパソコンがフル稼働しているため、ファンの音が大きいです。" },																									
-{ eng: "Clean out dust", jpn: "ホコリを掃除する", exEng: "Clean out dust from your PC every year so it stays cool.", exJpn: "パソコンを涼しく保つために毎年ホコリを掃除してください。" },																									
-{ eng: "Put on headphones", jpn: "ヘッドホンをつける", exEng: "Put on headphones so you do not bother your family.", exJpn: "家族の邪魔にならないようにヘッドホンをつけてください。" },																									
-{ eng: "Check the sound settings", jpn: "サウンド設定を確認する", exEng: "Check the sound settings if no music comes out.", exJpn: "音楽が流れない場合はサウンド設定を確認してください。" },																									
-        ],
         prompt: { 
             main: "Describe a tech problem you fixed.", 
             bulletPoints: [
@@ -2926,57 +2982,12 @@ pronunciation: {
                 "Explain why fixing this problem was important"
             ] 
         },
-exampleSpeech: { 
+        exampleSpeech: { 
             eng: "Today, I will talk about a big computer problem I fixed. The company website was broken. Customers could not buy things.\n\nThis happened last Tuesday morning. I went to the office. My boss was worried. First, I checked the server. It was fine. Next, I checked the code. A new worker made a mistake. They deleted an important file. Because of this, the website stopped working.\n\nFixing this was very important. The website is our biggest store. When it is broken, we lose money. I found the old file and put it back. After that, the website worked again right away.\n\nI think this was a good lesson. We must be careful. Now, we have a new rule to keep the files safe.", 
             jpn: "今日は、私が直した大きなコンピュータの問題について話します。会社のウェブサイトが壊れました。お客さんは物を買うことができませんでした。\n\nこれは先週の火曜日の朝に起きました。会社に行くと、上司は心配していました。まず、サーバーを見ました。サーバーは大丈夫でした。次に、コードを見ました。新しい人がミスをしました。大切なファイルを消してしまったのです。それで、ウェブサイトが止まりました。\n\nウェブサイトは一番大きなお店なので、直すことは大切でした。ウェブサイトが止まると、会社はお金を失います。私は古いファイルを見つけて、元に戻しました。その後、ウェブサイトはすぐにまた動きました。\n\nこれは良い勉強になったと思います。私たちは気をつけなければなりません。今、ファイルを安全にするための新しいルールがあります。" 
         },
         homework: {
-            vocab: [
-        { eng: "Unmute the sound", jpn: "ミュート（消音）を解除する", exEng: "Click the speaker icon to unmute the sound.", exJpn: "ミュートを解除するにはスピーカーのアイコンをクリックしてください。" },																									
-{ eng: "Send a voice message", jpn: "ボイスメッセージを送る", exEng: "I send a voice message when I am too tired to type.", exJpn: "文字を打つのに疲れすぎているときはボイスメッセージを送ります。" },																									
-{ eng: "Write a text message", jpn: "テキストメッセージを書く", exEng: "Write a text message to tell her you arrived safely.", exJpn: "無事到着したことを伝えるためにテキストメッセージを書いてください。" },																									
-{ eng: "Send a group message", jpn: "グループメッセージを送る", exEng: "Send a group message to invite everyone to the party.", exJpn: "全員をパーティーに招待するためにグループメッセージを送ってください。" },																									
-{ eng: "Leave a group chat", jpn: "グループチャットを抜ける", exEng: "You can leave a group chat if there are too many messages.", exJpn: "メッセージが多すぎる場合はグループチャットを抜けることができます。" },																									
-{ eng: "Turn off message alerts", jpn: "メッセージ通知をオフにする", exEng: "Turn off message alerts while you are studying.", exJpn: "勉強している間はメッセージ通知をオフにしてください。" },																									
-{ eng: "Update your profile", jpn: "プロフィールを更新する", exEng: "Update your profile with a new picture and your city.", exJpn: "新しい写真と住んでいる街でプロフィールを更新してください。" },																									
-{ eng: "Change your username", jpn: "ユーザー名を変更する", exEng: "You can only change your username once a month.", exJpn: "ユーザー名は月に1回しか変更できません。" },																									
-{ eng: "Log in with your email", jpn: "メールアドレスでログインする", exEng: "Log in with your email and password to see your orders.", exJpn: "注文を見るにはメールアドレスとパスワードでログインしてください。" },																									
-{ eng: "Stay logged in", jpn: "ログインしたままにする", exEng: "Check this box to stay logged in on your home computer.", exJpn: "自宅のパソコンでログインしたままにするにはこのボックスにチェックを入れてください。" },																									
-{ eng: "Account is locked", jpn: "アカウントがロックされている", exEng: "My account is locked because I forgot my password.", exJpn: "パスワードを忘れたため、アカウントがロックされています。" },																									
-{ eng: "Get help online", jpn: "オンラインで助けを得る", exEng: "You can get help online by chatting with our team.", exJpn: "私たちのチームとチャットすることでオンラインで助けを得ることができます。" },																									
-{ eng: "Read the help page", jpn: "ヘルプページを読む", exEng: "Read the help page to learn how to use the new app.", exJpn: "新しいアプリの使い方を学ぶためにヘルプページを読んでください。" },																									
-{ eng: "Follow the steps", jpn: "手順に従う", exEng: "Follow the steps on the screen to install the new program.", exJpn: "新しいプログラムをインストールするには画面の手順に従ってください。" },																									
-            ],
-            writingTask: { promptEng: "Write your own short speech describing an incident or problem you fixed. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが直した出来事や問題を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 15-20)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "昨日コードを確認しました。", target: "I checked the code yesterday.", words: ["I", "checked", "the", "code", "yesterday."] },
-                { prompt: "システムが動くのを止めました。", target: "The system stopped working.", words: ["The", "system", "stopped", "working."] },
-                { prompt: "私たちは昨日バグを見つけました。", target: "We found the bug yesterday.", words: ["We", "found", "the", "bug", "yesterday."] },
-                { prompt: "私自身でコンピューターを直しました。", target: "I fixed the computer myself.", words: ["I", "fixed", "the", "computer", "myself."] },
-                { prompt: "私が若かった頃、人々は家から働くことができませんでした。", target: "When I was young, people could not work from home.", words: ["When", "I", "was", "young,", "people", "could", "not", "work", "from", "home."] },
-                { prompt: "彼らは多くのデータを保存することができませんでした。", target: "They could not save a lot of data.", words: ["They", "could", "not", "save", "a", "lot", "of", "data."] },
-                { prompt: "90年代には、オフィスに高速インターネットはありませんでした。", target: "In the 90s, offices did not have fast internet.", words: ["In", "the", "90s,", "offices", "did", "not", "have", "fast", "internet."] },
-                { prompt: "昨日サーバーが壊れました。", target: "The server broke yesterday.", words: ["The", "server", "broke", "yesterday."] },
-                { prompt: "バグのせいでシステムがクラッシュしました。", target: "The system crashed because of a bug.", words: ["The", "system", "crashed", "because", "of", "a", "bug."] },
-                { prompt: "ちょうどプロジェクトを終わらせました。", target: "I just finished the project.", words: ["I", "just", "finished", "the", "project."] },
-                { prompt: "誰かがデータベースを削除しました。", target: "Someone deleted the database.", words: ["Someone", "deleted", "the", "database."] },
-                { prompt: "私たちは助けるために何もできません。", target: "We can do nothing to help.", words: ["We", "can", "do", "nothing", "to", "help."] },
-                { prompt: "彼はデータベースを削除しました、それは名前を保持していたものです。", target: "He deleted the database, which was holding the names.", words: ["He", "deleted", "the", "database,", "which", "was", "holding", "the", "names."] },
-                { prompt: "夕食を食べる前に手を洗いました。", target: "I washed my hands before I had dinner.", words: ["I", "washed", "my", "hands", "before", "I", "had", "dinner."] },
-                { prompt: "仕事が終わった後に彼女に電話しました。", target: "I called her after I finished work.", words: ["I", "called", "her", "after", "I", "finished", "work."] },
-                { prompt: "まず、私は本を読みました。", target: "First, I read my book.", words: ["First,", "I", "read", "my", "book."] },
-                { prompt: "最後に、私たちはテストを終えました。", target: "Finally, we finished the test.", words: ["Finally,", "we", "finished", "the", "test."] },
-                { prompt: "テレビで面白いものは何もありません。", target: "There is nothing interesting on TV.", words: ["There", "is", "nothing", "interesting", "on", "TV."] },
-                { prompt: "それは私の人生で最悪の日でした。", target: "It was the worst day of my life.", words: ["It", "was", "the", "worst", "day", "of", "my", "life."] },
-                { prompt: "これが私の最大のミスです。", target: "This is my biggest mistake.", words: ["This", "is", "my", "biggest", "mistake."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Post-Mortem Report)",
-                eng: "In the business world, things go wrong. Servers crash, internet connections fail, and employees make typing mistakes. When a big problem happens, fixing it quickly is the first step. The IT team must find the bug, restart the system, or recover the lost files. However, after the fire is out and the system is back online, the job is not truly finished. The most important step comes next: the incident report.\n\nIn the tech industry, an incident report is often called a \"post-mortem.\" This is a document that explains exactly what happened during the disaster. A good post-mortem has several parts. First, it states the problem clearly. For example, \"The website went offline for two hours on Tuesday.\" Next, it explains the timeline. It shows when the problem started, when the team noticed it, and when it was finally fixed. After that, the report must explain the true cause. It is very important to be honest in this section. If someone deleted a file by accident, the report must say so. The goal is not to punish the worker; the goal is to understand the weakness in the system.\n\nFinally, the most important part of the report is the \"action plan.\" The team must decide what changes they will make to stop the same problem in the future. They might write new rules, buy better software, or create automatic backups. By writing clear and honest incident reports, a company turns a terrible mistake into a valuable lesson. This process helps the team build stronger, safer systems over time.",
-                jpn: "ビジネスの世界では、物事がうまくいかないことがあります。サーバーがクラッシュし、インターネット接続が失敗し、従業員がタイプミスをします。大きな問題が起きた時、それを素早く修正することが最初のステップです。ITチームはバグを見つけるか、システムを再起動するか、失われたファイルを復元しなければなりません。しかし、火が消え、システムがオンラインに戻った後も、仕事は本当には終わっていません。最も重要なステップが次にやってきます。障害レポート（インシデントレポート）です。\n\nテクノロジー業界では、インシデントレポートはしばしば「ポストモーテム（事後検証）」と呼ばれます。これは、惨事の間に正確に何が起こったかを説明する文書です。優れたポストモーテムにはいくつかの部分があります。まず、問題を明確に述べます。例えば、「ウェブサイトが火曜日に2時間オフラインになりました」などです。次に、タイムラインを説明します。問題がいつ始まり、チームがいつそれに気づき、そしていつ最終的に修正されたかを示します。その後、レポートは本当の原因を説明しなければなりません。このセクションでは正直であることが非常に重要です。もし誰かが誤ってファイルを削除したのなら、レポートにはそう書かなければなりません。目標は労働者を罰することではなく、システムの弱点を理解することです。\n\n最後に、レポートの最も重要な部分は「行動計画（アクションプラン）」です。チームは、将来同じ問題を防ぐためにどのような変更を加えるかを決定しなければなりません。新しいルールを書いたり、より良いソフトウェアを買ったり、自動バックアップを作成したりするかもしれません。明確で正直なインシデントレポートを書くことで、企業はひどいミスを貴重な教訓へと変えます。このプロセスは、チームが時間とともにより強力で安全なシステムを構築するのに役立ちます。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing an incident or problem you fixed. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが直した出来事や問題を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -3149,18 +3160,18 @@ pronunciation: {
 { eng: "Stay at a hotel", jpn: "ホテルに泊まる", exEng: "We will stay at a hotel near the beach for four nights.", exJpn: "私たちはビーチの近くのホテルに4泊します。" },																									
         ],
         dialogue: [
-            { speaker: "Guest", eng: "Hello. <span class='swappable'>I have a reservation</span> under the name Smith.", jpn: "こんにちは。スミスという名前で予約をしています。" },
-            { speaker: "Clerk", eng: "Welcome, Mr. Smith. <span class='swappable'>May I see your passport?</span>", jpn: "ようこそ、スミス様。パスポートを拝見できますか？" },
-            { speaker: "Guest", eng: "Here it is. Can I smoke in my room?", jpn: "はい、どうぞ。部屋でタバコは吸えますか？" },
-            { speaker: "Clerk", eng: "I am sorry, but you <i class='grammar-target'>can't</i> smoke</span> in the rooms. It is a non-smoking hotel.", jpn: "申し訳ありませんが、お部屋での喫煙はできません（禁止されています）。禁煙のホテルです。" },
-            { speaker: "Guest", eng: "Okay, I understand. <span class='swappable'>What time is breakfast?</span>", jpn: "わかりました、理解しました。朝食は何時ですか？" },
-            { speaker: "Clerk", eng: "Breakfast is served <i class='grammar-target'>from</i> 7 AM <i class='grammar-target'>to</i> 10 AM in the lobby.", jpn: "朝食はロビーにて午前7時から午前10時まで提供されます。" },
-            { speaker: "Guest", eng: "Great. Do you have a pool?", jpn: "素晴らしい。プールはありますか？" },
-            { speaker: "Clerk", eng: "Yes, the pool on the roof is open <i class='grammar-target'>until</i> 9 PM.", jpn: "はい、屋上のプールは午後9時まで開いています。" },
-            { speaker: "Guest", eng: "That is good to know. Are there any pool rules?", jpn: "それを知れてよかったです。プールのルールは何かありますか？" },
-            { speaker: "Clerk", eng: "Yes. <span class='swappable'><i class='grammar-target'>When</i> you use the pool, you must wear a swimming cap.</span>", jpn: "はい。プールを利用する時は、水泳帽を被らなければなりません。" },
-            { speaker: "Guest", eng: "Okay. Can I go to my room now?", jpn: "わかりました。もう部屋に行ってもいいですか？" },
-            { speaker: "Clerk", eng: "Yes. Here is your key. Enjoy your stay.", jpn: "はい。こちらが鍵です。ご滞在をお楽しみください。" }
+            { speaker: "A", eng: "Hello. <span class='swappable'>I have a reservation</span> under the name Smith.", jpn: "こんにちは。スミスという名前で予約をしています。" },
+            { speaker: "B", eng: "Welcome, Mr. Smith. <span class='swappable'>May I see your passport?</span>", jpn: "ようこそ、スミス様。パスポートを拝見できますか？" },
+            { speaker: "A", eng: "Here it is. <span class='swappable'>Can I smoke in my room?</span>", jpn: "はい、どうぞ。部屋でタバコは吸えますか？" },
+            { speaker: "B", eng: "<span class='swappable'>I am sorry, but you <i class='grammar-target'>can't</i> smoke</span> in the rooms. It is a non-smoking hotel.", jpn: "申し訳ありませんが、お部屋での喫煙はできません（禁止されています）。禁煙のホテルです。" },
+            { speaker: "A", eng: "Okay, I understand. <span class='swappable'>What time is breakfast?</span>", jpn: "わかりました、理解しました。朝食は何時ですか？" },
+            { speaker: "B", eng: "<span class='swappable'>Breakfast is served <i class='grammar-target'>from</i> 7 AM <i class='grammar-target'>to</i> 10 AM</span> in the lobby.", jpn: "朝食はロビーにて午前7時から午前10時まで提供されます。" },
+            { speaker: "A", eng: "Great. Do you have a pool?", jpn: "素晴らしい。プールはありますか？" },
+            { speaker: "B", eng: "Yes, the pool on the roof is open <i class='grammar-target'>until</i> 9 PM.", jpn: "はい、屋上のプールは午後9時まで開いています。" },
+            { speaker: "A", eng: "That is good to know. <span class='swappable'>Are there any pool rules?</span>", jpn: "それを知れてよかったです。プールのルールは何かありますか？" },
+            { speaker: "B", eng: "Yes. <span class='swappable'><i class='grammar-target'>When</i> you use the pool, you must wear a swimming cap.</span>", jpn: "はい。プールを利用する時は、水泳帽を被らなければなりません。" },
+            { speaker: "A", eng: "Okay. Can I go to my room now?", jpn: "わかりました。もう部屋に行ってもいいですか？" },
+            { speaker: "B", eng: "Yes. Here is your key. Enjoy your stay.", jpn: "はい。こちらが鍵です。ご滞在をお楽しみください。" }
         ],
         dialogueStructure: [
             "State your reservation <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(予約があることを伝える)</span>",
@@ -3178,35 +3189,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating a reservation (予約を伝える)", 
+                category: "1. [A] Stating a reservation at check-in (チェックイン時に予約を伝える)", 
                 options: [
-                    { eng: "I have a reservation.", jpn: "予約しています。" },
-                    { eng: "I booked a room.", jpn: "部屋を予約しました。" },
-                    { eng: "I reserved a room.", jpn: "部屋を予約しました。" }
+                    { eng: "I have a reservation", jpn: "予約をしています" },
+                    { eng: "I booked a room", jpn: "部屋を予約しました" },
+                    { eng: "I reserved a room", jpn: "部屋を予約してあります" }
                 ] 
             },
             { 
-                category: "2. Asking to see a document (書類の提示を求める)", 
+                category: "2. [A] Asking if something is allowed (許可されているか尋ねる)", 
                 options: [
-                    { eng: "Can I see your passport?", jpn: "パスポートを見せていただけますか？" },
-                    { eng: "Could you please show me your passport?", jpn: "パスポートを見せていただけますか？" },
-                    { eng: "May I have your passport?", jpn: "パスポートをお見せいただけますか？" }
+                    { eng: "Can I smoke in my room?", jpn: "部屋でタバコは吸えますか？" },
+                    { eng: "Is smoking allowed in the room?", jpn: "部屋での喫煙は許可されていますか？" },
+                    { eng: "Am I allowed to smoke in my room?", jpn: "部屋で喫煙してもいいですか？" }
                 ] 
             },
             { 
-                category: "3. Asking about schedules (スケジュールについて尋ねる)", 
+                category: "3. [A] Asking about meal times (食事の時間を尋ねる)", 
                 options: [
-                    { eng: "What time is breakfast served?", jpn: "朝食は何時から提供されますか？" },
-                    { eng: "When does breakfast start?", jpn: "朝食はいつから始まりますか？" },
-                    { eng: "When is breakfast until?", jpn: "朝食はいつまで提供されていますか？" }
+                    { eng: "What time is breakfast?", jpn: "朝食は何時ですか？" },
+                    { eng: "When does breakfast start?", jpn: "朝食は何時から始まりますか？" },
+                    { eng: "What hours is breakfast served?", jpn: "朝食は何時から何時までですか？" }
                 ] 
             },
-     { 
-                category: "4. Expressing rules (ルールの表現)", 
+            { 
+                category: "4. [A] Asking about facility rules (施設のルールを尋ねる)", 
                 options: [
-                    { eng: "Please make sure to wear a swimming cap.", jpn: "必ず水泳帽を着用してください。" },
-                    { eng: "You can't use the pool unless you wear a swimming cap.", jpn: "水泳帽をかぶらないと、プールは利用できません。" },
-                    { eng: "You can't use the pool without a swimming cap.", jpn: "水泳帽を着用しないと、プールは利用できません。" }
+                    { eng: "Are there any pool rules?", jpn: "プールのルールは何かありますか？" },
+                    { eng: "What are the rules for the pool?", jpn: "プールの規則は何ですか？" },
+                    { eng: "Do I need to follow any rules at the pool?", jpn: "プールで守るべきルールはありますか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking to see a travel document (身分証やパスポートの提示を求める)", 
+                options: [
+                    { eng: "May I see your passport?", jpn: "パスポートを拝見できますか？" },
+                    { eng: "Can I see your passport, please?", jpn: "パスポートを見せていただけますか？" },
+                    { eng: "Could you show me your passport?", jpn: "パスポートをお見せいただけますか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Politely refusing permission (許可できないと丁寧に伝える)", 
+                options: [
+                    { eng: "I am sorry, but you can't smoke", jpn: "申し訳ありませんが、喫煙はできません" },
+                    { eng: "I'm afraid smoking is not allowed", jpn: "恐れ入りますが、喫煙は禁止されております" },
+                    { eng: "Sorry, you are not allowed to smoke", jpn: "すみませんが、タバコは吸えません" }
+                ] 
+            },
+            { 
+                category: "7. [B] Giving service hours (営業・提供時間を案内する)", 
+                options: [
+                    { eng: "Breakfast is served from 7 AM to 10 AM", jpn: "朝食は午前7時から午前10時まで提供されます" },
+                    { eng: "Breakfast is open from 7 AM to 10 AM", jpn: "朝食は午前7時から10時まで開いています" },
+                    { eng: "We serve breakfast between 7 AM and 10 AM", jpn: "午前7時から10時の間に朝食をご用意しています" }
+                ] 
+            },
+            { 
+                category: "8. [B] Explaining a facility rule (施設のルールを説明する)", 
+                options: [
+                    { eng: "When you use the pool, you must wear a swimming cap.", jpn: "プールを利用する時は、水泳帽を被らなければなりません。" },
+                    { eng: "You have to wear a swimming cap in the pool.", jpn: "プールでは水泳帽を着用しなければなりません。" },
+                    { eng: "Please make sure to wear a swimming cap in the pool.", jpn: "プールでは必ず水泳帽を着用してください。" }
                 ] 
             }
         ],
@@ -3448,16 +3491,16 @@ pronunciation: {
 { eng: "Go on a cruise", jpn: "クルーズ旅行に行く", exEng: "My parents are going on a cruise around the Mediterranean Sea.", exJpn: "両親は地中海を巡るクルーズ旅行に行きます。" },																									
         ],
         dialogue: [
-            { speaker: "Passenger", eng: "Excuse me. I think I missed my train.", jpn: "すみません。電車に乗り遅れたと思います。" },
-            { speaker: "Clerk", eng: "Which train <i class='grammar-target'>were you planning </i>to take?", jpn: "どの電車に乗る予定でしたか？" },
-            { speaker: "Passenger", eng: "\"The 9:15 to Central.\"", jpn: "9時15分発の中央駅行きです。" },
-            { speaker: "Clerk", eng: "Yeah, <span class='swappable'>that train has already departed.</span> But you <i class='grammar-target'>don't need to </i> worry. The next train leaves in ten minutes from the same platform so <span class='swappable'>just wait there.</span>", jpn: "ええ、その電車はすでに出発しました。でも心配する必要はありません。次の電車が10分後に同じホームから出発するので、そこで待っていてください。" },
-            { speaker: "Passenger", eng: "Oh, that's good. Do I need a new ticket?", jpn: "ああ、それは良かったです。新しい切符は必要ですか？" },
-            { speaker: "Clerk", eng: "No, <span class='swappable'>you don't need to buy a new ticket</span>.", jpn: "いいえ、新しい切符を買う必要はありません。" },
-            { speaker: "Passenger", eng: "Will the next train be crowded?", jpn: "次の電車は混んでいますか？" },
-            { speaker: "Clerk", eng: "It is a weekday, so <span class='swappable'>it <i class='grammar-target'>should</i> be quite empty.</span>", jpn: "平日ですので、かなり空いているはずです。" },
-            { speaker: "Passenger", eng: "Okay, I understand. Thank you for your help.", jpn: "わかりました。助けていただきありがとうございます。" },
-            { speaker: "Clerk", eng: "You are welcome. Have a safe trip.", jpn: "どういたしまして。お気をつけて。" }
+            { speaker: "A", eng: "Excuse me. <span class='swappable'>I think I missed my train.</span>", jpn: "すみません。電車に乗り遅れたと思います。" },
+            { speaker: "B", eng: "Which train <i class='grammar-target'>were you planning</i> to take?", jpn: "どの電車に乗る予定でしたか？" },
+            { speaker: "A", eng: "The 9:15 to Central.", jpn: "9時15分発の中央駅行きです。" },
+            { speaker: "B", eng: "Yeah, <span class='swappable'>that train has already departed.</span> But you <i class='grammar-target'>don't need to</i> worry. The next train leaves in ten minutes from the same platform, so <span class='swappable'>just wait there.</span>", jpn: "ええ、その電車はすでに出発しました。でも心配する必要はありません。次の電車が10分後に同じホームから出発するので、そこで待っていてください。" },
+            { speaker: "A", eng: "Oh, that's good. <span class='swappable'>Do I need a new ticket?</span>", jpn: "ああ、それは良かったです。新しい切符は必要ですか？" },
+            { speaker: "B", eng: "No, <span class='swappable'>you don't need to buy a new ticket.</span>", jpn: "いいえ、新しい切符を買う必要はありません。" },
+            { speaker: "A", eng: "<span class='swappable'>Will the next train be crowded?</span>", jpn: "次の電車は混んでいますか？" },
+            { speaker: "B", eng: "It is a weekday, so <span class='swappable'>it <i class='grammar-target'>should</i> be quite empty.</span>", jpn: "平日ですので、かなり空いているはずです。" },
+            { speaker: "A", eng: "Okay, I understand. <span class='swappable'>Thank you for your help.</span>", jpn: "わかりました。助けていただきありがとうございます。" },
+            { speaker: "B", eng: "You are welcome. Have a safe trip.", jpn: "どういたしまして。お気をつけて。" }
         ],
         dialogueStructure: [
             "Get attention + State a problem <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(注意を引く ＋ 問題を述べる)</span>",
@@ -3472,37 +3515,68 @@ pronunciation: {
             "> Reply to thanks + Wish a good trip <span class='jpn-text'>(お礼に返答する ＋ 良い旅を祈る)</span>"
         ],
         expressions: [
- { 
-                category: "1. Saying a train has left (「電車が出発した」と言う)", 
+            { 
+                category: "1. [A] Saying you missed your train (電車に乗り遅れたと伝える)", 
                 options: [
-                    { eng: "That train has already left.", jpn: "その列車はもう発車してしまった。" },
-                    { eng: "I'm afraid that train's already gone", jpn: "残念ながら、その電車はもう発車してしまったようです。" },
-                    { eng: "That one has already pulled out of the station.", jpn: "あれはすでに駅を出てしまいました。。" }
-                ] 
-            },
-           
- { 
-                category: "2. Giving simple advice (アドバイスを求める)", 
-                options: [
-                    { eng: "Please wait right there.", jpn: "そのままそこでお待ちください" },
-                    { eng: "All you need to do is wait there.", jpn: "あとはそこで待っていればよいだけです。" },
-                    { eng: "You can just wait there.", jpn: "そこで待っていてください。" }
+                    { eng: "I think I missed my train.", jpn: "電車に乗り遅れたと思います。" },
+                    { eng: "I missed the train I wanted to catch.", jpn: "乗りたかった電車に乗り遅れました。" },
+                    { eng: "It looks like I missed my train.", jpn: "電車に乗り遅れてしまったようです。" }
                 ] 
             },
             { 
-                category: "3. Expressing a lack of necessity (必要性がないことを示す)", 
+                category: "2. [A] Asking if a new ticket is required (新しい切符が必要か尋ねる)", 
                 options: [
-                    { eng: "Buying a new ticket isn't necessary.", jpn: "新しいチケットを購入する必要はありません。" },
+                    { eng: "Do I need a new ticket?", jpn: "新しい切符は必要ですか？" },
+                    { eng: "Do I have to buy another ticket?", jpn: "別の切符を買わなければなりませんか？" },
+                    { eng: "Can I use the same ticket?", jpn: "同じ切符を使えますか？" }
+                ] 
+            },
+            { 
+                category: "3. [A] Asking if the train will be busy (電車が混雑するか尋ねる)", 
+                options: [
+                    { eng: "Will the next train be crowded?", jpn: "次の電車は混んでいますか？" },
+                    { eng: "Is the next train usually busy?", jpn: "次の電車は普段混んでいますか？" },
+                    { eng: "Will there be many people on the next train?", jpn: "次の電車は人が多いでしょうか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Thanking station staff (駅員にお礼を言う)", 
+                options: [
+                    { eng: "Thank you for your help.", jpn: "助けていただきありがとうございます。" },
+                    { eng: "Thanks a lot for helping me.", jpn: "助けてくれて本当にありがとう。" },
+                    { eng: "I appreciate your help.", jpn: "ご親切に感謝します。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Saying a train has already left (電車がすでに出発したと伝える)", 
+                options: [
+                    { eng: "That train has already departed.", jpn: "その電車はすでに出発しました。" },
+                    { eng: "That train has already left.", jpn: "その列車はもう発車してしまいました。" },
+                    { eng: "I'm afraid that train is already gone.", jpn: "残念ながら、その電車はもう行ってしまいました。" }
+                ] 
+            },
+            { 
+                category: "6. [B] Telling a passenger where to wait (乗客にどこで待つべきか指示する)", 
+                options: [
+                    { eng: "Just wait there.", jpn: "そこで待っていてください。" },
+                    { eng: "Please wait on the same platform.", jpn: "同じホームでお待ちください。" },
+                    { eng: "You can just wait right there.", jpn: "そのままそこでお待ちいただけます。" }
+                ] 
+            },
+            { 
+                category: "7. [B] Expressing a lack of necessity (買い直す必要がないと伝える)", 
+                options: [
+                    { eng: "You don't need to buy a new ticket.", jpn: "新しい切符を買う必要はありません。" },
                     { eng: "You don't have to buy a new ticket.", jpn: "新しいチケットを購入する必要はありません。" },
-                    { eng: "You haven't got to buy a new ticket. ", jpn: "新しいチケットを購入する必要はありません。" }
+                    { eng: "Buying a new ticket isn't necessary.", jpn: "新しい切符を買う必要はありませんよ。" }
                 ] 
             },
             { 
-                category: "4. Expressing expectations (予想を表現する)", 
+                category: "8. [B] Expressing expectations about crowds (混雑具合の予想を伝える)", 
                 options: [
                     { eng: "It should be quite empty.", jpn: "かなり空いているはずです。" },
-                    { eng: "It ought to be quite empty.", jpn: "かなり空いているはずです。" },
-                    { eng: "I expect it to be quite empty.", jpn: "かなり空いているだろうと思います。" }
+                    { eng: "It shouldn't be very crowded.", jpn: "あまり混んでいないはずです。" },
+                    { eng: "I expect it to be quite empty.", jpn: "かなり空いていると思います。" }
                 ] 
             }
         ],
@@ -3870,32 +3944,11 @@ jpn: "空港の下で巨大な問題が起きています。嵐のせいで、�
         }
     },
     {
-        id: 28, 
-        chapter: "Chapter 4: Travel", 
-        type: "speakingtest", 
+        id: 28,
+        chapter: "Chapter 4: Travel",
+        type: "speakingtest",
         title: "Lesson 028: Speaking Test - A Great Trip",
         goal: "Describe a great trip or travel experience using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、素晴らしい旅行や旅の経験について描写する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Expressive Adjectives",
-    eng: "Use pitch and length to show emotion. When describing a great trip, stretch the vowels in positive adjectives (e.g., WOOON-derful, BEA-uuu-tiful).",
-    jpn: "声の高さと長さを使って感情を表現しましょう。素晴らしい旅行について描写する時は、肯定的な形容詞の母音を伸ばします（例：WOOON-derful, BEA-uuu-tiful）。"
-},
-        vocab: [
- { eng: "Walk on the sidewalk", jpn: "歩道を歩く", exEng: "Stay safe and walk on the sidewalk away from cars.", exJpn: "安全のために車から離れて歩道を歩いてください。" },																									
-{ eng: "Follow the signs", jpn: "案内表示に従う", exEng: "Follow the signs to the exit when you leave the station.", exJpn: "駅を出るときは出口への案内表示に従ってください。" },																									
-{ eng: "Take a wrong turn", jpn: "曲がる道を間違える", exEng: "We took a wrong turn and ended up in a quiet village.", exJpn: "曲がる道を間違えて、静かな村にたどり着いてしまいました。" },																									
-{ eng: "Ask for a map", jpn: "地図をもらうよう頼む", exEng: "Go to the information booth to ask for a map.", exJpn: "地図をもらうために案内ブースに行ってください。" },																									
-{ eng: "Try street food", jpn: "屋台料理を食べてみる", exEng: "Bangkok is famous for delicious and cheap street food.", exJpn: "バンコクは美味しくて安い屋台料理で有名です。" },																									
-{ eng: "Order a local dish", jpn: "郷土料理を注文する", exEng: "Ask the waiter what is good and order a local dish.", exJpn: "何が美味しいか店員に聞いて、郷土料理を注文してください。" },																									
-{ eng: "Drink local coffee", jpn: "地元のコーヒーを飲む", exEng: "I love sitting at sidewalk cafes to drink local coffee.", exJpn: "歩道のカフェに座って地元のコーヒーを飲むのが大好きです。" },																									
-{ eng: "Buy duty-free goods", jpn: "免税品を買う", exEng: "You can buy duty-free goods like chocolate and perfume at the airport.", exJpn: "空港でチョコレートや香水などの免税品を買うことができます。" },																									
-{ eng: "Keep your boarding pass", jpn: "搭乗券を保管しておく", exEng: "Keep your boarding pass until you leave the arrival airport.", exJpn: "到着空港を出るまで搭乗券を保管しておいてください。" },																									
-{ eng: "Miss the last bus", jpn: "終バスを逃す", exEng: "We stayed too late at the festival and missed the last bus.", exJpn: "お祭りに遅くまでいすぎて終バスを逃してしまいました。" },																									
-{ eng: "Walk back to the hotel", jpn: "ホテルまで歩いて戻る", exEng: "It was a warm night, so we decided to walk back to the hotel.", exJpn: "暖かい夜だったので、ホテルまで歩いて戻ることにしました。" },																									
-{ eng: "Pack your bags", jpn: "荷物をまとめる", exEng: "It is the last night of our trip, so we must pack our bags.", exJpn: "旅行の最後の夜なので、荷物をまとめなければなりません。" },																									
-{ eng: "Unpack your suitcase", jpn: "スーツケースの荷物を出す", exEng: "I always unpack my suitcase as soon as I get home.", exJpn: "帰宅したらすぐにスーツケースの荷物を出すようにしています。" },																									
-{ eng: "Do the laundry", jpn: "洗濯をする", exEng: "After a two-week vacation, I have a lot of laundry to do.", exJpn: "2週間の休暇の後は、やるべき洗濯物がたくさんあります。" },																									
-        ],
         prompt: { 
             main: "Describe a great trip or travel experience.", 
             bulletPoints: [
@@ -3905,57 +3958,12 @@ pronunciation: {
                 "Explain why this trip was a great experience"
             ] 
         },
-exampleSpeech: { 
+        exampleSpeech: { 
             eng: "Today, I want to talk about a great trip. I went to Kyoto two years ago. I went with my family in the spring.\n\nWe stayed in Kyoto for three days. The city was very beautiful. We visited old temples and walked in a bamboo forest. The weather was very good, so we took many photos. In the evening, we ate delicious Japanese food. We also learned about Japanese culture. For example, we took off our shoes in old buildings.\n\nThe trip was great because I relaxed. Before the trip, I was very tired from work. Walking in the quiet temples helped me. I was also very happy with my family.\n\nI think everyone should visit Kyoto in the spring. It is a beautiful city. I will never forget this trip.", 
             jpn: "今日は、素晴らしい旅行について話したいです。私は2年前に京都へ行きました。春に家族と一緒に行きました。\n\n私たちは京都に3日間滞在しました。町はとても美しかったです。私たちは古いお寺に行き、竹の森を歩きました。天気はとても良かったので、写真をたくさん撮りました。夜は、おいしい日本食を食べました。日本の文化についても学びました。例えば、古い建物では靴を脱ぎました。\n\n旅行は素晴らしかったです。なぜなら、リラックスできたからです。旅行の前、私は仕事でとても疲れていました。静かなお寺を歩くことは私の助けになりました。また、家族と一緒にいてとても幸せでした。\n\nみんな春に京都へ行くべきだと思います。美しい町です。私はこの旅行を絶対に忘れません。" 
         },
         homework: {
-            vocab: [
-         { eng: "Book a campsite", jpn: "キャンプ場を予約する", exEng: "You should book a campsite early if you want to go in August.", exJpn: "8月に行きたいなら早めにキャンプ場を予約するべきです。" },
-            { eng: "Pitch a tent", jpn: "テントを張る", exEng: "It took us twenty minutes to pitch a tent near the lake.", exJpn: "湖の近くにテントを張るのに20分かかりました。" },
-            { eng: "Sleep in a sleeping bag", jpn: "寝袋で寝る", exEng: "It is very warm when you sleep in a sleeping bag at night.", exJpn: "夜に寝袋で寝るととても暖かいです。" },
-            { eng: "Make a campfire", jpn: "焚き火をする", exEng: "We gathered dry wood to make a campfire and cook dinner.", exJpn: "焚き火をして夕食を作るために乾いた薪を集めました。" },
-            { eng: "Go stargazing", jpn: "星空観察に行く", exEng: "Far away from city lights, it is great to go stargazing.", exJpn: "街の明かりから遠く離れた場所では、星空観察をするのが最高です。" },
-            { eng: "Pack a first-aid kit", jpn: "救急箱を詰める", exEng: "Always pack a first-aid kit when going on a hiking trip.", exJpn: "ハイキング旅行に行くときは必ず救急箱を詰めてください。" },
-            { eng: "Wear sunscreen", jpn: "日焼け止めを塗る", exEng: "Remember to wear sunscreen when you walk around all day.", exJpn: "一日中歩き回るときは日焼け止めを塗るのを忘れないでください。" },
-            { eng: "Wear sunglasses", jpn: "サングラスをかける", exEng: "I always wear sunglasses on bright, sunny beach days.", exJpn: "明るく晴れたビーチの日にはいつもサングラスをかけます。" },
-            { eng: "Check the tide", jpn: "潮の満ち引きを確認する", exEng: "Check the tide before walking out to the small island.", exJpn: "小さな島へ歩いて渡る前に潮の満ち引きを確認してください。" },
-            { eng: "Rent a surfboard", jpn: "サーフボードを借りる", exEng: "You can rent a surfboard at the little shop by the waves.", exJpn: "波打ち際の小さな店でサーフボードを借りることができます。" },
-            { eng: "Go kayaking", jpn: "カヤックに行く", exEng: "We decided to go kayaking on the calm river this morning.", exJpn: "今朝は穏やかな川でカヤックに行くことにしました。" },
-            { eng: "Cross a desert", jpn: "砂漠を横断する", exEng: "Tourists rode camels to cross a desert during the sunset tour.", exJpn: "サンセットツアー中、観光客は砂漠を横断するためにラクダに乗りました。" },
-            { eng: "Visit a national park", jpn: "国立公園を訪れる", exEng: "Many families visit a national park to see wild bears and deer.", exJpn: "多くの家族が野生のクマや鹿を見るために国立公園を訪れます。" },
-            { eng: "Take a scenic route", jpn: "景色の良いルートを通る", exEng: "We were not in a hurry, so we took a scenic route along the coast.", exJpn: "急いでいなかったので、海岸沿いの景色の良いルートを通りました。" },
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a great trip or travel experience. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "素晴らしい旅行や旅の経験を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 22-27)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "大声で話さないでください。", target: "Don't speak loudly.", words: ["Don't", "speak", "loudly."] },
-                { prompt: "ここでタバコを吸わないでください。", target: "Don't smoke here.", words: ["Don't", "smoke", "here."] },
-                { prompt: "未来に何が起こるか決してわかりません（一般論）。", target: "You never know what will happen in the future.", words: ["You", "never", "know", "what", "will", "happen", "in", "the", "future."] },
-                { prompt: "あなたはそれをすることができません（禁止）。", target: "You can't do that.", words: ["You", "can't", "do", "that."] },
-                { prompt: "このケーキを食べることはできません（禁止）。", target: "You can't eat this cake.", words: ["You", "can't", "eat", "this", "cake."] },
-                { prompt: "私はクモが怖いです。", target: "I am afraid of spiders.", words: ["I", "am", "afraid", "of", "spiders."] },
-                { prompt: "彼女は危険から安全です。", target: "She is safe from danger.", words: ["She", "is", "safe", "from", "danger."] },
-                { prompt: "電車に乗る時は音楽を聴きます。", target: "I listen to music when I take the train.", words: ["I", "listen", "to", "music", "when", "I", "take", "the", "train."] },
-                { prompt: "彼はこの本を読まなければなりません（have got to）。", target: "He has got to read this book.", words: ["He", "has", "got", "to", "read", "this", "book."] },
-                { prompt: "私たちは毎週会議があります。", target: "We have meetings weekly.", words: ["We", "have", "meetings", "weekly."] },
-                { prompt: "誰もがピザを好きです。", target: "Everyone likes pizza.", words: ["Everyone", "likes", "pizza."] },
-                { prompt: "東京に行くべきです。", target: "You should go to Tokyo.", words: ["You", "should", "go", "to", "Tokyo."] },
-                { prompt: "それを食べるべきではありません。", target: "You shouldn't eat that.", words: ["You", "shouldn't", "eat", "that."] },
-                { prompt: "もしスマートフォンを手に入れれば、インターネットにアクセスできます。", target: "If you get a smartphone, you can access the internet.", words: ["If", "you", "get", "a", "smartphone,", "you", "can", "access", "the", "internet."] },
-                { prompt: "お金をいくらか借りることはできますか？", target: "Could I borrow some money?", words: ["Could", "I", "borrow", "some", "money?"] },
-                { prompt: "ここに座ってもよろしいですか？", target: "May I sit here?", words: ["May", "I", "sit", "here?"] },
-                { prompt: "個人的には、これは悪いアイデアだと思います。", target: "Personally, I think this is a bad idea.", words: ["Personally,", "I", "think", "this", "is", "a", "bad", "idea."] },
-                { prompt: "正直言って、働きたくありません。", target: "Honestly, I don't want to work.", words: ["Honestly,", "I", "don't", "want", "to", "work."] },
-                { prompt: "すべての日本人はひらがなを読めます。", target: "All Japanese people can read Hiragana.", words: ["All", "Japanese", "people", "can", "read", "Hiragana."] },
-                { prompt: "この部屋にいるすべての人は日本人です。", target: "All of the people in this room are Japanese.", words: ["All", "of", "the", "people", "in", "this", "room", "are", "Japanese."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Joy of Travel)",
-                eng: "Traveling is one of the most rewarding activities a person can do. Whether you are taking a short train ride to a nearby town or flying across the ocean to a foreign country, travel opens your mind. When we step outside our normal daily routines, we experience new sounds, smells, and tastes. We meet different people and learn about unique customs. Even a simple weekend trip can help us forget our work stress and feel refreshed.\n\nOf course, planning a great trip takes some effort. You must choose a destination, pack your bags carefully, and book your tickets. You also have to decide what kind of traveler you want to be. Some people love to plan every minute of their day. They wake up early, visit three museums, eat at famous restaurants, and take hundreds of photos. Other people prefer to relax. They might sit on a quiet beach with a good book, or slowly drink coffee at a local cafe. Both styles of travel are wonderful. The best trip is simply the one that makes you feel happy.\n\nOne of the greatest benefits of traveling is the memories you create. When you return home, your suitcase might be heavy, but your mind will be light. Long after the trip is finished, you will remember the beautiful places you saw and the kind people you met. You might even use the new things you learned in your daily life. Travel teaches us that the world is a very big and interesting place. It reminds us that there is always something new to discover, just waiting for us to pack our bags and go.",
-                jpn: "旅行は人ができる最も価値のある（報われる）活動の一つです。近くの町への短い電車の旅であれ、海を越えて外国へ飛ぶのであれ、旅行はあなたの心を開きます。私たちが普段の日常のルーティンから外に出ると、新しい音、匂い、そして味を経験します。異なる人々と出会い、ユニークな習慣について学びます。単純な週末の旅行でさえ、仕事のストレスを忘れ、リフレッシュした気分になるのに役立ちます。\n\nもちろん、素晴らしい旅行を計画するにはいくらかの労力が必要です。目的地を選び、慎重に荷造りをし、チケットを予約しなければなりません。また、自分がどのような旅行者になりたいかを決める必要もあります。一日のすべての分を計画するのが大好きな人もいます。彼らは朝早く起き、3つの博物館を訪れ、有名なレストランで食事をし、何百枚もの写真を撮ります。一方で、リラックスすることを好む人もいます。彼らは良い本を持って静かなビーチに座ったり、地元のカフェでゆっくりとコーヒーを飲んだりするかもしれません。どちらの旅行スタイルも素晴らしいものです。最高の旅行とは、単にあなたを幸せな気分にさせてくれるもののことです。\n\n旅行の最大の利点の一つは、あなたが作り出す思い出です。家に帰った時、スーツケースは重いかもしれませんが、心は軽くなっているでしょう。旅行が終わってずっと後になっても、あなたは見た美しい場所や出会った親切な人々を思い出すでしょう。学んだ新しいことを日常生活で使うことさえあるかもしれません。旅行は、世界がとても大きくて興味深い場所であることを教えてくれます。それは、私たちが荷造りして出かけるのを待っている新しい発見が常に存在することを思い出させてくれるのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a great trip or travel experience. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "素晴らしい旅行や旅の経験を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -4128,18 +4136,18 @@ pronunciation: {
 { eng: "Want to succeed", jpn: "成功したいと思う", exEng: "Everyone in this class wants to succeed.", exJpn: "このクラスの誰もが成功したいと思っています。" },																									
         ],
         dialogue: [
-            { speaker: "Manager", eng: "Hello. Do you have time to talk about the new project?", jpn: "こんにちは。新しいプロジェクトについて話す時間はありますか？" },
-            { speaker: "Staff", eng: "Yes, I am free now. What is the plan?", jpn: "はい、今は空いています。計画は何ですか？" },
-            { speaker: "Manager", eng: "<span class='swappable'>We <i class='grammar-target'>will start</i> phase two</span> next week.", jpn: "来週、フェーズ2を開始します。" },
-            { speaker: "Staff", eng: "That's great. What is my first task?", jpn: "それは素晴らしいですね。私の最初のタスクは何ですか？" },
-            { speaker: "Manager", eng: "<span class='swappable'>I want you to research the market</span> <i class='grammar-target'>to find</i> new clients.", jpn: "新しいクライアントを見つけるために、市場を調査してほしいです。" },
-            { speaker: "Staff", eng: "Understood. <span class='swappable'>I <i class='grammar-target'>will finish</i> the research on Friday.</span>", jpn: "承知しました。金曜日に調査を終わらせます。" },
-            { speaker: "Manager", eng: "Excellent. Will you need any help?", jpn: "素晴らしい。何か助けは必要ですか？" },
-            { speaker: "Staff", eng: "I <i class='grammar-target'>might</i> need some help with the data.", jpn: "データに関して少し助けが必要かもしれません。" },
-            { speaker: "Manager", eng: "Okay. <span class='swappable'>I <i class='grammar-target'>will ask</i> Sarah to assist you.</span>", jpn: "わかりました。サラにあなたを手伝うように頼みます。" },
-            { speaker: "Staff", eng: "Thank you. I will send you an email later.", jpn: "ありがとうございます。後でメールを送ります。" },
-            { speaker: "Manager", eng: "Perfect. Have a good afternoon.", jpn: "完璧です。良い午後を。" },
-            { speaker: "Staff", eng: "You too.", jpn: "あなたも。" }
+            { speaker: "A", eng: "Hello. <span class='swappable'>Do you have time to talk</span> about the new project?", jpn: "こんにちは。新しいプロジェクトについて話す時間はありますか？" },
+            { speaker: "B", eng: "Yes, I am free now. <span class='swappable'>What is the plan?</span>", jpn: "はい、今は空いています。計画は何ですか？" },
+            { speaker: "A", eng: "<span class='swappable'>We <i class='grammar-target'>will start</i> phase two</span> next week.", jpn: "来週、フェーズ2を開始します。" },
+            { speaker: "B", eng: "That's great. <span class='swappable'>What is my first task?</span>", jpn: "それは素晴らしいですね。私の最初のタスクは何ですか？" },
+            { speaker: "A", eng: "<span class='swappable'>I want you to research the market</span> <i class='grammar-target'>to find</i> new clients.", jpn: "新しいクライアントを見つけるために、市場を調査してほしいです。" },
+            { speaker: "B", eng: "Understood. <span class='swappable'>I <i class='grammar-target'>will finish</i> the research on Friday.</span>", jpn: "承知しました。金曜日に調査を終わらせます。" },
+            { speaker: "A", eng: "Excellent. Will you need any help?", jpn: "素晴らしい。何か助けは必要ですか？" },
+            { speaker: "B", eng: "<span class='swappable'>I <i class='grammar-target'>might</i> need some help with the data.</span>", jpn: "データに関して少し助けが必要かもしれません。" },
+            { speaker: "A", eng: "Okay. <span class='swappable'>I <i class='grammar-target'>will ask</i> Sarah to assist you.</span>", jpn: "わかりました。サラにあなたを手伝うように頼みます。" },
+            { speaker: "B", eng: "Thank you. I will send you an email later.", jpn: "ありがとうございます。後でメールを送ります。" },
+            { speaker: "A", eng: "Perfect. Have a good afternoon.", jpn: "完璧です。良い午後を。" },
+            { speaker: "B", eng: "You too.", jpn: "あなたも。" }
         ],
         dialogueStructure: [
             "Greet + Ask for time to talk <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 話す時間を求める)</span>",
@@ -4157,36 +4165,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating future plans (将来の計画を述べる)", 
+                category: "1. [A] Asking if a team member has time to talk (話す時間があるか尋ねる)", 
                 options: [
-                    { eng: "We will start phase two.", jpn: "フェーズ2を開始します。" },
-                    { eng: "We will begin the next step.", jpn: "次のステップを始めます。" },
-                    { eng: "We will move to part two.", jpn: "パート2に進みます。" }
+                    { eng: "Do you have time to talk", jpn: "話す時間はありますか" },
+                    { eng: "Are you free to discuss", jpn: "話し合う時間は空いていますか" },
+                    { eng: "Do you have a moment to chat", jpn: "少しお話しする時間はありますか" }
                 ] 
             },
             { 
-                category: "2. Saying what you want people to do (相手にどうしてほしいかを伝える)", 
+                category: "2. [A] Announcing the next project phase (次のプロジェクト段階を伝える)", 
                 options: [
-                    { eng: "I'd like you to research the market", jpn: "市場調査をしてほしい。" },
-                    { eng: "Could you research the market", jpn: "市場調査を行っていただけませんか？" },
-                    { eng: "Please research the market", jpn: "市場調査を行ってください。" }
+                    { eng: "We will start phase two", jpn: "フェーズ2を開始します" },
+                    { eng: "We are starting phase two", jpn: "フェーズ2を始める予定です" },
+                    { eng: "We will begin the next phase", jpn: "次の段階を始めます" }
                 ] 
             },
-{ 
-                category: "3. Promising completion (完了を約束する)", 
+            { 
+                category: "3. [A] Assigning a task to someone (相手にタスクを割り当てる)", 
+                options: [
+                    { eng: "I want you to research the market", jpn: "市場を調査してほしいです" },
+                    { eng: "I'd like you to research the market", jpn: "市場調査をお願いしたいです" },
+                    { eng: "Could you research the market", jpn: "市場を調査していただけますか" }
+                ] 
+            },
+            { 
+                category: "4. [A] Arranging support from a colleague (同僚のサポートを手配する)", 
+                options: [
+                    { eng: "I will ask Sarah to assist you.", jpn: "サラにあなたを手伝うように頼みます。" },
+                    { eng: "I will get Sarah to help you.", jpn: "サラに手伝ってもらうようにします。" },
+                    { eng: "I will have Sarah support you.", jpn: "サラにあなたをサポートさせます。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking about the project plan (計画について尋ねる)", 
+                options: [
+                    { eng: "What is the plan?", jpn: "計画は何ですか？" },
+                    { eng: "What are we planning to do?", jpn: "何をする予定ですか？" },
+                    { eng: "What is our next step?", jpn: "次のステップは何ですか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking what your first task is (自分の最初の仕事を尋ねる)", 
+                options: [
+                    { eng: "What is my first task?", jpn: "私の最初のタスクは何ですか？" },
+                    { eng: "What should I work on first?", jpn: "最初に何に取り組むべきですか？" },
+                    { eng: "Where would you like me to start?", jpn: "どこから始めてほしいですか？" }
+                ] 
+            },
+            { 
+                category: "7. [B] Promising a deadline for a task (タスクの完了期限を約束する)", 
                 options: [
                     { eng: "I will finish the research on Friday.", jpn: "金曜日に調査を終わらせます。" },
-                    { eng: "I will complete the task tomorrow.", jpn: "明日タスクを完了させます。" },
-                    { eng: "I will get it done this week.", jpn: "今週中にそれを終わらせます。" }
+                    { eng: "I will complete the research by Friday.", jpn: "金曜日までに調査を完了させます。" },
+                    { eng: "I'll have the research done on Friday.", jpn: "金曜日には調査を終わらせておきます。" }
                 ] 
             },
-
             { 
-                category: "4. Offering assistance (助けを申し出る)", 
+                category: "8. [B] Saying you might need help (助けが必要かもしれないと伝える)", 
                 options: [
-                    { eng: "I will ask Sarah to assist you.", jpn: "サラにあなたを手伝うよう頼みます。" },
-                    { eng: "I will get Sarah to help you.", jpn: "サラに手伝ってもらいます。" },
-                    { eng: "I will have Sarah support you.", jpn: "サラにあなたをサポートしてもらいます。" }
+                    { eng: "I might need some help with the data.", jpn: "データに関して少し助けが必要かもしれません。" },
+                    { eng: "I may need a hand with the data.", jpn: "データの作業で少し手を借りるかもしれません。" },
+                    { eng: "I could use some help with the data.", jpn: "データについて少し助けがあると助かります。" }
                 ] 
             }
         ],
@@ -4438,18 +4477,18 @@ pronunciation: {
 { eng: "Ask for help", jpn: "助けを求める", exEng: "Don't be afraid to ask for help when you are new.", exJpn: "新人のときは助けを求めるのを恐れないでください。" },																									
         ],
         dialogue: [
-            { speaker: "Manager", eng: "Hi. <span class='swappable'><i class='grammar-target'>I am having</i> a meeting</span> with our new client next Monday.", jpn: "こんにちは。来週の月曜日に新しいクライアントと会議をします（する予定です）。" },
-            { speaker: "Assistant", eng: "That is exciting. Do you need a meeting room?", jpn: "それはワクワクしますね。会議室は必要ですか？" },
-            { speaker: "Manager", eng: "Yes. <span class='swappable'>Can you book the large room</span> from 2 PM to 4 PM?", jpn: "はい。午後2時から4時まで広い部屋を予約してくれますか？" },
-            { speaker: "Assistant", eng: "Let me check. Yes, <i class='grammar-target'>that</i> room is available.", jpn: "確認させてください。はい、あの（その）部屋は空いています。" },
-            { speaker: "Manager", eng: "Thank you. <i class='grammar-target'>The client is coming</i> from a long distance.", jpn: "ありがとう。クライアントは遠くから来ます（来る予定です）。" },
-            { speaker: "Assistant", eng: "<span class='swappable'><i class='grammar-target'>Shall I order</i> some coffee and snacks for the meeting?</span>", jpn: "会議のためにコーヒーと軽食を注文しましょうか？" },
-            { speaker: "Manager", eng: "That is a wonderful idea. Please order enough for five people.", jpn: "それは素晴らしいアイデアです。5人分十分に注文してください。" },
-            { speaker: "Assistant", eng: "I will do that right now. Do we have a projector in <i class='grammar-target'>that</i> room?", jpn: "今すぐそうします。あの部屋にはプロジェクターはありますか？" },
-            { speaker: "Manager", eng: "Yes, there is a projector. Can you test it?", jpn: "はい、プロジェクターはあります。テストしてくれますか？" },
-            { speaker: "Assistant", eng: "Yes, I will set it up for you on Monday morning.", jpn: "はい、月曜日の朝に私が準備（セットアップ）します。" },
-            { speaker: "Manager", eng: "<span class='swappable'>You're very helpful. Thank you.</span>", jpn: "あなたはとても助けになります。ありがとう。" },
-            { speaker: "Assistant", eng: "No problem. I hope the meeting goes well.", jpn: "問題ありません。会議がうまくいくことを願っています。" }
+            { speaker: "A", eng: "Hi. <span class='swappable'><i class='grammar-target'>I am having</i> a meeting</span> with our new client next Monday.", jpn: "こんにちは。来週の月曜日に新しいクライアントと会議をします（する予定です）。" },
+            { speaker: "B", eng: "That is exciting. <span class='swappable'>Do you need a meeting room?</span>", jpn: "それはワクワクしますね。会議室は必要ですか？" },
+            { speaker: "A", eng: "Yes. <span class='swappable'>Can you book the large room</span> from 2 PM to 4 PM?", jpn: "はい。午後2時から4時まで広い部屋を予約してくれますか？" },
+            { speaker: "B", eng: "Let me check. Yes, <i class='grammar-target'>that</i> room is available.", jpn: "確認させてください。はい、あの（その）部屋は空いています。" },
+            { speaker: "A", eng: "Thank you. <i class='grammar-target'>The client is coming</i> from a long distance.", jpn: "ありがとう。クライアントは遠くから来ます（来る予定です）。" },
+            { speaker: "B", eng: "<span class='swappable'><i class='grammar-target'>Shall I order</i> some coffee and snacks for the meeting?</span>", jpn: "会議のためにコーヒーと軽食を注文しましょうか？" },
+            { speaker: "A", eng: "That is a wonderful idea. Please order enough for five people.", jpn: "それは素晴らしいアイデアです。5人分十分に注文してください。" },
+            { speaker: "B", eng: "I will do that right now. Do we have a projector in <i class='grammar-target'>that</i> room?", jpn: "今すぐそうします。あの部屋にはプロジェクターはありますか？" },
+            { speaker: "A", eng: "Yes, there is a projector. <span class='swappable'>Can you test it?</span>", jpn: "はい、プロジェクターはあります。テストしてくれますか？" },
+            { speaker: "B", eng: "Yes, <span class='swappable'>I will set it up for you</span> on Monday morning.", jpn: "はい、月曜日の朝に私が準備（セットアップ）します。" },
+            { speaker: "A", eng: "<span class='swappable'>You're very helpful. Thank you.</span>", jpn: "あなたはとても助けになります。ありがとう。" },
+            { speaker: "B", eng: "No problem. <span class='swappable'>I hope the meeting goes well.</span>", jpn: "問題ありません。会議がうまくいくことを願っています。" }
         ],
         dialogueStructure: [
             "Greet + State a future confirmed plan (Present Continuous) <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 確定した将来の計画を現在進行形で述べる)</span>",
@@ -4467,35 +4506,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating future plans (将来の計画を述べる)", 
+                category: "1. [A] Stating a scheduled meeting (予定されている会議を伝える)", 
                 options: [
-                    { eng: "I am planning to meet with our new client.", jpn: "新しいクライアントと面会する予定です。" },
-                    { eng: "I plan to meet with our new client.", jpn: "新しいクライアントと面会する予定です。" },
-                    { eng: "I am going to meet with our new client.", jpn: "新しいクライアントと打ち合わせをする予定です。" }
+                    { eng: "I am having a meeting", jpn: "会議をする予定です" },
+                    { eng: "I have a meeting scheduled", jpn: "会議の予定が入っています" },
+                    { eng: "I am meeting", jpn: "打ち合わせをする予定です" }
                 ] 
             },
             { 
-                category: "2. Making booking requests (予約のお願いをする)", 
+                category: "2. [A] Asking someone to book a room (部屋の予約をお願いする)", 
                 options: [
-                    { eng: "Please book the large room.", jpn: "広い部屋を予約してください。" },
-                    { eng: "Could you reserve the large room?", jpn: "大きな部屋を予約していただけますか？" },
-                    { eng: "Would you be able to book the large room?", jpn: "広い部屋を予約していただけますか？" }
+                    { eng: "Can you book the large room", jpn: "広い部屋を予約してくれますか" },
+                    { eng: "Could you reserve the large room", jpn: "大きな部屋を予約していただけますか" },
+                    { eng: "Please book the large room", jpn: "広い部屋を予約してください" }
                 ] 
             },
             { 
-                category: "3. Making polite offers (丁寧な申し出をする)", 
+                category: "3. [A] Asking someone to check equipment (機材のテストをお願いする)", 
                 options: [
-                    { eng: "I can order some coffee, if you'd like.", jpn: "よかったら、コーヒーを注文しましょうか？" },
-                    { eng: "Would you like me to order food?", jpn: "食べ物を注文しましょうか？" },
-                    { eng: "Need me to order some coffee?", jpn: "「コーヒー注文しとこうか？」" }
+                    { eng: "Can you test it?", jpn: "テストしてくれますか？" },
+                    { eng: "Could you check if it works?", jpn: "動くかどうか確認してもらえますか？" },
+                    { eng: "Would you mind testing it?", jpn: "テストをお願いしてもよろしいですか？" }
                 ] 
             },
- { 
-                category: "4. Saying someone is helpful (「その人は親切だ」と言うこと)", 
+            { 
+                category: "4. [A] Thanking someone for being helpful (助けてくれたことに感謝する)", 
                 options: [
-                  { eng: "You're a lifesaver.", jpn: "命の恩人だよ。" },
-{ eng: "What would I do without you?", jpn: "あなたがいなかったらどうしてたかな。" },
-{ eng: "You're a huge help.", jpn: "すごく助かるよ。" }
+                    { eng: "You're very helpful. Thank you.", jpn: "あなたはとても助けになります。ありがとう。" },
+                    { eng: "You're a huge help. Thanks.", jpn: "すごく助かります。ありがとう。" },
+                    { eng: "I really appreciate your help.", jpn: "あなたの助けに本当に感謝します。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking if a meeting room is needed (会議室が必要か尋ねる)", 
+                options: [
+                    { eng: "Do you need a meeting room?", jpn: "会議室は必要ですか？" },
+                    { eng: "Would you like me to book a room?", jpn: "部屋を予約しましょうか？" },
+                    { eng: "Should I reserve a meeting room for you?", jpn: "会議室をお取りしておきましょうか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Making a polite offer for refreshments (飲み物や軽食の手配を申し出る)", 
+                options: [
+                    { eng: "Shall I order some coffee and snacks for the meeting?", jpn: "会議のためにコーヒーと軽食を注文しましょうか？" },
+                    { eng: "Would you like me to order coffee and snacks?", jpn: "コーヒーと軽食を注文いたしましょうか？" },
+                    { eng: "Can I get some coffee and snacks for the meeting?", jpn: "会議用にコーヒーと軽食を用意しましょうか？" }
+                ] 
+            },
+            { 
+                category: "7. [B] Promising to prepare equipment (機材の準備を約束する)", 
+                options: [
+                    { eng: "I will set it up for you", jpn: "私が準備（セットアップ）します" },
+                    { eng: "I'll get it ready for you", jpn: "準備を整えておきますね" },
+                    { eng: "I will prepare it for you", jpn: "あなたのために用意しておきます" }
+                ] 
+            },
+            { 
+                category: "8. [B] Wishing someone a good meeting (会議の成功を祈る)", 
+                options: [
+                    { eng: "I hope the meeting goes well.", jpn: "会議がうまくいくことを願っています。" },
+                    { eng: "Good luck with the meeting.", jpn: "会議がうまくいくよう応援しています。" },
+                    { eng: "I hope everything goes smoothly.", jpn: "すべて順調に進むといいですね。" }
                 ] 
             }
         ],
@@ -4859,32 +4930,11 @@ people: [
         }
     },
     {
-        id: 35, 
-        chapter: "Chapter 5: Future Planning", 
-        type: "speakingtest", 
+        id: 35,
+        chapter: "Chapter 5: Future Planning",
+        type: "speakingtest",
         title: "Lesson 035: Speaking Test - A Future Plan",
         goal: "Present a simple project roadmap or personal future plan using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、簡単なプロジェクトのロードマップや個人的な将来の計画を発表する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Pacing for Emphasis",
-    eng: "When you introduce your main goal, slow your speaking speed down completely. This makes your goal sound powerful and important.",
-    jpn: "主な目標を紹介する時は、話すスピードを完全に遅くしましょう。これにより、あなたの目標が力強く、重要なものに聞こえます。"
-},
-        vocab: [
-{ eng: "Support your team", jpn: "チームを支える", exEng: "Good managers always support their team.", exJpn: "良いマネージャーは常にチームを支えます。" },																									
-{ eng: "Work in a team", jpn: "チームで働く", exEng: "I love working in a team because we share ideas.", exJpn: "アイデアを共有できるのでチームで働くのが大好きです。" },																									
-{ eng: "Share an idea", jpn: "アイデアを共有する", exEng: "Please feel free to share your ideas with us.", exJpn: "遠慮なくあなたのアイデアを私たちと共有してください。" },																									
-{ eng: "Have a good idea", jpn: "良いアイデアがある", exEng: "She had a good idea for our new website.", exJpn: "彼女は新しいウェブサイトについて良いアイデアを持っていました。" },																									
-{ eng: "Help a coworker", jpn: "同僚を助ける", exEng: "I stayed late to help a coworker finish her work.", exJpn: "同僚が仕事を終えるのを手伝うために遅くまで残りました。" },																									
-{ eng: "Get along with coworkers", jpn: "同僚と仲良くやる", exEng: "I am lucky because I get along with all my coworkers.", exJpn: "同僚全員と仲良くやれているので幸運です。" },																									
-{ eng: "Make new contacts", jpn: "新しい人脈を作る", exEng: "Going to events is a good way to make new contacts.", exJpn: "イベントに行くことは新しい人脈を作る良い方法です。" },																									
-{ eng: "Build a network", jpn: "人脈を築く", exEng: "It is helpful to build a network in your industry.", exJpn: "自分の業界で人脈を築くことは役に立ちます。" },																									
-{ eng: "Exchange business cards", jpn: "名刺を交換する", exEng: "We exchanged business cards before the meeting.", exJpn: "会議の前に私たちは名刺を交換しました。" },																									
-{ eng: "Start a business", jpn: "起業する・ビジネスを始める", exEng: "My dream is to start a business with my friend.", exJpn: "私の夢は友達とビジネスを始めることです。" },																									
-{ eng: "Run a business", jpn: "ビジネスを経営する", exEng: "My parents run a small bakery in town.", exJpn: "私の両親は町で小さなパン屋を経営しています。" },																									
-{ eng: "Open a shop", jpn: "店を開く", exEng: "She wants to open a flower shop next year.", exJpn: "彼女は来年、花屋を開きたいと思っています。" },																									
-{ eng: "Be your own boss", jpn: "自分がボスになる（独立する）", exEng: "He wants to be his own boss one day.", exJpn: "彼はいつか独立して自分がボスになりたいと思っています。" },																									
-{ eng: "Make a profit", jpn: "利益を出す", exEng: "The new cafe started to make a profit after six months.", exJpn: "新しいカフェは6ヶ月後に利益を出し始めました。" },																									
-        ],
         prompt: { 
             main: "Describe a goal or plan you have for the future.", 
             bulletPoints: [
@@ -4899,52 +4949,7 @@ pronunciation: {
             jpn: "本日は、私の将来のキャリアに対する大きな目標についてお話ししたいと思います。私の目標は、会社でチームマネージャーになることです。\n\n私はこの目標を今後3年間で達成したいと望んでいます。それには多くの時間と努力が必要になることはわかっています。この目標に到達するために、私は2つの重要なステップを踏む計画です。まず、毎週末ビジネス英語を勉強するつもりです。マネージャーはグローバルなクライアントと明確にコミュニケーションをとらなければなりません。第二に、現在の上司に私にもっと難しいタスクを与えてくれるよう頼むつもりです。私はより多くの責任を負う準備ができていることを示したいのです。\n\nこの目標は私にとって非常に重要です。なぜなら、私は会社の成長を助けたいからです。また、マネージャーになることでより良い給料が得られ、家族のために家を買うお金を節約（貯金）することができます。例えば、私の友人は昨年マネージャーになり、今ではとても幸せで自信に満ちています。\n\n私の意見では、明確な目標を設定することが強い未来を築く最良の方法です。私は夢を達成するために、間違いなく一生懸命働くつもりです。" 
         },
         homework: {
-            vocab: [
-{ eng: "Grow a business", jpn: "ビジネスを成長させる", exEng: "They are working hard to grow their online business.", exJpn: "彼らはオンラインビジネスを成長させるために一生懸命働いています。" },																									
-{ eng: "Sell a product", jpn: "商品を売る", exEng: "Our company sells products to people around the world.", exJpn: "私たちの会社は世界中の人々に商品を売っています。" },																									
-{ eng: "Create a product", jpn: "商品を作る", exEng: "We want to create a product that helps elderly people.", exJpn: "高齢者の助けになる商品を作りたいです。" },																									
-{ eng: "Find investors", jpn: "投資家を見つける", exEng: "She is trying to find investors for her new app.", exJpn: "彼女は新しいアプリのために投資家を見つけようとしています。" },																									
-{ eng: "Make a business plan", jpn: "事業計画を立てる", exEng: "You need to make a business plan before you start.", exJpn: "始める前に事業計画を立てる必要があります。" },																									
-{ eng: "Change careers", jpn: "転職する・キャリアを変える", exEng: "He decided to change careers at the age of forty.", exJpn: "彼は40歳でキャリアを変えることに決めました。" },																									
-{ eng: "Switch jobs", jpn: "仕事を変える", exEng: "I want to switch jobs to get a better salary.", exJpn: "より良い給料を得るために仕事を変えたいです。" },																									
-{ eng: "Quit a job", jpn: "仕事を辞める", exEng: "She quit her job to travel around the world.", exJpn: "彼女は世界中を旅するために仕事を辞めました。" },																									
-{ eng: "Leave a company", jpn: "会社を辞める", exEng: "I am sad to leave this company, but I have a new offer.", exJpn: "この会社を辞めるのは寂しいですが、新しい内定があります。" },																									
-{ eng: "Give notice", jpn: "退職の通知をする", exEng: "You should give two weeks' notice before you leave.", exJpn: "辞める2週間前に退職の通知をするべきです。" },																									
-{ eng: "Lose a job", jpn: "仕事を失う", exEng: "He lost his job when the factory closed.", exJpn: "工場が閉鎖されたとき、彼は仕事を失いました。" },																									
-{ eng: "Be out of work", jpn: "失業中である", exEng: "She was out of work for three months last year.", exJpn: "彼女は昨年3ヶ月間、失業中でした。" },																									
-{ eng: "Retire early", jpn: "早期退職する", exEng: "His goal is to save enough money to retire early.", exJpn: "彼の目標は早期退職できるくらい十分なお金を貯めることです。" },																									
-{ eng: "Have a work-life balance", jpn: "ワークライフバランスを保つ", exEng: "It is important to have a good work-life balance.", exJpn: "良いワークライフバランスを保つことは大切です。" },																									
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a goal or plan for your future. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたの将来の目標や計画を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 29-34)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "一部の労働者は外国へ旅行する予定です。", target: "Some workers are going to travel to foreign countries.", words: ["Some", "workers", "are", "going", "to", "travel", "to", "foreign", "countries."] },
-                { prompt: "彼らは新しいスキルを学ぶことを目指しています。", target: "They aim to learn new skills.", words: ["They", "aim", "to", "learn", "new", "skills."] },
-                { prompt: "私たちには十分な（plenty of）時間があります。", target: "We have plenty of time.", words: ["We", "have", "plenty", "of", "time."] },
-                { prompt: "あなたにメールを送ります。", target: "I will send you an email.", words: ["I", "will", "send", "you", "an", "email."] },
-                { prompt: "それを買うためにそこに行きました。", target: "I went there to buy it.", words: ["I", "went", "there", "to", "buy", "it."] },
-                { prompt: "私たちはそこに行くかもしれません。", target: "We might go there.", words: ["We", "might", "go", "there."] },
-                { prompt: "来週大きなボーナスをもらえることを望んでいます。", target: "I hope to get a big bonus next week.", words: ["I", "hope", "to", "get", "a", "big", "bonus", "next", "week."] },
-                { prompt: "海外旅行に行きたいです（丁寧）。", target: "I would like to travel overseas.", words: ["I", "would", "like", "to", "travel", "overseas."] },
-                { prompt: "私はいつも宿題をします。", target: "I always do my homework.", words: ["I", "always", "do", "my", "homework."] },
-                { prompt: "午後1時にサムとランチを食べる予定です。", target: "I am having lunch with Sam at 1pm.", words: ["I", "am", "having", "lunch", "with", "Sam", "at", "1pm."] },
-                { prompt: "あなたのコーヒーを買ってきましょうか？", target: "Shall I get a coffee for you?", words: ["Shall", "I", "get", "a", "coffee", "for", "you?"] },
-                { prompt: "あの部屋は空いています。", target: "That room is available.", words: ["That", "room", "is", "available."] },
-                { prompt: "彼はおそらく遅れるでしょう。", target: "Probably, he will be late.", words: ["Probably,", "he", "will", "be", "late."] },
-                { prompt: "彼は間違いなく素晴らしいです！", target: "He is definitely great!", words: ["He", "is", "definitely", "great!"] },
-                { prompt: "この問題を解決できないと確信しています。", target: "I am sure that I can't solve this problem.", words: ["I", "am", "sure", "that", "I", "can't", "solve", "this", "problem."] },
-                { prompt: "ビデオ通話は実際の会議のようです（似ています）。", target: "A video call is like a real meeting.", words: ["A", "video", "call", "is", "like", "a", "real", "meeting."] },
-                { prompt: "私たちは時間通りにプロジェクトを終わらせないでしょう（will not）。", target: "We will not finish the project on time.", words: ["We", "will", "not", "finish", "the", "project", "on", "time."] },
-                { prompt: "非常に悪い天候のせいで船が遅れています。", target: "The boats are late because of very bad weather.", words: ["The", "boats", "are", "late", "because", "of", "very", "bad", "weather."] },
-                { prompt: "トップマネージャーたちが多すぎる新しいアイデアを与えてきます。", target: "The top managers are giving us too many new ideas.", words: ["The", "top", "managers", "are", "giving", "us", "too", "many", "new", "ideas."] },
-                { prompt: "クライアントが毎日私たちに電話をかけてきます。", target: "The clients are calling us every day.", words: ["The", "clients", "are", "calling", "us", "every", "day."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Power of Visualization)",
-                eng: "Many highly successful people use a simple mental tool to reach their goals. This tool is called \"visualization.\" Visualization means closing your eyes and creating a clear picture of your future in your mind. If your goal is to become a manager, you do not just say, \"I want to be a manager.\" Instead, you imagine yourself sitting in the manager's office. You imagine the clothes you are wearing, the people you are talking to, and the reports you are reading. You make the picture as detailed and real as possible.\n\nWhy is this important? The human brain is a very powerful machine. When you imagine a positive result clearly, your brain begins to believe it is possible. This gives you a lot of motivation and energy. When you face a difficult challenge, you do not quit easily because you remember the clear picture of your success. Professional athletes use this technique all the time. Before a big race, a runner will visualize crossing the finish line and winning the gold medal.\n\nHowever, visualization is only the first step. You cannot just sit on your sofa and dream. After you build the picture in your mind, you must take real action. You must write down the small, daily steps you need to take. If you want a better job, you must study hard, learn new skills, and talk to experienced colleagues for advice. Planning for the future requires a balance of big dreams and hard work. If you combine a clear vision with daily effort, you will definitely achieve your goals and build the life you want.",
-                jpn: "非常に成功している多くの人々は、目標を達成するためにシンプルな精神的ツールを使用します。このツールは「ビジュアライゼーション（視覚化）」と呼ばれます。ビジュアライゼーションとは、目を閉じて、自分の未来の明確な絵（イメージ）を心の中に作り出すことを意味します。もしあなたの目標がマネージャーになることなら、ただ「マネージャーになりたい」と言うだけではありません。代わりに、自分がマネージャーのオフィスに座っているところを想像します。自分が着ている服、話している人々、読んでいる報告書を想像します。その絵をできるだけ詳細で現実的なものにします。\n\nなぜこれが重要なのでしょうか？人間の脳は非常に強力な機械です。前向きな結果をはっきりと想像すると、脳はそれが可能だと信じ始めます。これはあなたに多くのモチベーションとエネルギーを与えます。困難な課題に直面したとき、成功の明確な絵を覚えているため、簡単に辞めたりはしません。プロのアスリートはこのテクニックを常に使用します。大きなレースの前に、ランナーはゴールラインを越えて金メダルを獲得する自分を視覚化します。\n\nしかし、ビジュアライゼーションは最初のステップにすぎません。ただソファに座って夢見ているわけにはいきません。心の中に絵を描いた後は、実際の行動を起こさなければなりません。自分が踏む必要のある小さな日々のステップを書き出さなければなりません。より良い仕事が欲しいなら、一生懸命勉強し、新しいスキルを学び、経験豊富な同僚にアドバイスを求めなければなりません。将来の計画には、大きな夢とハードワークのバランスが必要です。明確なビジョンと日々の努力を組み合わせれば、あなたは間違いなく目標を達成し、望む人生を築くことができるでしょう。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a goal or plan for your future. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたの将来の目標や計画を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -5108,15 +5113,15 @@ pronunciation: {
 { eng: "Slice bread", jpn: "パンを薄く切る", exEng: "Use a bread knife to slice bread neatly.", exJpn: "パンをきれいに切るためにパン切り包丁を使ってください。" },																									
         ],
 dialogue: [
-            { speaker: "Waiter", eng: "Hello. How is your meal?", jpn: "こんにちは。お食事はいかがですか？" },
-            { speaker: "Customer", eng: "<span class='swappable'>It is delicious, thank you.</span>", jpn: "美味しいです、ありがとう。" },
-            { speaker: "Waiter", eng: "Shall I take your empty plate?", jpn: "空いたお皿をお下げしましょうか？" },
-            { speaker: "Customer", eng: "Yes, please. But my friend is <i class='grammar-target'>still</i> eating his salad.", jpn: "はい、お願いします。でも、私の友人はまだサラダを食べています。" },
-            { speaker: "Waiter", eng: "<span class='swappable'>No problem. Take your time. </span><i class='grammar-target'>Have you decided on</i> a dessert <i class='grammar-target'>yet</i>?</span>", jpn: "問題ありません。ごゆっくりどうぞ。デザートはもうお決まりですか？" },
-            { speaker: "Customer", eng: "<i class='grammar-target'>I have not looked at</i> the menu <i class='grammar-target'>yet</i>.</span> Can you bring it?", jpn: "まだメニューを見ていません。持ってきてもらえますか？" },
-            { speaker: "Waiter", eng: "<span class='swappable'>Of course.</span> I will bring the dessert menu right now.", jpn: "もちろんです。今すぐデザートメニューをお持ちします。" },
-            { speaker: "Customer", eng: "Thank you. <span class='swappable'>And could we also get some more water?</span>", jpn: "ありがとう。それから、お水ももう少しいただけますか？" },
-            { speaker: "Waiter", eng: "<span class='swappable'>Certainly.</span> I will bring the water and the menu right away.", jpn: "かしこまりました。お水とメニューをすぐにお持ちします。" }
+            { speaker: "A", eng: "Hello. <span class='swappable'>How is your meal?</span>", jpn: "こんにちは。お食事はいかがですか？" },
+            { speaker: "B", eng: "<span class='swappable'>It is delicious, thank you.</span>", jpn: "美味しいです、ありがとう。" },
+            { speaker: "A", eng: "<span class='swappable'>Shall I take your empty plate?</span>", jpn: "空いたお皿をお下げしましょうか？" },
+            { speaker: "B", eng: "Yes, please. But <span class='swappable'>my friend is <i class='grammar-target'>still</i> eating</span> his salad.", jpn: "はい、お願いします。でも、私の友人はまだサラダを食べています。" },
+            { speaker: "A", eng: "No problem. Take your time. <span class='swappable'><i class='grammar-target'>Have you decided on</i> a dessert <i class='grammar-target'>yet</i>?</span>", jpn: "問題ありません。ごゆっくりどうぞ。デザートはもうお決まりですか？" },
+            { speaker: "B", eng: "<span class='swappable'><i class='grammar-target'>I have not looked at</i> the menu <i class='grammar-target'>yet</i>.</span> Can you bring it?", jpn: "まだメニューを見ていません。持ってきてもらえますか？" },
+            { speaker: "A", eng: "<span class='swappable'>Of course.</span> I will bring the dessert menu right now.", jpn: "もちろんです。今すぐデザートメニューをお持ちします。" },
+            { speaker: "B", eng: "Thank you. <span class='swappable'>And could we also get some more water?</span>", jpn: "ありがとう。それから、お水ももう少しいただけますか？" },
+            { speaker: "A", eng: "Certainly. I will bring the water and the menu right away.", jpn: "かしこまりました。お水とメニューをすぐにお持ちします。" }
         ],
         dialogueStructure: [
             "Greet + Ask about the meal <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 食事について尋ねる)</span>",
@@ -5130,36 +5135,68 @@ dialogue: [
             "Agree + State immediate action <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(同意する ＋ すぐに行う行動を述べる)</span>"
         ],
         expressions: [
-         { 
-                category: "1. Saying something tastes good (おいしいと言うこと)", 
+            { 
+                category: "1. [A] Checking on a customer's food (食事の様子を尋ねる)", 
                 options: [
-                    { eng: "Everything is great, thank you.", jpn: "すべて美味しいです、ありがとう。" },
-                    { eng: "It tastes amazing, thank you.", jpn: "驚くほど美味しいです、ありがとう。" },
-                    { eng: "Very good, thank you.", jpn: "とても美味しいです、ありがとう。" }
+                    { eng: "How is your meal?", jpn: "お食事はいかがですか？" },
+                    { eng: "How is everything tasting?", jpn: "お味はいかがでしょうか？" },
+                    { eng: "Are you enjoying your food?", jpn: "お食事はお楽しみいただけていますか？" }
                 ] 
             },
-     { 
-                category: "2. Saying you will give a customer more time (客に時間を与えると言うこと)", 
+            { 
+                category: "2. [A] Offering to clear a plate (お皿を下げることを申し出る)", 
                 options: [
-                    { eng: "Of course. Whenever you're ready.", jpn: "もちろんです。ご準備ができたときにいつでもどうぞ。" },
-                    { eng: "Not a problem at all. Please don't rush.", jpn: "全く問題ありません。どうか急がないでください。" },
-                    { eng: "Sure thing. I'll give you a few more minutes.", jpn: "かしこまりました。もう少しお待ちしますね。" }
-                ]
-            },
-          { 
-                category: "3. Asking for water (水を頼む)", 
-                options: [
-                    { eng: "We'd love some more water when you have a moment.", jpn: "お時間があるときに、もう少しお水をいただけますか？" },
-                    { eng: "Could we get a refill on our water, please?", jpn: "お水のおかわりをいただけますか？" },
-                    { eng: "Can we get some water for the table?", jpn: "このテーブルにお水をもらえますか？" }
-                ]
+                    { eng: "Shall I take your empty plate?", jpn: "空いたお皿をお下げしましょうか？" },
+                    { eng: "May I clear your plate?", jpn: "お皿をお下げしてもよろしいですか？" },
+                    { eng: "Would you like me to take that plate?", jpn: "そのお皿をお下げしましょうか？" }
+                ] 
             },
             { 
-                category: "4. Agreeing (同意・承諾)", 
+                category: "3. [A] Asking if the guest wants dessert (デザートが決まったか尋ねる)", 
                 options: [
-                    { eng: "Sure", jpn: "もちろんです" },
-                    { eng: "Certainly", jpn: "かしこまりました / 承知いたしました" },
-                    { eng: "As you wish", jpn: "ご希望の通りに / 仰せの通りに" }
+                    { eng: "Have you decided on a dessert yet?", jpn: "デザートはもうお決まりですか？" },
+                    { eng: "Would you like to order dessert now?", jpn: "デザートをご注文なさいますか？" },
+                    { eng: "Are you ready for dessert?", jpn: "デザートの準備はよろしいですか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Politely agreeing to a request (依頼に丁寧に承諾する)", 
+                options: [
+                    { eng: "Of course.", jpn: "もちろんです。" },
+                    { eng: "Certainly.", jpn: "かしこまりました。" },
+                    { eng: "Right away.", jpn: "かしこまりました、すぐに。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Complimenting the food (料理を褒める)", 
+                options: [
+                    { eng: "It is delicious, thank you.", jpn: "美味しいです、ありがとう。" },
+                    { eng: "Everything is great, thank you.", jpn: "すべて美味しいです、ありがとう。" },
+                    { eng: "It tastes wonderful, thanks.", jpn: "とても美味しいです、ありがとう。" }
+                ] 
+            },
+            { 
+                category: "6. [B] Saying someone hasn't finished eating (まだ食べ終わっていないと伝える)", 
+                options: [
+                    { eng: "My friend is still eating", jpn: "私の友人はまだ食べています" },
+                    { eng: "He is not finished yet", jpn: "彼はまだ食べ終わっていません" },
+                    { eng: "My friend is still working on", jpn: "私の友人はまだ食べている最中です" }
+                ] 
+            },
+            { 
+                category: "7. [B] Saying you haven't seen the menu yet (まだメニューを見ていないと伝える)", 
+                options: [
+                    { eng: "I have not looked at the menu yet.", jpn: "まだメニューを見ていません。" },
+                    { eng: "I haven't seen the dessert menu yet.", jpn: "まだデザートメニューを見ていません。" },
+                    { eng: "We haven't had a chance to look at the menu.", jpn: "まだメニューを見る時間がありませんでした。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Asking for more water (お水のおかわりを頼む)", 
+                options: [
+                    { eng: "And could we also get some more water?", jpn: "それから、お水ももう少しいただけますか？" },
+                    { eng: "Could we get a water refill, please?", jpn: "お水のおかわりをいただけますか？" },
+                    { eng: "Can we have some more water for the table?", jpn: "このテーブルにお水をもう少しもらえますか？" }
                 ] 
             }
         ],
@@ -5403,18 +5440,18 @@ pronunciation: {
 { eng: "Order food", jpn: "食べ物を注文する", exEng: "Are you ready to order food, or do you need more time?", exJpn: "食べ物を注文する準備はできましたか、それとももう少し時間が必要ですか？" },																									
         ],
         dialogue: [
-            { speaker: "Customer", eng: "Excuse me, I just wanted to check on our reservation.", jpn: "すみません、予約の確認をしたかったのですが。" },
-            { speaker: "Host", eng: "I am so sorry for the long wait. We are extremely busy tonight.", jpn: "長くお待たせして大変申し訳ございません。今夜は非常に混み合っております。" },
-            { speaker: "Customer", eng: "I understand, but <span class='swappable'><i class='grammar-target'>we have been</i> here <i class='grammar-target'>since</i> 7 PM.</span> My kids are getting quite hungry.", jpn: "わかりますが、私たちは午後7時からずっとここにいるのです。子供たちがかなりお腹を空かせてきまして。" },
-            { speaker: "Host", eng: "I completely understand. Many guests are taking their time, so the tables are not opening up fast.", jpn: "お気持ちはよくわかります。多くのお客様がゆっくりお過ごしのため、なかなかテーブルが空かないのです。" },
-            { speaker: "Customer", eng: "Are there any other options?", jpn: "他に何か選択肢はありますか？" },
-            { speaker: "Host", eng: "<span class='swappable'>We do have some seats outside,</span> if you don't mind the cool weather.", jpn: "涼しい天候がお気にならなければ、外のお席もいくつかございます。" },
-            { speaker: "Customer", eng: "Outside might be a bit too cold for us. Is there anything inside?", jpn: "外は私たちには少し寒すぎるかもしれません。店内には何もありませんか？" },
-            { speaker: "Host", eng: "Let me check... Ah, a large group inside will <i class='grammar-target'>stop eating</i> very soon.", jpn: "確認させてください... ああ、店内の大人数のグループがもうすぐ食事を終えます（食べるのをやめます）。" },
-            { speaker: "Customer", eng: "So, <span class='swappable'>how much longer do we have to wait?</span>", jpn: "あとどれくらい待たなければなりませんか？" },
-            { speaker: "Host", eng: "It should only take about ten more minutes. Please have a seat right here.", jpn: "あと10分ほどでご案内できるはずです。こちらの席でお待ちください。" },
-            { speaker: "Customer", eng: "Okay, thank you for checking. ", jpn: "わかりました、確認してくれてありがとう。" },
-            { speaker: "Host", eng: "<span class='swappable'>Thank you for your patience.</span> I will call your name the moment it is ready.", jpn: "お待ちいただきありがとうございます。準備ができ次第すぐにお名前をお呼びします。" }
+            { speaker: "A", eng: "Excuse me, <span class='swappable'>I just wanted to check on our reservation.</span>", jpn: "すみません、予約の確認をしたかったのですが。" },
+            { speaker: "B", eng: "<span class='swappable'>I am so sorry for the long wait.</span> We are extremely busy tonight.", jpn: "長くお待たせして大変申し訳ございません。今夜は非常に混み合っております。" },
+            { speaker: "A", eng: "I understand, but <span class='swappable'><i class='grammar-target'>we have been</i> here <i class='grammar-target'>since</i> 7 PM.</span> My kids are getting quite hungry.", jpn: "わかりますが、私たちは午後7時からずっとここにいるのです。子供たちがかなりお腹を空かせてきまして。" },
+            { speaker: "B", eng: "I completely understand. Many guests are taking their time, so the tables are not opening up fast.", jpn: "お気持ちはよくわかります。多くのお客様がゆっくりお過ごしのため、なかなかテーブルが空かないのです。" },
+            { speaker: "A", eng: "<span class='swappable'>Are there any other options?</span>", jpn: "他に何か選択肢はありますか？" },
+            { speaker: "B", eng: "<span class='swappable'>We do have some seats outside,</span> if you don't mind the cool weather.", jpn: "涼しい天候がお気にならなければ、外のお席もいくつかございます。" },
+            { speaker: "A", eng: "Outside might be a bit too cold for us. Is there anything inside?", jpn: "外は私たちには少し寒すぎるかもしれません。店内には何もありませんか？" },
+            { speaker: "B", eng: "Let me check... Ah, a large group inside will <i class='grammar-target'>stop eating</i> very soon.", jpn: "確認させてください... ああ、店内の大人数のグループがもうすぐ食事を終えます（食べるのをやめます）。" },
+            { speaker: "A", eng: "So, <span class='swappable'>how much longer do we have to wait?</span>", jpn: "あとどれくらい待たなければなりませんか？" },
+            { speaker: "B", eng: "<span class='swappable'>It should only take about ten more minutes.</span> Please have a seat right here.", jpn: "あと10分ほどでご案内できるはずです。こちらの席でお待ちください。" },
+            { speaker: "A", eng: "Okay, thank you for checking.", jpn: "わかりました、確認してくれてありがとう。" },
+            { speaker: "B", eng: "<span class='swappable'>Thank you for your patience.</span> I will call your name the moment it is ready.", jpn: "お待ちいただきありがとうございます。準備ができ次第すぐにお名前をお呼びします。" }
         ],
         dialogueStructure: [
             "Say you want to check on your reservation  <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(たとえば、予約の状況を確認したい場合を想定しましょう)</span>",
@@ -5432,36 +5469,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating how long you waited (どれくらい待ったか述べる)", 
+                category: "1. [A] Checking on a reservation (予約状況を確認する)", 
                 options: [
-                    { eng: "I have been waiting for ages.", jpn: "もうずいぶん待っているんだ。" },
-                    { eng: "I have been in line for forty minutes.", jpn: "40分間列に並んでいます。" },
-                    { eng: "I have been here since 7 PM.", jpn: "午後7時からずっとここにいます。" }
+                    { eng: "I just wanted to check on our reservation.", jpn: "予約の確認をしたかったのですが。" },
+                    { eng: "Could you check the status of our table?", jpn: "私たちの席の状況を確認していただけますか？" },
+                    { eng: "We have a reservation, and I wanted to check on it.", jpn: "予約をしているのですが、状況を確認したくて。" }
                 ] 
             },
             { 
-                category: "2. Giving options (選択肢の提示)", 
+                category: "2. [A] Stating how long you have waited (どれくらい待ったか伝える)", 
                 options: [
-                    { eng: "We could seat you outside.", jpn: "屋外のお席をご用意することも可能です。" },
-                    { eng: "I can offer you a spot outside, if you'd like.", jpn: "もしよろしければ、外のお席をご用意できますよ。" },
-                    { eng: "We have some availability in our outdoor section.", jpn: "屋外コーナーには、まだ若干の空きがございます。" }
+                    { eng: "We have been here since 7 PM.", jpn: "私たちは午後7時からずっとここにいます。" },
+                    { eng: "We have been waiting for over thirty minutes.", jpn: "30分以上ずっと待っています。" },
+                    { eng: "We arrived at 7 PM and are still waiting.", jpn: "午後7時に到着して、まだ待っています。" }
                 ] 
             },
-{ 
-                category: "3. Asking about the timeline (時間・スケジュールについて尋ねる)", 
-                options: [
-                    { eng: "What is the estimated wait time now?", jpn: "現在の待ち時間の目安はどのくらいですか？" },
-                    { eng: "When will a table be ready?", jpn: "いつテーブルの準備ができますか？" },
-                    { eng: "Roughly how long until we get a table", jpn: "席が空くまでだいたいどれくらいかかりますか？" }
-                ] 
-            },
-
             { 
-                category: "4. Showing empathy as staff (スタッフとして共感を示す)", 
+                category: "3. [A] Asking for alternative seating (他の選択肢があるか尋ねる)", 
                 options: [
-                    { eng: "Thanks for bearing with me.", jpn: "お付き合いいただき、ありがとうございます。" },
-                    { eng: "I am very sorry for the wait.", jpn: "お待たせして申し訳ありません。" },
-                    { eng: "Thanks so much for waiting!", jpn: "お待たせして申し訳ありませんでした！。" }
+                    { eng: "Are there any other options?", jpn: "他に何か選択肢はありますか？" },
+                    { eng: "Do you have any other tables available?", jpn: "他に空いているテーブルはありますか？" },
+                    { eng: "Is there anywhere else we could sit?", jpn: "他に座れる場所はありますか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Asking for the remaining wait time (残りの待ち時間を尋ねる)", 
+                options: [
+                    { eng: "How much longer do we have to wait?", jpn: "あとどれくらい待たなければなりませんか？" },
+                    { eng: "How many more minutes will it be?", jpn: "あと何分くらいかかりますか？" },
+                    { eng: "When do you think our table will be ready?", jpn: "いつ頃テーブルの準備ができそうですか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Apologizing for a delay (待たせていることを謝罪する)", 
+                options: [
+                    { eng: "I am so sorry for the long wait.", jpn: "長くお待たせして大変申し訳ございません。" },
+                    { eng: "I apologize for keeping you waiting.", jpn: "お待たせしてしまい申し訳ありません。" },
+                    { eng: "We are very sorry for the delay tonight.", jpn: "今夜は遅れが出ており大変申し訳ございません。" }
+                ] 
+            },
+            { 
+                category: "6. [B] Offering an alternative table (別の席を提案する)", 
+                options: [
+                    { eng: "We do have some seats outside,", jpn: "外のお席もいくつかございますが、" },
+                    { eng: "We could seat you outside right away,", jpn: "すぐにお外のお席へご案内できますが、" },
+                    { eng: "There is a table available on the patio,", jpn: "テラス席に空きがございますが、" }
+                ] 
+            },
+            { 
+                category: "7. [B] Giving an estimated wait time (目安の待ち時間を伝える)", 
+                options: [
+                    { eng: "It should only take about ten more minutes.", jpn: "あと10分ほどでご案内できるはずです。" },
+                    { eng: "Your table will be ready in about ten minutes.", jpn: "あと10分ほどでお席の準備が整います。" },
+                    { eng: "It will just be another ten minutes or so.", jpn: "あと10分ほどでお呼びできると思います。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Thanking a guest for waiting (待ってくれていることにお礼を言う)", 
+                options: [
+                    { eng: "Thank you for your patience.", jpn: "お待ちいただきありがとうございます。" },
+                    { eng: "Thanks so much for waiting.", jpn: "お待ちいただき本当にありがとうございます。" },
+                    { eng: "We appreciate your patience.", jpn: "辛抱強くお待ちいただき感謝いたします。" }
                 ] 
             }
         ],
@@ -5799,32 +5867,11 @@ pronunciation: {
         }
     },
     {
-        id: 42, 
-        chapter: "Chapter 6: Food & Dining", 
-        type: "speakingtest", 
+        id: 42,
+        chapter: "Chapter 6: Food & Dining",
+        type: "speakingtest",
         title: "Lesson 042: Speaking Test - A Great Restaurant",
         goal: "Give a comprehensive review of your favorite restaurant using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、お気に入りのレストランの総合的なレビューを発表する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Stressing Strong Adjectives",
-    eng: "When giving a review, stretch the vowel sounds in strong emotion adjectives to show enthusiasm (e.g., A-MAA-zing, PER-fect).",
-    jpn: "レビューをする時は、熱意を示すために強い感情を表す形容詞の母音を長く伸ばしましょう（例：A-MAA-zing, PER-fect）。"
-},
-        vocab: [
-{ eng: "Prefer tea to coffee", jpn: "コーヒーよりお茶を好む", exEng: "I prefer tea to coffee in the evening.", exJpn: "夕方はコーヒーよりお茶を好みます。" },																									
-{ eng: "Be a picky eater", jpn: "好き嫌いが激しい", exEng: "My brother is a picky eater and only eats plain pasta.", exJpn: "弟は好き嫌いが激しく、プレーンなパスタしか食べません。" },																									
-{ eng: "Have a good appetite", jpn: "食欲がある", exEng: "After swimming for an hour, I always have a good appetite.", exJpn: "1時間泳いだ後は、いつも食欲があります。" },																									
-{ eng: "Lose your appetite", jpn: "食欲を失う", exEng: "When I am sick, I usually lose my appetite.", exJpn: "病気のときは、たいてい食欲を失います。" },																																																	
-{ eng: "Buy groceries", jpn: "食料品を買う", exEng: "I need to stop at the store to buy groceries on my way home.", exJpn: "帰り道に店に寄って食料品を買う必要があります。" },																									
-{ eng: "Go grocery shopping", jpn: "食料品の買い物に行く", exEng: "We usually go grocery shopping on Sunday afternoons.", exJpn: "私たちはたいてい日曜日の午後に食料品の買い物に行きます。" },																									
-{ eng: "Make a shopping list", jpn: "買い物リストを作る", exEng: "Always make a shopping list so you don't forget anything.", exJpn: "何も忘れないように、いつも買い物リストを作ってください。" },																									
-{ eng: "Go to the supermarket", jpn: "スーパーマーケットに行く", exEng: "Can you go to the supermarket and get some milk?", exJpn: "スーパーマーケットに行って牛乳を買ってきてくれますか？" },																									
-{ eng: "Visit the farmers market", jpn: "ファーマーズマーケットに行く", exEng: "On Saturdays, we love to visit the farmers market for fresh fruit.", exJpn: "土曜日は新鮮な果物を買いにファーマーズマーケットに行くのが大好きです。" },																									
-{ eng: "Push a shopping cart", jpn: "ショッピングカートを押す", exEng: "My little son likes to help me push a shopping cart.", exJpn: "小さな息子は私がショッピングカートを押すのを手伝うのが好きです。" },																									
-{ eng: "Carry a basket", jpn: "買い物かごを持つ", exEng: "I only need a few things, so I will just carry a basket.", exJpn: "少ししか買わないので、買い物かごを持つだけにします。" },																									
-{ eng: "Check the price", jpn: "値段を確認する", exEng: "Always check the price before you put something in your basket.", exJpn: "かごに入れる前にいつも値段を確認してください。" },																									
-{ eng: "Check the expiration date", jpn: "消費期限を確認する", exEng: "Remember to check the expiration date on the yogurt.", exJpn: "ヨーグルトの消費期限を確認するのを忘れないでください。" },																									
-{ eng: "Buy fresh produce", jpn: "新鮮な農産物を買う", exEng: "This store is the best place to buy fresh produce.", exJpn: "この店は新鮮な農産物を買うのに一番良い場所です。" },																																																		
-        ],
         prompt: { 
             main: "Give a comprehensive review of your favorite restaurant.", 
             bulletPoints: [
@@ -5839,52 +5886,7 @@ pronunciation: {
             jpn: "本日は、私のお気に入りのレストランについてお話ししたいと思います。そのレストランはグリーン・リーフという名前で、私の街のセントラルパークの近くに位置しています。美しい庭がある小さなイタリアンのお店です。\n\n私は先月、母の誕生日のために家族とそこへ行きました。私たちは通常、特別なイベントのために年に2回このレストランに行きます。その場所はいつもとても静かでリラックスできます。壁には温かみのある黄色いライトがあり、テーブルには新鮮な花が飾られています。\n\nグリーン・リーフの食べ物はいつも素晴らしいです。私はトマトパスタを注文しましたが、とても新鮮で甘い味がしました。母は焼き魚を食べ、それをとても気に入りました。また、サービスも完璧です。ウェイターはとても礼儀正しく迅速です。彼らはいつも微笑み、頼む前に水を持ってきてくれます。例えば、母の誕生日だと聞いた時、彼らは無料で小さなチョコレートケーキを持ってきて、ハッピーな歌を歌ってくれました。\n\n私の意見では、誰もがグリーン・リーフを訪れるべきです。食べ物が美味しく、価格が安く、スタッフがあなたをとても特別な気分にさせてくれるので、私はこのレストランを強くお勧めします。家族と幸せな夕べを過ごすのに素晴らしい場所です。" 
         },
         homework: {
-            vocab: [
-  { eng: "Have a cocktail", jpn: "カクテルを飲む", exEng: "We went to a nice bar to have a cocktail.", exJpn: "私たちはカクテルを飲みに素敵なバーへ行きました。" },																									
-{ eng: "Say cheers", jpn: "乾杯と言う", exEng: "Raise your glasses and say cheers to our friend's birthday!", exJpn: "グラスを上げて、友達の誕生日に乾杯と言いましょう！" },																									
-{ eng: "Drink responsibly", jpn: "節度を持って飲む", exEng: "Adults should always remember to drink responsibly.", exJpn: "大人はいつも節度を持って飲むことを忘れないようにすべきです。" },																									
-{ eng: "Taste good", jpn: "美味しい", exEng: "This homemade pizza really tastes good.", exJpn: "この手作りピザは本当に美味しいです。" },																									
-{ eng: "Taste bad", jpn: "まずい", exEng: "The milk is old, so it might taste bad.", exJpn: "牛乳が古いので、まずいかもしれません。" },																									
-{ eng: "Taste sweet", jpn: "甘い味がする", exEng: "These fresh strawberries taste sweet and juicy.", exJpn: "これらの新鮮なイチゴは甘くてジューシーな味がします。" },																									
-{ eng: "Taste sour", jpn: "酸っぱい味がする", exEng: "Lemons always taste sour when you eat them alone.", exJpn: "レモンはそのまま食べるととても酸っぱい味がします。" },																									
-{ eng: "Taste salty", jpn: "しょっぱい味がする", exEng: "These potato chips taste salty, so I need some water.", exJpn: "このポテトチップスはしょっぱいので、水が欲しいです。" },																									
-{ eng: "Taste bitter", jpn: "苦い味がする", exEng: "Dark chocolate can taste bitter, but I like it.", exJpn: "ダークチョコレートは苦い味がすることがありますが、私は好きです。" },																									
-{ eng: "Taste spicy", jpn: "辛い味がする", exEng: "Be careful because this red curry tastes spicy.", exJpn: "このレッドカレーは辛い味がするので気をつけてください。" },																									
-{ eng: "Taste delicious", jpn: "とても美味しい", exEng: "Your mother's apple pie tastes delicious!", exJpn: "あなたのお母さんのアップルパイはとても美味しいです！" },																									
-{ eng: "Smell good", jpn: "良い匂いがする", exEng: "Something in the kitchen smells good; what are you cooking?", exJpn: "キッチンから何か良い匂いがします。何を作っているのですか？" },																									
-{ eng: "Smell delicious", jpn: "美味しそうな匂いがする", exEng: "The fresh coffee smells delicious every morning.", exJpn: "淹れたてのコーヒーは毎朝美味しそうな匂いがします。" },																									
-{ eng: "Smell bad", jpn: "嫌な匂いがする", exEng: "Throw that fish away because it smells bad.", exJpn: "嫌な匂いがするので、その魚は捨ててください。" },																									
-            ],
-            writingTask: { promptEng: "Write your own short speech describing your favorite restaurant. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたのお気に入りのレストランを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 36-41)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "私は韓国に行ったことがあります。", target: "I have been to Korea.", words: ["I", "have", "been", "to", "Korea."] },
-                { prompt: "これまでにローマに行ったことはありますか？", target: "Have you ever been to Rome?", words: ["Have", "you", "ever", "been", "to", "Rome?"] },
-                { prompt: "私はその映画を一度も見たことがありません。", target: "I have never seen that movie.", words: ["I", "have", "never", "seen", "that", "movie."] },
-                { prompt: "彼はすでにその映画を見ました。", target: "He has already seen the movie.", words: ["He", "has", "already", "seen", "the", "movie."] },
-                { prompt: "彼はまだ何も言っていません。", target: "He hasn't said anything yet.", words: ["He", "hasn't", "said", "anything", "yet."] },
-                { prompt: "私はまだここに住んでいます。", target: "I still live here.", words: ["I", "still", "live", "here."] },
-                { prompt: "今日、その歌を3回聴きました。", target: "I have heard that song three times today.", words: ["I", "have", "heard", "that", "song", "three", "times", "today."] },
-                { prompt: "彼らは何年も前に結婚しました。", target: "They got married many years ago.", words: ["They", "got", "married", "many", "years", "ago."] },
-                { prompt: "私は彼にがっかりしました。", target: "I was disappointed in him.", words: ["I", "was", "disappointed", "in", "him."] },
-                { prompt: "私は2日間何も食べていません。", target: "I have not eaten for 2 days.", words: ["I", "have", "not", "eaten", "for", "2", "days."] },
-                { prompt: "私は昨日から何も食べていません。", target: "I have not eaten anything since yesterday.", words: ["I", "have", "not", "eaten", "anything", "since", "yesterday."] },
-                { prompt: "私は先週英語の勉強を始めました。", target: "I began to study English last week.", words: ["I", "began", "to", "study", "English", "last", "week."] },
-                { prompt: "昨日スノーボードに行きました。", target: "I went snowboarding yesterday.", words: ["I", "went", "snowboarding", "yesterday."] },
-                { prompt: "彼らは悪いサービスを受けたことについて文句を言いました。", target: "They complained about getting bad service.", words: ["They", "complained", "about", "getting", "bad", "service."] },
-                { prompt: "私はちょうどプロジェクトを終わらせました。", target: "I just finished the project.", words: ["I", "just", "finished", "the", "project."] },
-                { prompt: "彼はそこに行くことに同意しました。", target: "He agreed to go there.", words: ["He", "agreed", "to", "go", "there."] },
-                { prompt: "彼女はそれを買うと約束しました。", target: "She promised to buy it.", words: ["She", "promised", "to", "buy", "it."] },
-                { prompt: "あなたが手伝ってくれたらいいのにと思います（助かります）。", target: "It would be nice if you helped.", words: ["It", "would", "be", "nice", "if", "you", "helped."] },
-                { prompt: "私はたった3分遅刻しました。", target: "I was only 3 minutes late.", words: ["I", "was", "only", "3", "minutes", "late."] },
-                { prompt: "案内係はただ微笑んだだけです。", target: "The host just smiled.", words: ["The", "host", "just", "smiled."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Power of Good Service)",
-                eng: "Food is an important part of every culture. Sharing a meal with friends or family is one of the best ways to have a party for a special day. When we go to a restaurant for a birthday or a special event, we want everything to be perfect. A great dining experience is about more than just the food. The look of the restaurant, the kindness of the staff, and the music all work together to create a wonderful memory. When everything is perfect, we want to tell everyone about it.\n\nWriting a restaurant review or giving a short speech about a good meal is a fun way to share your experience. When you describe a restaurant, you should explain all the details. First, you should say the name of the place and where it is located. Is it near the station or in a quiet park? Next, you should describe the food. You can use strong adjectives to talk about the taste and smell. Was the soup hot and spicy? Was the chocolate cake sweet and soft? Describing the flavors helps other people imagine the meal.\n\nFinally, you should talk about the service. A friendly waiter can make a cheap meal feel like an expensive luxury. If the staff smiled and brought your water quickly, you should mention that in your speech. When you use the PREP method (Point, Reason, Example, Point), your speech becomes very clear and easy to follow. Sharing positive stories about good restaurants helps small businesses grow. It also helps your friends find new and exciting places to eat. The next time you have a great meal, try to remember the details so you can share the story later.",
-                jpn: "食べ物はすべての文化の重要な一部です。友人や家族と食事を共有することは、特別な日のためにパーティーを開く最高の方法の一つです。誕生日や特別なイベントのためにレストランに行く時、私たちはすべてが完璧であることを望みます。素晴らしい食事の経験は、単なる食べ物以上のものです。レストランの見た目、スタッフの親切さ、そして音楽がすべて一緒に働き、素晴らしい思い出を作り出します。すべてが完璧な時、私たちはそれについて全員に話したいと思います。\n\nレストランのレビュー（口コミ）を書いたり、美味しい食事についての短いスピーチをしたりすることは、自分の経験を共有する楽しい方法です。レストランを描写する時は、すべての詳細を説明するべきです。まず、その場所の名前とどこにあるかを言うべきです。駅の近くですか、それとも静かな公園の中にありますか？次に、食べ物を描写すべきです。味や匂いについて話すために強い形容詞を使うことができます。スープは熱くてスパイシーでしたか？チョコレートケーキは甘くて柔らかかったですか？風味を描写することは、他の人がその食事を想像するのに役立ちます。\n\n最後に、サービスについて話すべきです。親しみやすいウェイターは、安い食事を高価な贅沢のように感じさせることができます。もしスタッフが微笑み、素早く水を持ってきてくれたなら、それをあなたのスピーチの中で言及するべきです。PREP法（要点、理由、具体例、要点）を使うと、あなたのスピーチはとても明確で理解しやすくなります。良いレストランについての前向きな話を共有することは、小さなビジネスが成長するのを助けます。また、あなたの友人が新しくてエキサイティングな食事の場所を見つけるのにも役立ちます。次に素晴らしい食事をした時は、後で話を共有できるように詳細を覚えておくように努めてください。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing your favorite restaurant. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたのお気に入りのレストランを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -6048,17 +6050,17 @@ pronunciation: {
 { eng: "Technical issue", jpn: "技術的な問題", exEng: "We are having a technical issue with the server.", exJpn: "サーバーに技術的な問題が発生しています。" },
         ],
         dialogue: [
-            { speaker: "Worker", eng: "Hi, IT Support. I need your help. I cannot save my files.", jpn: "こんにちは、ITサポート。助けが必要です。ファイルを保存できません。" },
-            { speaker: "IT Support", eng: "Hello. What is the problem? Did you get an error message?", jpn: "こんにちは。何が問題ですか？エラーメッセージは出ましたか？" },
-            { speaker: "Worker", eng: "Yes. It says my cloud folder is full. <span class='swappable'>I have <i class='grammar-target'>only</i> <i class='grammar-target'>a few</i> megabytes left</span>.", jpn: "はい。クラウドフォルダーがいっぱいだと表示されています。数メガバイトしか残っていません。" },
-            { speaker: "IT Support", eng: "I see. You use a lot of space for your videos.", jpn: "なるほど。あなたは動画のためにたくさんのスペースを使っていますね。" },
-            { speaker: "Worker", eng: "I need those videos <i class='grammar-target'>to finish</i> my project today.", jpn: "今日プロジェクトを終わらせるために、それらの動画が必要なのです。" },
-            { speaker: "IT Support", eng: "Okay. <span class='swappable'>I can give you <i class='grammar-target'>a little</i> more space</span> right now.", jpn: "わかりました。今すぐ少しだけスペースを増やしてあげることができます。" },
-            { speaker: "Worker", eng: "Thank you. <i class='grammar-target'>Just</i> one more gigabyte is enough.", jpn: "ありがとう。あと1ギガバイトだけで十分です。" },
-            { speaker: "IT Support", eng: "I added it to your account.", jpn: "あなたのアカウントに追加しました。" },
-            { speaker: "Worker", eng: "Great. I can save my work now.", jpn: "素晴らしい。これで作業を保存できます。" },
-            { speaker: "IT Support", eng: "You are welcome. <span class='swappable'>Please delete old files</span> <i class='grammar-target'>to save</i> space next time.", jpn: "どういたしまして。次回はスペースを節約するために、古いファイルを削除してください。" },
-            { speaker: "Worker", eng: "I will do that tomorrow. Thanks again!", jpn: "明日そうします。改めてありがとう！" }
+            { speaker: "A", eng: "Hi, IT Support. <span class='swappable'>I need your help.</span> I cannot save my files.", jpn: "こんにちは、ITサポート。助けが必要です。ファイルを保存できません。" },
+            { speaker: "B", eng: "Hello. <span class='swappable'>What is the problem?</span> Did you get an error message?", jpn: "こんにちは。何が問題ですか？エラーメッセージは出ましたか？" },
+            { speaker: "A", eng: "Yes. It says my cloud folder is full. <span class='swappable'>I have <i class='grammar-target'>only</i> <i class='grammar-target'>a few</i> megabytes left</span>.", jpn: "はい。クラウドフォルダーがいっぱいだと表示されています。数メガバイトしか残っていません。" },
+            { speaker: "B", eng: "I see. You use a lot of space for your videos.", jpn: "なるほど。あなたは動画のためにたくさんのスペースを使っていますね。" },
+            { speaker: "A", eng: "<span class='swappable'>I need those videos <i class='grammar-target'>to finish</i> my project today.</span>", jpn: "今日プロジェクトを終わらせるために、それらの動画が必要なのです。" },
+            { speaker: "B", eng: "Okay. <span class='swappable'>I can give you <i class='grammar-target'>a little</i> more space</span> right now.", jpn: "わかりました。今すぐ少しだけスペースを増やしてあげることができます。" },
+            { speaker: "A", eng: "Thank you. <span class='swappable'><i class='grammar-target'>Just</i> one more gigabyte is enough.</span>", jpn: "ありがとう。あと1ギガバイトだけで十分です。" },
+            { speaker: "B", eng: "<span class='swappable'>I added it to your account.</span>", jpn: "あなたのアカウントに追加しました。" },
+            { speaker: "A", eng: "Great. I can save my work now.", jpn: "素晴らしい。これで作業を保存できます。" },
+            { speaker: "B", eng: "You are welcome. <span class='swappable'>Please delete old files</span> <i class='grammar-target'>to save</i> space next time.", jpn: "どういたしまして。次回はスペースを節約するために、古いファイルを削除してください。" },
+            { speaker: "A", eng: "I will do that tomorrow. Thanks again!", jpn: "明日そうします。改めてありがとう！" }
         ],
         dialogueStructure: [
             "Greet + State your problem <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 自分の問題を述べる)</span>",
@@ -6075,35 +6077,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating remaining amounts (残りの量を述べる)", 
+                category: "1. [A] Asking IT for help (ITに助けを求める)", 
                 options: [
-                    { eng: "I'm down to my last gigabyte.", jpn: "残り1ギガバイトしかありません。" },
-                    { eng: "I only have a little space remaining.", jpn: "残りのスペースはほんの少ししかありません。" },
-                    { eng: "There is no room left.", jpn: "空きがもうありません。" }
+                    { eng: "I need your help.", jpn: "助けが必要です。" },
+                    { eng: "Could you help me with something?", jpn: "ちょっと手伝っていただけますか？" },
+                    { eng: "I'm having a problem and need help.", jpn: "問題が起きていて助けが必要なんです。" }
                 ] 
             },
             { 
-                category: "2. Offering limited help (限られた助けを提供する)", 
+                category: "2. [A] Stating remaining storage space (残りの容量を伝える)", 
                 options: [
-                    { eng: "I can bump up your storage a little.", jpn: "ストレージを少しだけ増やせますよ。" },
-                    { eng: "I can add a bit of storage.", jpn: "少しのストレージを追加できます。" },
-                    { eng: "I can increase the limit slightly.", jpn: "制限をわずかに増やすことができます。" }
-                ] 
-            },
-      { 
-                category: "3. Offering limited help (限られた助けを提供する)", 
-                options: [
-                    { eng: "I can give you a little more space.", jpn: "少しだけスペースを増やしてあげられます。" },
-                    { eng: "I can add a bit of storage.", jpn: "少しのストレージを追加できます。" },
-                    { eng: "I can increase the limit slightly.", jpn: "制限をわずかに増やすことができます。" }
+                    { eng: "I have only a few megabytes left", jpn: "数メガバイトしか残っていません" },
+                    { eng: "I only have a little space remaining", jpn: "残りのスペースはほんの少ししかありません" },
+                    { eng: "There is almost no storage left", jpn: "ストレージがほとんど残っていません" }
                 ] 
             },
             { 
-                category: "4. Giving instructions for efficiency (効率化のための指示を出す)", 
+                category: "3. [A] Explaining why you need the files (ファイルが必要な理由を説明する)", 
                 options: [
-                    { eng: "Please delete old files.", jpn: "古いファイルを削除してください。" },
-                    { eng: "Please clean up your folder.", jpn: "フォルダーを整理してください。" },
-                    { eng: "Please remove heavy videos.", jpn: "重い動画を取り除いてください。" }
+                    { eng: "I need those videos to finish my project today.", jpn: "今日プロジェクトを終わらせるために、それらの動画が必要なのです。" },
+                    { eng: "I have to use those files to complete my work.", jpn: "仕事を完了させるためにそれらのファイルを使わなければなりません。" },
+                    { eng: "Those videos are necessary to finish my task.", jpn: "タスクを終わらせるためにそれらの動画が必要です。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Stating the minimum amount needed (必要な最小量を伝える)", 
+                options: [
+                    { eng: "Just one more gigabyte is enough.", jpn: "あと1ギガバイトだけで十分です。" },
+                    { eng: "Only one extra gigabyte will be fine.", jpn: "追加で1ギガバイトあれば大丈夫です。" },
+                    { eng: "Just a small amount more is enough.", jpn: "ほんの少し増えるだけで十分です。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking what the issue is (何が問題か尋ねる)", 
+                options: [
+                    { eng: "What is the problem?", jpn: "何が問題ですか？" },
+                    { eng: "What seems to be the issue?", jpn: "どのような問題でしょうか？" },
+                    { eng: "What's going wrong?", jpn: "何がうまくいっていませんか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Offering a small amount of extra storage (少しの容量追加を申し出る)", 
+                options: [
+                    { eng: "I can give you a little more space", jpn: "少しだけスペースを増やしてあげることができます" },
+                    { eng: "I can add a bit of storage", jpn: "少しのストレージを追加できます" },
+                    { eng: "I can increase your limit slightly", jpn: "制限をわずかに増やすことができます" }
+                ] 
+            },
+            { 
+                category: "7. [B] Confirming that storage was added (容量を追加したことを伝える)", 
+                options: [
+                    { eng: "I added it to your account.", jpn: "あなたのアカウントに追加しました。" },
+                    { eng: "Your account has been updated.", jpn: "アカウントを更新しました。" },
+                    { eng: "I've increased the space on your account.", jpn: "アカウントの容量を増やしておきました。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Advising someone to clean up files (ファイルの整理を促す)", 
+                options: [
+                    { eng: "Please delete old files", jpn: "古いファイルを削除してください" },
+                    { eng: "Please clean up your folder", jpn: "フォルダーを整理してください" },
+                    { eng: "Please remove files you don't need", jpn: "不要なファイルを取り除いてください" }
                 ] 
             }
         ],
@@ -6356,18 +6390,18 @@ pronunciation: {
 { eng: "Basic version", jpn: "基本バージョン", exEng: "The basic version is enough for our daily tasks.", exJpn: "日々の業務には基本バージョンで十分です。" },																									
         ],
         dialogue: [
-            { speaker: "Manager A", eng: "We have to choose new design software today. Option A or Option B?", jpn: "今日、新しいデザインソフトウェアを選ばなければなりません。オプションAかオプションBか？" },
-            { speaker: "Manager B", eng: "I checked <i class='grammar-target'>both</i> options yesterday. They are very different.", jpn: "昨日両方の選択肢を確認しました。それらは大きく異なります。" },
-            { speaker: "Manager A", eng: "Which one is <i class='grammar-target'>better</i> for our team?", jpn: "私たちのチームにとってどちらがより良いですか？" },
-            { speaker: "Manager B", eng: "Option A is very fast, but it is too expensive.", jpn: "オプションAはとても速いですが、高すぎます。" },
-            { speaker: "Manager A", eng: "What about Option B?", jpn: "オプションBはどうですか？" },
-            { speaker: "Manager B", eng: "Option B is much cheaper, but it is <i class='grammar-target'>worse</i> for sharing files.", jpn: "オプションBははるかに安いですが、ファイルを共有するには劣ります（より悪いです）。" },
-            { speaker: "Manager A", eng: "So, <i class='grammar-target'>neither</i> option is perfect.", jpn: "つまり、どちらの選択肢も完璧ではないのですね。" },
-            { speaker: "Manager B", eng: "That is correct. We cannot buy <i class='grammar-target'>both</i>.", jpn: "その通りです。両方を買うことはできません。" },
-            { speaker: "Manager A", eng: "<i class='grammar-target'>If</i> we buy Option B, we <i class='grammar-target'>can</i> save a lot of money.", jpn: "もしオプションBを買えば、私たちはたくさんのお金を節約できます。" },
-            { speaker: "Manager B", eng: "I agree. We can use email for sharing files.", jpn: "同感です。ファイル共有にはメールを使うことができます。" },
-            { speaker: "Manager A", eng: "Okay, <span class='swappable'>I will choose</span> Option B today.", jpn: "わかりました、今日オプションBを選びます。" },
-            { speaker: "Manager B", eng: "Good idea. I will tell the team.", jpn: "良いアイデアです。チームに伝えます。" }
+            { speaker: "A", eng: "We have to choose new design software today. Option A or Option B?", jpn: "今日、新しいデザインソフトウェアを選ばなければなりません。オプションAかオプションBか？" },
+            { speaker: "B", eng: "<span class='swappable'>I checked <i class='grammar-target'>both</i> options yesterday.</span> They are very different.", jpn: "昨日両方の選択肢を確認しました。それらは大きく異なります。" },
+            { speaker: "A", eng: "<span class='swappable'>Which one is <i class='grammar-target'>better</i></span> for our team?", jpn: "私たちのチームにとってどちらがより良いですか？" },
+            { speaker: "B", eng: "<span class='swappable'>Option A is very fast, but it is too expensive.</span>", jpn: "オプションAはとても速いですが、高すぎます。" },
+            { speaker: "A", eng: "<span class='swappable'>What about Option B?</span>", jpn: "オプションBはどうですか？" },
+            { speaker: "B", eng: "<span class='swappable'>Option B is much cheaper, but it is <i class='grammar-target'>worse</i> for sharing files.</span>", jpn: "オプションBははるかに安いですが、ファイルを共有するには劣ります（より悪いです）。" },
+            { speaker: "A", eng: "So, <span class='swappable'><i class='grammar-target'>neither</i> option is perfect.</span>", jpn: "つまり、どちらの選択肢も完璧ではないのですね。" },
+            { speaker: "B", eng: "That is correct. We cannot buy <i class='grammar-target'>both</i>.", jpn: "その通りです。両方を買うことはできません。" },
+            { speaker: "A", eng: "<i class='grammar-target'>If</i> we buy Option B, we <i class='grammar-target'>can</i> save a lot of money.", jpn: "もしオプションBを買えば、私たちはたくさんのお金を節約できます。" },
+            { speaker: "B", eng: "<span class='swappable'>I agree. We can use email for sharing files.</span>", jpn: "同感です。ファイル共有にはメールを使うことができます。" },
+            { speaker: "A", eng: "Okay, <span class='swappable'>I will choose Option B</span> today.", jpn: "わかりました、今日オプションBを選びます。" },
+            { speaker: "B", eng: "Good idea. I will tell the team.", jpn: "良いアイデアです。チームに伝えます。" }
         ],
         dialogueStructure: [
             "State the goal + Ask a choice question <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(目標を述べる ＋ 選択の質問をする)</span>",
@@ -6385,27 +6419,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Asking to compare (比較を求める)", 
+                category: "1. [A] Asking which option is better (どちらが良いか尋ねる)", 
                 options: [
-                    { eng: "Which one is better?", jpn: "どちらがより良いですか？" },
-                    { eng: "Which option is stronger?", jpn: "どちらの選択肢がより強力ですか？" },
-                    { eng: "Which is the better choice?", jpn: "より良い選択はどちらですか？" }
+                    { eng: "Which one is better", jpn: "どちらがより良いですか" },
+                    { eng: "Which is the better choice", jpn: "より良い選択はどちらですか" },
+                    { eng: "Which option do you prefer", jpn: "どちらの選択肢の方がいいと思いますか" }
                 ] 
             },
             { 
-                category: "2. Summarizing two bad options (2つの悪い選択肢を要約する)", 
+                category: "2. [A] Asking about the second option (もう一方の選択肢について尋ねる)", 
+                options: [
+                    { eng: "What about Option B?", jpn: "オプションBはどうですか？" },
+                    { eng: "How is Option B?", jpn: "オプションBはどうでしょうか？" },
+                    { eng: "What do you think of Option B?", jpn: "オプションBについてはどう思いますか？" }
+                ] 
+            },
+            { 
+                category: "3. [A] Summarizing two imperfect options (どちらも完璧ではないとまとめる)", 
                 options: [
                     { eng: "Neither option is perfect.", jpn: "どちらの選択肢も完璧ではありません。" },
-                    { eng: "Neither software is great.", jpn: "どちらのソフトウェアも素晴らしくはありません。" },
-                    { eng: "We didn't like either option.", jpn: "私たちはどちらの選択肢も気に入りませんでした。" }
+                    { eng: "Neither software is ideal.", jpn: "どちらのソフトも理想的ではありません。" },
+                    { eng: "Both options have some problems.", jpn: "どちらの選択肢にもいくつか問題があります。" }
                 ] 
             },
             { 
-                category: "3. Making a final choice (最終決定を下す)", 
+                category: "4. [A] Making a final decision (最終決定を下す)", 
                 options: [
-                    { eng: "I will choose Option B.", jpn: "私はオプションBを選びます。" },
-                    { eng: "I will go with Option B.", jpn: "私はオプションBにします（選びます）。" },
-                    { eng: "I decide to buy Option B.", jpn: "私はオプションBを買うことに決定します。" }
+                    { eng: "I will choose Option B", jpn: "私はオプションBを選びます" },
+                    { eng: "I will go with Option B", jpn: "私はオプションBにします" },
+                    { eng: "Let's choose Option B", jpn: "オプションBを選びましょう" }
+                ] 
+            },
+            { 
+                category: "5. [B] Saying you reviewed both choices (両方の選択肢を確認したと伝える)", 
+                options: [
+                    { eng: "I checked both options yesterday.", jpn: "昨日両方の選択肢を確認しました。" },
+                    { eng: "I tested both programs yesterday.", jpn: "昨日両方のプログラムを試しました。" },
+                    { eng: "I looked at both choices yesterday.", jpn: "昨日両方の選択肢を見てみました。" }
+                ] 
+            },
+            { 
+                category: "6. [B] Comparing pros and cons of Option A (オプションAの長所と短所を述べる)", 
+                options: [
+                    { eng: "Option A is very fast, but it is too expensive.", jpn: "オプションAはとても速いですが、高すぎます。" },
+                    { eng: "Option A works fast, but the price is too high.", jpn: "オプションAは動作が速いですが、価格が高すぎます。" },
+                    { eng: "Option A has great speed, but it costs too much.", jpn: "オプションAはスピードが素晴らしいですが、費用がかかりすぎます。" }
+                ] 
+            },
+            { 
+                category: "7. [B] Comparing pros and cons of Option B (オプションBの長所と短所を述べる)", 
+                options: [
+                    { eng: "Option B is much cheaper, but it is worse for sharing files.", jpn: "オプションBははるかに安いですが、ファイルを共有するには劣ります。" },
+                    { eng: "Option B costs less, but file sharing is harder.", jpn: "オプションBは費用が安いですが、ファイル共有がより大変です。" },
+                    { eng: "Option B is more affordable, but it isn't good for sharing files.", jpn: "オプションBは手頃な価格ですが、ファイル共有には向いていません。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Agreeing and suggesting a workaround (賛成し、解決策を提案する)", 
+                options: [
+                    { eng: "I agree. We can use email for sharing files.", jpn: "同感です。ファイル共有にはメールを使うことができます。" },
+                    { eng: "That's true. We can just send files by email.", jpn: "その通りです。メールでファイルを送ればいいだけです。" },
+                    { eng: "Good point. We can share files over email instead.", jpn: "そうですね。代わりにメールでファイルを共有できます。" }
                 ] 
             }
         ],
@@ -6751,32 +6825,11 @@ pronunciation: {
         }
     },
     {
-        id: 49, 
-        chapter: "Chapter 7: Data & Quantities", 
-        type: "speakingtest", 
+        id: 49,
+        chapter: "Chapter 7: Data & Quantities",
+        type: "speakingtest",
         title: "Lesson 049: Speaking Test - A Business Report",
         goal: "Present a simple business report or academic finding using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、簡単なビジネスレポートや学術的な発見を発表する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Clear Numbers (13 vs 30)",
-    eng: "When giving business reports, numbers must be clear. Stress the LAST syllable for teens (thir-TEEN) and the FIRST for tens (THIR-ty).",
-    jpn: "ビジネスレポートを行う時、数字は明確でなければなりません。10代の数字は最後の音節を強調し（thir-TEEN）、10の倍数は最初の音節を強調します（THIR-ty）。"
-},
-        vocab: [
-{ eng: "Because of", jpn: "〜のせいで・〜のおかげで", exEng: "Costs rose because of higher shipping fees.", exJpn: "送料が高くなったせいでコストが上がりました。" },																									
-{ eng: "As a result", jpn: "その結果", exEng: "We cut waste, and as a result, we saved $2,000.", exJpn: "無駄を省いた結果、2,000ドル節約できました。" },																									
-{ eng: "For example", jpn: "例えば", exEng: "We can save money; for example, by printing less.", exJpn: "お金を節約できます。例えば、印刷を減らすことによってです。" },																									
-{ eng: "In summary", jpn: "要約すると", exEng: "In summary, our business is doing well this year.", exJpn: "要約すると、今年のビジネスは順調です。" },																									
-{ eng: "Next steps", jpn: "次のステップ", exEng: "Let's talk about our next steps for the third quarter.", exJpn: "第3四半期の次のステップについて話し合いましょう。" },																									
-{ eng: "Action plan", jpn: "行動計画", exEng: "We need a clear action plan to reduce costs.", exJpn: "コストを削減するための明確な行動計画が必要です。" },																									
-{ eng: "Set a goal", jpn: "目標を設定する", exEng: "Let's set a goal to save 15% this year.", exJpn: "今年は15%節約するという目標を設定しましょう。" },																									
-{ eng: "Make a suggestion", jpn: "提案をする", exEng: "I would like to make a suggestion about software.", exJpn: "ソフトウェアについて提案をしたいです。" },																									
-{ eng: "Agree with a plan", jpn: "計画に賛成する", exEng: "Everyone in the room agreed with the plan.", exJpn: "部屋にいた全員がその計画に賛成しました。" },																									
-{ eng: "Have a question", jpn: "質問がある", exEng: "Does anyone have a question about these numbers?", exJpn: "これらの数字についてどなたか質問はありますか？" },																									
-{ eng: "Thank you for listening", jpn: "ご清聴ありがとうございます", exEng: "Thank you for listening to my business report.", exJpn: "私のビジネスレポートをご清聴いただきありがとうございました。" },																									
-{ eng: "Future growth", jpn: "将来の成長", exEng: "These changes will help our future growth.", exJpn: "これらの変更は私たちの将来の成長に役立ちます。" },																									
-{ eng: "Short-term plan", jpn: "短期計画", exEng: "Our short-term plan is to cut office costs.", exJpn: "私たちの短期計画はオフィスの費用を削減することです。" },																									
-{ eng: "Long-term goal", jpn: "長期目標", exEng: "Our long-term goal is to open three more stores.", exJpn: "私たちの長期目標はさらに3店舗オープンすることです。" },																									
-        ],
         prompt: { 
             main: "Describe a business or school report you made or read.", 
             bulletPoints: [
@@ -6791,52 +6844,7 @@ pronunciation: {
             jpn: "本日は、私が先月作成した非常に重要なビジネスレポートについてお話ししたいと思います。そのレポートは、私たちの新しい靴のオンライン販売に関するものでした。会社がその靴が人気があるかどうかを知りたがっていたため、上司は私にデータを確認するように頼みました。\n\nレポートの数字はとても驚くべきものでした。最初、私たちは若い人々がその靴を買うだろうと考えていました。しかし、データは私たちの顧客のほとんどが40歳以上であることを示していました。また、私たちがインターネットに広告を出した後、売上の数字は30%増加しました。私のチームと上司は、この良いニュースにとても満足していました。\n\nこのレポートは私たちの将来の計画を変えたため、非常に重要でした。レポートの前、私たちは10代向けのマーケティング計画を立てていました。それは大きな間違いでした。明確なデータのおかげで、私たちは予算を無駄にするのをやめました。私たちは年配の顧客向けの新しい広告を作ることを決定しました。\n\n私の意見では、データを確認することがビジネスを理解する最良の方法です。良いレポートは単に数字を示すだけではありません。それは会社の成長を助ける本当の物語（ストーリー）を語るのです。" 
         },
         homework: {
-            vocab: [
-              { eng: "Big challenge", jpn: "大きな課題", exEng: "Lower sales in winter are a big challenge for us.", exJpn: "冬の売上低下は私たちにとって大きな課題です。" },																									
-{ eng: "Find a solution", jpn: "解決策を見つける", exEng: "Working together, we can find a solution.", exJpn: "協力すれば解決策を見つけられます。" },																									
-{ eng: "Write a summary", jpn: "要約を書く", exEng: "Please write a summary of the meeting for the boss.", exJpn: "上司のために会議の要約を書いてください。" },																									
-{ eng: "Share a report", jpn: "レポートを共有する", exEng: "I will share a report with everyone by email.", exJpn: "メールで全員にレポートを共有します。" },																									
-{ eng: "Prepare slides", jpn: "スライドを準備する", exEng: "I need two hours to prepare slides for the talk.", exJpn: "発表用のスライドを準備するのに2時間必要です。" },																									
-{ eng: "Speak clearly", jpn: "はっきりと話す", exEng: "Remember to speak clearly when you read numbers.", exJpn: "数字を読むときははっきりと話すことを覚えておいてください。" },																									
-{ eng: "Keep it short", jpn: "短くまとめる", exEng: "Let's keep it short because we only have ten minutes.", exJpn: "10分しかないので短くまとめましょう。" },																									
-{ eng: "Finish on time", jpn: "時間通りに終わる", exEng: "We managed to finish on time and answer all questions.", exJpn: "時間通りに終わり、すべての質問に答えることができました。" },																									
-{ eng: "Profit margin", jpn: "利益率", exEng: "We have a good profit margin on digital products.", exJpn: "デジタル製品は利益率が良いです。" },																									
-{ eng: "Cash flow", jpn: "キャッシュフロー", exEng: "Paying bills on time helps our cash flow.", exJpn: "請求書を期限通りに支払うことはキャッシュフローに役立ちます。" },																									
-{ eng: "Break even", jpn: "収支トントンになる", exEng: "The new cafe expects to break even this year.", exJpn: "新しいカフェは今年、収支トントンになる見込みです。" },																									
-{ eng: "Good news", jpn: "良いニュース", exEng: "I have some good news about our Q3 sales.", exJpn: "第3四半期の売上について良いニュースがあります。" },																									
-{ eng: "Bad news", jpn: "悪いニュース", exEng: "The bad news is that shipping costs went up.", exJpn: "悪いニュースは、送料が上がってしまったことです。" },																									
-{ eng: "Positive result", jpn: "良い結果", exEng: "The marketing campaign brought a positive result.", exJpn: "マーケティングキャンペーンは良い結果をもたらしました。" },																									
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a report or project you worked on. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが取り組んだレポートやプロジェクトを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 43-48)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "私はたくさん（a lot of）のキャンディを持っています。", target: "I have a lot of candies.", words: ["I", "have", "a", "lot", "of", "candies."] },
-                { prompt: "私たちは十分な（plenty of）ホットドッグを持っています。", target: "We have plenty of hot dogs.", words: ["We", "have", "plenty", "of", "hot", "dogs."] },
-                { prompt: "私はピザがとても（so much）好きです。", target: "I like pizza so much.", words: ["I", "like", "pizza", "so", "much."] },
-                { prompt: "この店には多すぎる（too many）人がいます。", target: "There are too many people in this shop.", words: ["There", "are", "too", "many", "people", "in", "this", "shop."] },
-                { prompt: "私には数人の（a few）友達がいます。", target: "I have a few friends.", words: ["I", "have", "a", "few", "friends."] },
-                { prompt: "私は少しの（a little）水しか持っていません。", target: "I only have a little water.", words: ["I", "only", "have", "a", "little", "water."] },
-                { prompt: "私はたった3分遅刻しました。", target: "I was only 3 minutes late.", words: ["I", "was", "only", "3", "minutes", "late."] },
-                { prompt: "それを買うためにそこに行きました。", target: "I went there to buy it.", words: ["I", "went", "there", "to", "buy", "it."] },
-                { prompt: "すべての日本人はひらがなを読めます。", target: "All Japanese people can read Hiragana.", words: ["All", "Japanese", "people", "can", "read", "Hiragana."] },
-                { prompt: "ほとんどの車は10,000ドル以上かかります。", target: "Most cars cost over $10,000.", words: ["Most", "cars", "cost", "over", "$10,000."] },
-                { prompt: "個人的には、これは悪いアイデアだと思います。", target: "Personally, I think this is a bad idea.", words: ["Personally,", "I", "think", "this", "is", "a", "bad", "idea."] },
-                { prompt: "私はその結果に驚かされました。", target: "I was surprised by the results.", words: ["I", "was", "surprised", "by", "the", "results."] },
-                { prompt: "両方の選択肢が素晴らしいです。", target: "Both options are great.", words: ["Both", "options", "are", "great."] },
-                { prompt: "どちらの選択肢も安くありません。", target: "Neither option is cheap.", words: ["Neither", "option", "is", "cheap."] },
-                { prompt: "今日は昨日より良いです。", target: "Today is better than yesterday.", words: ["Today", "is", "better", "than", "yesterday."] },
-                { prompt: "この部屋にいるすべての人は日本人です。", target: "All of the people in this room are Japanese.", words: ["All", "of", "the", "people", "in", "this", "room", "are", "Japanese."] },
-                { prompt: "彼は私より背が高いです（me使用）。", target: "He is taller than me.", words: ["He", "is", "taller", "than", "me."] },
-                { prompt: "彼は間違いなく素晴らしいです！", target: "He is definitely great!", words: ["He", "is", "definitely", "great!"] },
-                { prompt: "彼らはここに住んでいます。しかしながら、私は住んでいません。", target: "They live here. However, I don't.", words: ["They", "live", "here.", "However,", "I", "don't."] },
-                { prompt: "盗むべきではありません！", target: "You shouldn't steal!", words: ["You", "shouldn't", "steal!"] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Art of the Presentation)",
-                eng: "In the professional world, doing the hard work is only half of the job. The other half is explaining your work to other people. This is why giving a good presentation is such an important skill. A presentation is a formal talk where you share a business report, new data, or a future plan with your team or your bosses. Many people feel very nervous before a presentation. They worry that they will forget their words or that the audience will ask difficult questions.\n\nTo give a great presentation, you must be prepared and keep things simple. A common mistake is putting too much information on one screen. If a slide is full of tiny words and complex numbers, the audience will stop listening to you and start reading the screen. A smart speaker uses very little text. They use big, clear pictures and colorful graphs to tell the story. For example, instead of writing twenty sales numbers, they show one bright green line going up. The speaker then explains the 'why' behind the numbers.\n\nUsing a clear structure, like the PREP method (Point, Reason, Example, Point), also helps the audience follow your ideas. You start with your main message, explain the reason, give a real example from the data, and finish by repeating your main point. Finally, a good speaker always practices their presentation many times before the big day. They stand in front of a mirror or ask a friendly colleague to listen. When you are well-prepared, your nervousness turns into confidence. Being able to present a report clearly is a skill that will help you succeed in any career.",
-                jpn: "プロフェッショナルな世界において、懸命な作業を行うことは仕事の半分にすぎません。残りの半分は、自分の仕事を他の人に説明することです。これが、良いプレゼンテーションを行うことが非常に重要なスキルである理由です。プレゼンテーションとは、チームや上司とビジネスレポート、新しいデータ、または将来の計画を共有する正式なトーク（話）のことです。多くの人がプレゼンテーションの前にとても緊張します。彼らは言葉を忘れてしまったり、聴衆が難しい質問をしてきたりするのではないかと心配します。\n\n素晴らしいプレゼンテーションを行うには、準備をし、物事をシンプルに保たなければなりません。よくある間違いは、1つの画面に多すぎる情報を詰め込むことです。もしスライドが小さな文字や複雑な数字でいっぱいなら、聴衆はあなたの話を聞くのをやめ、画面を読み始めてしまうでしょう。賢いスピーカーはテキストをほとんど使いません。彼らは大きくはっきりした写真やカラフルなグラフを使って物語を語ります。例えば、20個の売上数字を書く代わりに、上に向かっている1本の明るい緑色の線を見せます。その後、スピーカーは数字の背後にある「なぜ」を説明します。\n\nPREP法（要点、理由、具体例、要点）のような明確な構造を使用することも、聴衆があなたのアイデアを追うのに役立ちます。あなたはメインのメッセージから始め、理由を説明し、データから実際の例を挙げ、最後にメインの要点を繰り返すことで締めくくります。最後に、優れたスピーカーは本番の日の前に常にプレゼンテーションを何度も練習します。彼らは鏡の前に立ったり、親しい同僚に聞いてもらったりします。十分に準備ができていれば、緊張は自信に変わります。レポートを明確にプレゼンできることは、どんなキャリアにおいても成功を助けるスキルなのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a report or project you worked on. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが取り組んだレポートやプロジェクトを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -7000,18 +7008,18 @@ pronunciation: {
             { eng: "Help", jpn: "助ける", exEng: "I will help you.", exJpn: "私があなたを助けます。" }
         ],
         dialogue: [
-            { speaker: "Colleague", eng: "Hi. I am the new staff member. I need to use the email system.", jpn: "こんにちは。私は新しいスタッフです。メールシステムを使う必要があります。" },
-            { speaker: "IT Support", eng: "Welcome to the company! I can help you with the setup.", jpn: "会社へようこそ！私が設定のお手伝いをしますよ。" },
-            { speaker: "Colleague", eng: "Thank you. What should I do first?", jpn: "ありがとうございます。まずは何をすべきですか？" },
-            { speaker: "IT Support", eng: "<i class='grammar-target'>First</i>, <span class='swappable'>open the email application</span> on your screen.", jpn: "まず、画面上のメールアプリケーションを開いてください。" },
-            { speaker: "Colleague", eng: "Okay, it is open. It asks for a password.", jpn: "はい、開きました。パスワードを求められています。" },
-            { speaker: "IT Support", eng: "<i class='grammar-target'>Don't</i> <span class='swappable'>type anything yet</span>. I will give you a temporary password.", jpn: "まだ何もタイプしないでください。一時的なパスワードを渡します。" },
-            { speaker: "Colleague", eng: "I understand. I am ready.", jpn: "わかりました。準備ができました。" },
-            { speaker: "IT Support", eng: "<i class='grammar-target'>Next</i>, <span class='swappable'>enter the password and click 'Log In'</span>.", jpn: "次に、パスワードを入力して『ログイン』をクリックしてください。" },
-            { speaker: "Colleague", eng: "It worked. Is there <i class='grammar-target'>anything to do</i> before I finish?", jpn: "うまくいきました。終わる前に何かやるべきことはありますか？" },
-            { speaker: "IT Support", eng: "Yes. <i class='grammar-target'>Finally</i>, you must change your password to a safe one.", jpn: "はい。最後に、パスワードを安全なものに変更しなければなりません。" },
-            { speaker: "Colleague", eng: "I changed it. The setup is complete.", jpn: "変更しました。設定が完了しました。" },
-            { speaker: "IT Support", eng: "Great job. Let me know if you need anything else.", jpn: "よくできましたね。他に何か必要なら教えてください。" }
+            { speaker: "A", eng: "Hi. I am the new staff member. <span class='swappable'>I need to use the email system.</span>", jpn: "こんにちは。私は新しいスタッフです。メールシステムを使う必要があります。" },
+            { speaker: "B", eng: "Welcome to the company! I can help you with the setup.", jpn: "会社へようこそ！私が設定のお手伝いをしますよ。" },
+            { speaker: "A", eng: "Thank you. <span class='swappable'>What should I do first?</span>", jpn: "ありがとうございます。まずは何をすべきですか？" },
+            { speaker: "B", eng: "<i class='grammar-target'>First</i>, <span class='swappable'>open the email application</span> on your screen.", jpn: "まず、画面上のメールアプリケーションを開いてください。" },
+            { speaker: "A", eng: "Okay, it is open. <span class='swappable'>It asks for a password.</span>", jpn: "はい、開きました。パスワードを求められています。" },
+            { speaker: "B", eng: "<i class='grammar-target'>Don't</i> <span class='swappable'>type anything yet</span>. I will give you a temporary password.", jpn: "まだ何もタイプしないでください。一時的なパスワードを渡します。" },
+            { speaker: "A", eng: "I understand. I am ready.", jpn: "わかりました。準備ができました。" },
+            { speaker: "B", eng: "<i class='grammar-target'>Next</i>, <span class='swappable'>enter the password and click 'Log In'</span>.", jpn: "次に、パスワードを入力して『ログイン』をクリックしてください。" },
+            { speaker: "A", eng: "It worked. <span class='swappable'>Is there <i class='grammar-target'>anything to do</i> before I finish?</span>", jpn: "うまくいきました。終わる前に何かやるべきことはありますか？" },
+            { speaker: "B", eng: "Yes. <i class='grammar-target'>Finally</i>, <span class='swappable'>you must change your password</span> to a safe one.", jpn: "はい。最後に、パスワードを安全なものに変更しなければなりません。" },
+            { speaker: "A", eng: "I changed it. The setup is complete.", jpn: "変更しました。設定が完了しました。" },
+            { speaker: "B", eng: "Great job. Let me know if you need anything else.", jpn: "よくできましたね。他に何か必要なら教えてください。" }
         ],
         dialogueStructure: [
             "Introduce yourself + State your need <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(自己紹介 ＋ 必要なことを述べる)</span>",
@@ -7029,27 +7037,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Giving computer instructions (コンピューターの指示を出す)", 
+                category: "1. [A] Explaining what tool you need to set up (使いたいシステムを伝える)", 
                 options: [
-                    { eng: "Open the email application.", jpn: "メールアプリケーションを開いてください。" },
-                    { eng: "Click on the blue icon.", jpn: "青いアイコンをクリックしてください。" },
-                    { eng: "Close the extra windows.", jpn: "余分なウィンドウを閉じてください。" }
+                    { eng: "I need to use the email system.", jpn: "メールシステムを使う必要があります。" },
+                    { eng: "I need help setting up my email.", jpn: "メールの設定を手伝ってもらう必要があります。" },
+                    { eng: "I would like to set up my email account.", jpn: "メールアカウントを設定したいのですが。" }
                 ] 
             },
             { 
-                category: "2. Giving warnings (警告を与える)", 
+                category: "2. [A] Asking for the first step (最初の手順を尋ねる)", 
                 options: [
-                    { eng: "Don't type anything yet.", jpn: "まだ何もタイプしないでください。" },
-                    { eng: "Don't press that button.", jpn: "そのボタンを押さないでください。" },
-                    { eng: "Don't turn off the screen.", jpn: "画面の電源を切らないでください。" }
+                    { eng: "What should I do first?", jpn: "まずは何をすべきですか？" },
+                    { eng: "How do I start?", jpn: "どうやって始めればいいですか？" },
+                    { eng: "What is the first step?", jpn: "最初のステップは何ですか？" }
                 ] 
             },
             { 
-                category: "3. Directing the next action (次の行動を指示する)", 
+                category: "3. [A] Describing what appears on screen (画面の指示を伝える)", 
                 options: [
-                    { eng: "Enter the password and click 'Log In'.", jpn: "パスワードを入力して『ログイン』をクリックしてください。" },
-                    { eng: "Type your name and press 'Enter'.", jpn: "名前をタイプして『Enter』を押してください。" },
-                    { eng: "Put in the code and save it.", jpn: "コードを入れて保存してください。" }
+                    { eng: "It asks for a password.", jpn: "パスワードを求められています。" },
+                    { eng: "It says I need to enter a password.", jpn: "パスワードを入力する必要があると出ています。" },
+                    { eng: "There is a box for a password.", jpn: "パスワードの入力欄が出ています。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Asking if there is a final step (最後の作業があるか尋ねる)", 
+                options: [
+                    { eng: "Is there anything to do before I finish?", jpn: "終わる前に何かやるべきことはありますか？" },
+                    { eng: "Do I need to do anything else?", jpn: "他に何かする必要がありますか？" },
+                    { eng: "Is there one more step?", jpn: "もう1つステップがありますか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Giving the first instruction (最初の指示を出す)", 
+                options: [
+                    { eng: "Open the email application", jpn: "メールアプリケーションを開いてください" },
+                    { eng: "Click on the email icon", jpn: "メールのアイコンをクリックしてください" },
+                    { eng: "Start the email program", jpn: "メールプログラムを起動してください" }
+                ] 
+            },
+            { 
+                category: "6. [B] Giving a negative warning (まだ操作しないよう警告する)", 
+                options: [
+                    { eng: "Type anything yet", jpn: "まだ何もタイプしないでください" },
+                    { eng: "Enter a password yet", jpn: "まだパスワードを入力しないでください" },
+                    { eng: "Press any buttons yet", jpn: "まだどのボタンも押さないでください" }
+                ] 
+            },
+            { 
+                category: "7. [B] Giving login instructions (ログイン手順を指示する)", 
+                options: [
+                    { eng: "Enter the password and click 'Log In'", jpn: "パスワードを入力して『ログイン』をクリックしてください" },
+                    { eng: "Type the password and press 'Log In'", jpn: "パスワードを打って『ログイン』を押してください" },
+                    { eng: "Put in the password and select 'Log In'", jpn: "パスワードを入れて『ログイン』を選択してください" }
+                ] 
+            },
+            { 
+                category: "8. [B] Explaining a mandatory security step (必須のセキュリティ手順を説明する)", 
+                options: [
+                    { eng: "You must change your password", jpn: "パスワードを変更しなければなりません" },
+                    { eng: "You have to create a new password", jpn: "新しいパスワードを作成しなければなりません" },
+                    { eng: "You need to set your own password", jpn: "自分自身のパスワードを設定する必要があります" }
                 ] 
             }
         ],
@@ -7301,18 +7349,18 @@ pronunciation: {
             { eng: "Bad at", jpn: "〜が苦手な", exEng: "I am bad at math.", exJpn: "私は数学が苦手です。" }
         ],
         dialogue: [
-            { speaker: "Customer", eng: "Hello? My internet is not working. The video call failed <i class='grammar-target'>right before</i> my meeting.", jpn: "もしもし？インターネットが繋がりません。会議の直前にビデオ通話が失敗しました。" },
-            { speaker: "Support", eng: "I am sorry to hear that. I can help you fix it.", jpn: "それはお気の毒に（申し訳ありません）。私が修理のお手伝いをしますよ。" },
-            { speaker: "Customer", eng: "Thank you. I am very <i class='grammar-target'>bad at</i> computers.", jpn: "ありがとう。私はコンピューターがとても苦手なのです。" },
-            { speaker: "Support", eng: "That is okay. First, look at the router. Is the green light flashing?", jpn: "大丈夫ですよ。まず、ルーターを見てください。緑のランプは点滅していますか？" },
-            { speaker: "Customer", eng: "No, the light is red.", jpn: "いいえ、ランプは赤です。" },
-            { speaker: "Support", eng: "Okay. Please unplug the black cable from the router.", jpn: "わかりました。ルーターから黒いケーブルを抜いてください。" },
-            { speaker: "Customer", eng: "I unplugged it. What should I do next?", jpn: "抜きました。次は何をすべきですか？" },
-            { speaker: "Support", eng: "<i class='grammar-target'>Before</i> you plug it in again, please wait ten seconds.", jpn: "再びプラグを差し込む前に、10秒待ってください。" },
-            { speaker: "Customer", eng: "Okay, I waited ten seconds. Now I am plugging it in.", jpn: "はい、10秒待ちました。今プラグを差し込んでいます。" },
-            { speaker: "Support", eng: "Great. Now check your computer screen. Is it connected?", jpn: "素晴らしい。では、コンピューターの画面を確認してください。接続されていますか？" },
-            { speaker: "Customer", eng: "Yes! It connected <i class='grammar-target'>right after</i> I plugged it in.", jpn: "はい！プラグを差し込んだ直後に接続されました。" },
-            { speaker: "Support", eng: "Perfect. Have a good meeting!", jpn: "完璧です。良い会議を！" }
+            { speaker: "A", eng: "Hello? <span class='swappable'>My internet is not working.</span> The video call failed <i class='grammar-target'>right before</i> my meeting.", jpn: "もしもし？インターネットが繋がりません。会議の直前にビデオ通話が失敗しました。" },
+            { speaker: "B", eng: "I am sorry to hear that. I can help you fix it.", jpn: "それはお気の毒に（申し訳ありません）。私が修理のお手伝いをしますよ。" },
+            { speaker: "A", eng: "Thank you. <span class='swappable'>I am very <i class='grammar-target'>bad at</i> computers.</span>", jpn: "ありがとう。私はコンピューターがとても苦手なのです。" },
+            { speaker: "B", eng: "That is okay. First, look at the router. <span class='swappable'>Is the green light flashing?</span>", jpn: "大丈夫ですよ。まず、ルーターを見てください。緑のランプは点滅していますか？" },
+            { speaker: "A", eng: "No, the light is red.", jpn: "いいえ、ランプは赤です。" },
+            { speaker: "B", eng: "Okay. <span class='swappable'>Please unplug the black cable</span> from the router.", jpn: "わかりました。ルーターから黒いケーブルを抜いてください。" },
+            { speaker: "A", eng: "I unplugged it. <span class='swappable'>What should I do next?</span>", jpn: "抜きました。次は何をすべきですか？" },
+            { speaker: "B", eng: "<i class='grammar-target'>Before</i> you plug it in again, <span class='swappable'>please wait ten seconds.</span>", jpn: "再びプラグを差し込む前に、10秒待ってください。" },
+            { speaker: "A", eng: "Okay, I waited ten seconds. Now I am plugging it in.", jpn: "はい、10秒待ちました。今プラグを差し込んでいます。" },
+            { speaker: "B", eng: "Great. Now check your computer screen. <span class='swappable'>Is it connected?</span>", jpn: "素晴らしい。では、コンピューターの画面を確認してください。接続されていますか？" },
+            { speaker: "A", eng: "Yes! <span class='swappable'>It connected <i class='grammar-target'>right after</i> I plugged it in.</span>", jpn: "はい！プラグを差し込んだ直後に接続されました。" },
+            { speaker: "B", eng: "Perfect. Have a good meeting!", jpn: "完璧です。良い会議を！" }
         ],
         dialogueStructure: [
             "State problem + Use 'right before' <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(問題を述べる ＋ 'right before' を使う)</span>",
@@ -7330,27 +7378,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating exact timing (正確なタイミングを述べる)", 
+                category: "1. [A] Reporting an internet outage (インターネットが繋がらないと報告する)", 
                 options: [
-                    { eng: "It failed right before my meeting.", jpn: "会議の直前に失敗しました。" },
-                    { eng: "It broke right before I saved.", jpn: "保存する直前に壊れました。" },
-                    { eng: "It connected right after I plugged it in.", jpn: "プラグを差し込んだ直後に接続されました。" }
+                    { eng: "My internet is not working.", jpn: "インターネットが繋がりません。" },
+                    { eng: "I lost my internet connection.", jpn: "インターネット接続が切れました。" },
+                    { eng: "I can't connect to the internet.", jpn: "インターネットに接続できません。" }
                 ] 
             },
             { 
-                category: "2. Admitting a lack of skill (スキルの不足を認める)", 
+                category: "2. [A] Admitting a lack of tech skill (機械やPCが苦手だと伝える)", 
                 options: [
-                    { eng: "I am bad at computers.", jpn: "私はコンピューターが苦手です。" },
-                    { eng: "I am terrible at fixing things.", jpn: "私は物を直すのがとても苦手です。" },
-                    { eng: "I am not good at technology.", jpn: "私はテクノロジーが得意ではありません。" }
+                    { eng: "I am very bad at computers.", jpn: "私はコンピューターがとても苦手なのです。" },
+                    { eng: "I am not very good with technology.", jpn: "私はテクノロジーがあまり得意ではありません。" },
+                    { eng: "I am terrible at fixing computer problems.", jpn: "私はパソコンの問題を直すのがとても苦手です。" }
                 ] 
             },
             { 
-                category: "3. Giving hardware instructions (ハードウェアの指示を出す)", 
+                category: "3. [A] Asking for the next step (次の手順を尋ねる)", 
                 options: [
-                    { eng: "Unplug the black cable.", jpn: "黒いケーブルを抜いてください。" },
-                    { eng: "Plug it in again.", jpn: "それをもう一度差し込んでください。" },
-                    { eng: "Wait ten seconds.", jpn: "10秒待ってください。" }
+                    { eng: "What should I do next?", jpn: "次は何をすべきですか？" },
+                    { eng: "What is the next step?", jpn: "次のステップは何ですか？" },
+                    { eng: "What do I do after that?", jpn: "その後は何をすればいいですか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Confirming the connection returned (再接続できたことを報告する)", 
+                options: [
+                    { eng: "It connected right after I plugged it in.", jpn: "プラグを差し込んだ直後に接続されました。" },
+                    { eng: "The internet came back right after I plugged it in.", jpn: "プラグを差し込んだ直後にネットが戻りました。" },
+                    { eng: "It started working again right after I plugged it in.", jpn: "プラグを差し込んだ直後にまた動き始めました。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking about router indicator lights (ルーターのランプの状態を尋ねる)", 
+                options: [
+                    { eng: "Is the green light flashing?", jpn: "緑のランプは点滅していますか？" },
+                    { eng: "Is the green light on?", jpn: "緑のランプはついていますか？" },
+                    { eng: "Do you see a flashing green light?", jpn: "緑のランプが点滅しているのが見えますか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Instructing someone to unplug a cable (ケーブルを抜くよう指示する)", 
+                options: [
+                    { eng: "Please unplug the black cable", jpn: "黒いケーブルを抜いてください" },
+                    { eng: "Please pull out the black cable", jpn: "黒いケーブルを引き抜いてください" },
+                    { eng: "Please disconnect the black cable", jpn: "黒いケーブルを外してください" }
+                ] 
+            },
+            { 
+                category: "7. [B] Telling someone to wait briefly (少し待つよう指示する)", 
+                options: [
+                    { eng: "Please wait ten seconds.", jpn: "10秒待ってください。" },
+                    { eng: "Wait for about ten seconds.", jpn: "10秒ほど待ってください。" },
+                    { eng: "Give it ten seconds before plugging it back in.", jpn: "差し直す前に10秒ほどおいてください。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Checking if the fix worked (接続が直ったか確認する)", 
+                options: [
+                    { eng: "Is it connected?", jpn: "接続されていますか？" },
+                    { eng: "Are you back online now?", jpn: "今オンラインに戻りましたか？" },
+                    { eng: "Is the internet working now?", jpn: "今インターネットは動いていますか？" }
                 ] 
             }
         ],
@@ -7715,32 +7803,11 @@ pronunciation: {
         }
     },
     {
-        id: 56, 
-        chapter: "Chapter 8: Instructions & Support", 
-        type: "speakingtest", 
+        id: 56,
+        chapter: "Chapter 8: Instructions & Support",
+        type: "speakingtest",
         title: "Lesson 056: Speaking Test - A Step-by-Step Guide",
         goal: "Deliver a clear step-by-step tutorial for a simple task using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、簡単なタスクのための明確な段階的チュートリアルを発表する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Emphasizing Sequence Words",
-    eng: "When using 'First', 'Next', and 'Finally', put strong stress on these words and pause slightly to show a new step is starting.",
-    jpn: "「First」「Next」「Finally」を使う時は、これらの単語に強いアクセントを置き、新しいステップが始まることを示すために少しポーズを置きましょう。"
-},
-        vocab: [
-            { eng: "Tutorial", jpn: "チュートリアル / 指南書", exEng: "I watched a makeup tutorial.", exJpn: "メイクのチュートリアルを見ました。" },
-            { eng: "Step", jpn: "ステップ / 手順", exEng: "Follow the steps carefully.", exJpn: "手順に注意深く従ってください。" },
-            { eng: "Process", jpn: "プロセス / 過程", exEng: "The cooking process is simple.", exJpn: "料理のプロセスはシンプルです。" },
-            { eng: "First", jpn: "まず / 最初に", exEng: "First, wash the vegetables.", exJpn: "まず、野菜を洗ってください。" },
-            { eng: "Next", jpn: "次に", exEng: "Next, boil the water.", exJpn: "次に、お湯を沸かしてください。" },
-            { eng: "Finally", jpn: "最後に", exEng: "Finally, serve the soup.", exJpn: "最後に、スープを出します。" },
-            { eng: "Important", jpn: "重要な", exEng: "It is important to read the rules.", exJpn: "ルールを読むことは重要です。" },
-            { eng: "Easy", jpn: "簡単な", exEng: "This app is easy to use.", exJpn: "このアプリは使いやすいです。" },
-            { eng: "Difficult", jpn: "難しい", exEng: "Math is very difficult for me.", exJpn: "数学は私にとってとても難しいです。" },
-            { eng: "Helpful", jpn: "役に立つ", exEng: "Your advice was very helpful.", exJpn: "あなたのアドバイスはとても役に立ちました。" },
-            { eng: "Mistake", jpn: "間違い / ミス", exEng: "I made a small mistake.", exJpn: "私は小さなミスをしました。" },
-            { eng: "Explain", jpn: "説明する", exEng: "Can you explain the rules?", exJpn: "ルールを説明してくれますか？" },
-            { eng: "Understand", jpn: "理解する", exEng: "Do you understand the lesson?", exJpn: "レッスンを理解していますか？" },
-            { eng: "Result", jpn: "結果", exEng: "The result was very good.", exJpn: "結果はとても良かったです。" }
-        ],
         prompt: { 
             main: "Deliver a step-by-step tutorial for a simple task (e.g., cooking a dish, using an app).", 
             bulletPoints: [
@@ -7755,52 +7822,7 @@ pronunciation: {
             jpn: "本日は、完璧な緑茶の淹れ方をお教えしたいと思います。緑茶を淹れるのはとてもシンプルなプロセスですが、多くの人が下手に行っています。\n\n美味しいお茶を淹れるには、3つの簡単なステップに従わなければなりません。まず、お湯を沸かします。しかし、すぐにお湯を使ってはいけません。お湯が少し冷めるまで2分間待つべきです。次に、緑茶の葉を急須に入れ、その上からお湯を注ぎます。最後に、きっちり1分間待ってから、お茶を湯呑みに注ぎます。\n\n人々がよく犯す間違いは、熱すぎるお湯を使うことです。もしお湯が沸騰していると、茶葉を焦がしてしまいます。結果として、お茶はとても苦くてまずい味になります。苦いお茶は飲みたくないですよね。\n\n私の意見では、美味しい緑茶の淹れ方を知っていることはとても役立つスキルです。ストレスの多い仕事の後にリラックスする素晴らしい方法であり、ゲストが家を訪れた時に提供する礼儀正しいものでもあります。" 
         },
         homework: {
-            vocab: [
-                { eng: "Task", jpn: "タスク / 作業", exEng: "This is a daily task.", exJpn: "これは日々のタスクです。" },
-                { eng: "Skill", jpn: "スキル / 技能", exEng: "Typing is a necessary skill.", exJpn: "タイピングは必要なスキルです。" },
-                { eng: "Clear", jpn: "明確な", exEng: "The instructions are clear.", exJpn: "その指示は明確です。" },
-                { eng: "Confusing", jpn: "紛らわしい", exEng: "The map is very confusing.", exJpn: "その地図はとても紛らわしいです。" },
-                { eng: "Prepare", jpn: "準備する", exEng: "I will prepare the food.", exJpn: "私が食べ物を準備します。" },
-                { eng: "Tool", jpn: "道具 / ツール", exEng: "You need a special tool.", exJpn: "特別な道具が必要です。" },
-                { eng: "Safe", jpn: "安全な", exEng: "Keep your money safe.", exJpn: "お金を安全に保管してください。" },
-                { eng: "Dangerous", jpn: "危険な", exEng: "It is dangerous to run here.", exJpn: "ここで走るのは危険です。" },
-                { eng: "Carefully", jpn: "注意深く", exEng: "Read the book carefully.", exJpn: "本を注意深く読んでください。" },
-                { eng: "Quickly", jpn: "速く / すぐに", exEng: "He finished the test quickly.", exJpn: "彼はテストをすぐに終わらせました。" },
-                { eng: "Perfectly", jpn: "完璧に", exEng: "The dress fits perfectly.", exJpn: "そのドレスは完璧にフィットします。" },
-                { eng: "Teach", jpn: "教える", exEng: "I will teach you how to sing.", exJpn: "歌い方を教えましょう。" },
-                { eng: "Learn", jpn: "学ぶ", exEng: "She loves to learn new things.", exJpn: "彼女は新しいことを学ぶのが大好きです。" },
-                { eng: "Practice", jpn: "練習する", exEng: "You must practice playing the piano.", exJpn: "ピアノを弾く練習をしなければなりません。" }
-            ],
-            writingTask: { promptEng: "Write your own short speech giving a step-by-step tutorial for a simple task. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "簡単なタスクの段階的なチュートリアル（手順の説明）を行う短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 50-55)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "大声で話さないでください。", target: "Don't speak loudly.", words: ["Don't", "speak", "loudly."] },
-                { prompt: "ここでタバコを吸わないでください。", target: "Don't smoke here.", words: ["Don't", "smoke", "here."] },
-                { prompt: "まず、私は本を読みました。", target: "First, I read my book.", words: ["First,", "I", "read", "my", "book."] },
-                { prompt: "最後に、私たちはテストを終えました。", target: "Finally, we finished the test.", words: ["Finally,", "we", "finished", "the", "test."] },
-                { prompt: "話す（べき）人がいます。", target: "There is someone to talk to.", words: ["There", "is", "someone", "to", "talk", "to."] },
-                { prompt: "何かやることが欲しいです。", target: "I want something to do.", words: ["I", "want", "something", "to", "do."] },
-                { prompt: "このオフィスは私には暑すぎます。", target: "This office is too hot for me.", words: ["This", "office", "is", "too", "hot", "for", "me."] },
-                { prompt: "この仕事は私には簡単すぎます。", target: "This work is too easy for me.", words: ["This", "work", "is", "too", "easy", "for", "me."] },
-                { prompt: "私の仕事は大変ですが面白いです。", target: "My job is hard but interesting.", words: ["My", "job", "is", "hard", "but", "interesting."] },
-                { prompt: "テレビで面白いものは何もありません。", target: "There is nothing interesting on TV.", words: ["There", "is", "nothing", "interesting", "on", "TV."] },
-                { prompt: "私はパーティーの直前にこれを見ました。", target: "I saw this right before the party.", words: ["I", "saw", "this", "right", "before", "the", "party."] },
-                { prompt: "私はその直後にこれを見ました。", target: "I saw this right after.", words: ["I", "saw", "this", "right", "after."] },
-                { prompt: "夕食を食べる前に手を洗いました。", target: "I washed my hands before I had dinner.", words: ["I", "washed", "my", "hands", "before", "I", "had", "dinner."] },
-                { prompt: "私はダンスが得意です。", target: "I am good at dancing.", words: ["I", "am", "good", "at", "dancing."] },
-                { prompt: "私は英語を上手に話すことができます。", target: "I can speak English well.", words: ["I", "can", "speak", "English", "well."] },
-                { prompt: "彼はとても速く乗ります。", target: "He rides very quickly.", words: ["He", "rides", "very", "quickly."] },
-                { prompt: "走ることは楽しいです。", target: "Running is fun.", words: ["Running", "is", "fun."] },
-                { prompt: "もし問題があれば、私に言ってください。", target: "If you have a problem, tell me.", words: ["If", "you", "have", "a", "problem,", "tell", "me."] },
-                { prompt: "あなたの代わりにドアを開けましょうか？", target: "Shall I open the door for you?", words: ["Shall", "I", "open", "the", "door", "for", "you?"] },
-                { prompt: "彼女は彼に対して腹を立てていました（mad）。", target: "She was mad at him.", words: ["She", "was", "mad", "at", "him."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Art of the Presentation)",
-                eng: "In the professional world, doing the hard work is only half of the job. The other half is explaining your work to other people. This is why giving a good presentation is such an important skill. A presentation is a formal talk where you share a business report, new data, or a tutorial with your team or your bosses. Many people feel very nervous before a presentation. They worry that they will forget their words or that the audience will ask difficult questions.\n\nTo give a great presentation, you must be prepared and keep things simple. A common mistake is putting too much information on one screen. If a slide is full of tiny words and complex numbers, the audience will stop listening to you and start reading the screen. A smart speaker uses very little text. They use big, clear pictures and colorful graphs to tell the story. For example, instead of writing a long manual on the screen, they show three simple steps with large photos.\n\nUsing a clear structure, like the PREP method (Point, Reason, Example, Point), also helps the audience follow your ideas. You start with your main message, explain the reason, give a real example, and finish by repeating your main point. Finally, a good speaker always practices their presentation many times before the big day. They stand in front of a mirror or ask a friendly colleague to listen. When you are well-prepared, your nervousness turns into confidence. Being able to present instructions clearly is a skill that will help you succeed in any career.",
-                jpn: "プロフェッショナルな世界において、懸命な作業を行うことは仕事の半分にすぎません。残りの半分は、自分の仕事を他の人に説明することです。これが、良いプレゼンテーションを行うことが非常に重要なスキルである理由です。プレゼンテーションとは、チームや上司とビジネスレポート、新しいデータ、またはチュートリアル（手順）を共有する正式なトーク（話）のことです。多くの人がプレゼンテーションの前にとても緊張します。彼らは言葉を忘れてしまったり、聴衆が難しい質問をしてきたりするのではないかと心配します。\n\n素晴らしいプレゼンテーションを行うには、準備をし、物事をシンプルに保たなければなりません。よくある間違いは、1つの画面に多すぎる情報を詰め込むことです。もしスライドが小さな文字や複雑な数字でいっぱいなら、聴衆はあなたの話を聞くのをやめ、画面を読み始めてしまうでしょう。賢いスピーカーはテキストをほとんど使いません。彼らは大きくはっきりした写真やカラフルなグラフを使って物語を語ります。例えば、画面に長い説明書を書く代わりに、大きな写真付きの3つの簡単なステップを見せます。\n\nPREP法（要点、理由、具体例、要点）のような明確な構造を使用することも、聴衆があなたのアイデアを追うのに役立ちます。あなたはメインのメッセージから始め、理由を説明し、実際の例を挙げ、最後にメインの要点を繰り返すことで締めくくります。最後に、優れたスピーカーは本番の日の前に常にプレゼンテーションを何度も練習します。彼らは鏡の前に立ったり、親しい同僚に聞いてもらったりします。十分に準備ができていれば、緊張は自信に変わります。指示を明確にプレゼンできることは、どんなキャリアにおいても成功を助けるスキルなのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech giving a step-by-step tutorial for a simple task. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "簡単なタスクの段階的なチュートリアル（手順の説明）を行う短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -7973,18 +7995,18 @@ pronunciation: {
             { eng: "Talk", jpn: "話す", exEng: "I want to talk to you.", exJpn: "あなたと話したいです。" }
         ],
         dialogue: [
-            { speaker: "Manager", eng: "Hi. I have a problem. I need someone to help me with the new report.", jpn: "こんにちは。問題があります。新しいレポートを手伝ってくれる人が必要なのです。" },
-            { speaker: "Worker", eng: "I see. <span class='swappable'>I recommend you talk to Maria.</span>", jpn: "なるほど。マリアに話しかけることをお勧めします。" },
-            { speaker: "Manager", eng: "Maria? Does she know how to use the software?", jpn: "マリアですか？彼女はそのソフトウェアの使い方を知っていますか？" },
-            { speaker: "Worker", eng: "Yes. <i class='grammar-target'>The report she wrote</i> last week was perfect.", jpn: "はい。彼女が先週書いたレポートは完璧でした。" },
-            { speaker: "Manager", eng: "That is good. Is she easy to work with?", jpn: "それはいいですね。彼女は一緒に働きやすいですか？" },
-            { speaker: "Worker", eng: "Yes. <span class='swappable'>She is <i class='grammar-target'>fast and polite</i>.</span>", jpn: "はい。彼女は仕事が速く、礼儀正しいです。" },
-            { speaker: "Manager", eng: "Great. Can she finish the work by Friday?", jpn: "素晴らしい。彼女は金曜日までに仕事を終わらせることができますか？" },
-            { speaker: "Worker", eng: "She <i class='grammar-target'>should be able to</i> finish it. She is not very busy today.", jpn: "彼女はそれを終わらせることができるはずです。彼女は今日はあまり忙しくありません。" },
-            { speaker: "Manager", eng: "Okay. Where does she sit?", jpn: "わかりました。彼女はどこに座っていますか？" },
-            { speaker: "Worker", eng: "<span class='swappable'><i class='grammar-target'>The person you need</i> is sitting near the window.</span>", jpn: "あなたが必要としている人は、窓の近くに座っています。" },
-            { speaker: "Manager", eng: "I will go talk to her right now. Thank you.", jpn: "今すぐ彼女に話しに行きます。ありがとう。" },
-            { speaker: "Worker", eng: "You are welcome. Tell me if you need more help.", jpn: "どういたしまして。もっと助けが必要なら言ってください。" }
+            { speaker: "A", eng: "Hi. I have a problem. <span class='swappable'>I need someone to help me</span> with the new report.", jpn: "こんにちは。問題があります。新しいレポートを手伝ってくれる人が必要なのです。" },
+            { speaker: "B", eng: "I see. <span class='swappable'>I recommend you talk to Maria.</span>", jpn: "なるほど。マリアに話しかけることをお勧めします。" },
+            { speaker: "A", eng: "Maria? <span class='swappable'>Does she know how to use the software?</span>", jpn: "マリアですか？彼女はそのソフトウェアの使い方を知っていますか？" },
+            { speaker: "B", eng: "Yes. <i class='grammar-target'>The report she wrote</i> last week was perfect.", jpn: "はい。彼女が先週書いたレポートは完璧でした。" },
+            { speaker: "A", eng: "That is good. <span class='swappable'>Is she easy to work with?</span>", jpn: "それはいいですね。彼女は一緒に働きやすいですか？" },
+            { speaker: "B", eng: "Yes. <span class='swappable'>She is <i class='grammar-target'>fast and polite</i>.</span>", jpn: "はい。彼女は仕事が速く、礼儀正しいです。" },
+            { speaker: "A", eng: "Great. <span class='swappable'>Can she finish the work by Friday?</span>", jpn: "素晴らしい。彼女は金曜日までに仕事を終わらせることができますか？" },
+            { speaker: "B", eng: "<span class='swappable'>She <i class='grammar-target'>should be able to</i> finish it.</span> She is not very busy today.", jpn: "彼女はそれを終わらせることができるはずです。彼女は今日はあまり忙しくありません。" },
+            { speaker: "A", eng: "Okay. Where does she sit?", jpn: "わかりました。彼女はどこに座っていますか？" },
+            { speaker: "B", eng: "<span class='swappable'><i class='grammar-target'>The person you need</i> is sitting near the window.</span>", jpn: "あなたが必要としている人は、窓の近くに座っています。" },
+            { speaker: "A", eng: "I will go talk to her right now. Thank you.", jpn: "今すぐ彼女に話しに行きます。ありがとう。" },
+            { speaker: "B", eng: "You are welcome. Tell me if you need more help.", jpn: "どういたしまして。もっと助けが必要なら言ってください。" }
         ],
         dialogueStructure: [
             "Greet + State your need <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 必要なことを述べる)</span>",
@@ -8002,27 +8024,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Making a recommendation (推薦する)", 
+                category: "1. [A] Asking for help finding staff (手伝ってくれる人を探していると伝える)", 
+                options: [
+                    { eng: "I need someone to help me", jpn: "手伝ってくれる人が必要です" },
+                    { eng: "I'm looking for someone to assist me", jpn: "サポートしてくれる人を探しています" },
+                    { eng: "Could you recommend someone to help me", jpn: "手伝ってくれる誰かを紹介してもらえますか" }
+                ] 
+            },
+            { 
+                category: "2. [A] Asking about someone's skills (相手のスキルについて尋ねる)", 
+                options: [
+                    { eng: "Does she know how to use the software?", jpn: "彼女はそのソフトウェアの使い方を知っていますか？" },
+                    { eng: "Is she good at using the software?", jpn: "彼女はそのソフトウェアを使うのが得意ですか？" },
+                    { eng: "Has she used this software before?", jpn: "彼女は以前にこのソフトウェアを使ったことがありますか？" }
+                ] 
+            },
+            { 
+                category: "3. [A] Asking about someone's personality at work (働きやすさ・人柄を尋ねる)", 
+                options: [
+                    { eng: "Is she easy to work with?", jpn: "彼女は一緒に働きやすいですか？" },
+                    { eng: "Is she a good team player?", jpn: "彼女は良いチームプレイヤーですか？" },
+                    { eng: "What is she like to work with?", jpn: "彼女は一緒に働く上でどんな人ですか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Asking if someone can meet a deadline (締め切りに間に合うか尋ねる)", 
+                options: [
+                    { eng: "Can she finish the work by Friday?", jpn: "彼女は金曜日までに仕事を終わらせることができますか？" },
+                    { eng: "Will she be able to complete it by Friday?", jpn: "彼女は金曜日までに完了できそうですか？" },
+                    { eng: "Do you think she can get it done by Friday?", jpn: "彼女は金曜日までに終わらせられると思いますか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Recommending a colleague (同僚を推薦する)", 
                 options: [
                     { eng: "I recommend you talk to Maria.", jpn: "マリアに話しかけることをお勧めします。" },
-                    { eng: "You should ask Maria.", jpn: "マリアに頼むべきです。" },
-                    { eng: "Maria is the best person for this.", jpn: "マリアがこれに最適な人物です。" }
+                    { eng: "You should ask Maria for help.", jpn: "マリアに助けを頼むべきです。" },
+                    { eng: "Maria would be the best person to ask.", jpn: "マリアに頼むのが一番いいと思います。" }
                 ] 
             },
             { 
-                category: "2. Describing a colleague's traits (同僚の特徴を描写する)", 
+                category: "6. [B] Describing a colleague's strengths (同僚の長所を説明する)", 
                 options: [
                     { eng: "She is fast and polite.", jpn: "彼女は仕事が速く、礼儀正しいです。" },
-                    { eng: "She is smart and helpful.", jpn: "彼女は賢く、親切（助けになる）です。" },
-                    { eng: "She is kind and reliable.", jpn: "彼女は親切で信頼できます。" }
+                    { eng: "She is quick and friendly.", jpn: "彼女は仕事が速くて親しみやすいです。" },
+                    { eng: "She is efficient and very kind.", jpn: "彼女は効率的でとても親切です。" }
                 ] 
             },
             { 
-                category: "3. Pointing out a person (人を指し示す)", 
+                category: "7. [B] Expressing confidence in someone's ability (期限内にできるはずだと伝える)", 
+                options: [
+                    { eng: "She should be able to finish it.", jpn: "彼女はそれを終わらせることができるはずです。" },
+                    { eng: "She will definitely finish it on time.", jpn: "彼女は間違いなく時間通りに終わらせますよ。" },
+                    { eng: "She shouldn't have any problem finishing it.", jpn: "彼女は問題なく終わらせられるはずです。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Pointing out where someone is sitting (相手がどこにいるか教える)", 
                 options: [
                     { eng: "The person you need is sitting near the window.", jpn: "あなたが必要としている人は、窓の近くに座っています。" },
-                    { eng: "The woman you want is over there.", jpn: "あなたが求めている女性はあそこにいます。" },
-                    { eng: "The girl you are looking for is in the corner.", jpn: "あなたが探している女の子は角にいます。" }
+                    { eng: "She is the one sitting by the window.", jpn: "窓のそばに座っているのが彼女です。" },
+                    { eng: "You can find her sitting near the window.", jpn: "窓の近くに座っているのが見えますよ。" }
                 ] 
             }
         ],
@@ -8274,18 +8336,18 @@ pronunciation: {
             { eng: "Client", jpn: "クライアント / 顧客", exEng: "We have a new client in Tokyo.", exJpn: "東京に新しいクライアントがいます。" }
         ],
         dialogue: [
-            { speaker: "Intern", eng: "Excuse me. I am reading this email, but I do not understand a word.", jpn: "すみません。このメールを読んでいるのですが、一つの単語が理解できません。" },
-            { speaker: "Coworker", eng: "Sure, I can help. <span class='swappable'>What word is confusing you?</span>", jpn: "もちろん、手伝いますよ。どの単語がわかりにくいですか？" },
-            { speaker: "Intern", eng: "The email says to send an 'invoice'. What is an invoice?", jpn: "メールには「invoice」を送るようにと書いてあります。invoice（請求書）とは何ですか？" },
-            { speaker: "Coworker", eng: "Ah, <span class='swappable'>an invoice is a document <i class='grammar-target'>that</i> asks for money.</span>", jpn: "ああ、invoiceは（それが）お金を要求する書類のことです。" },
-            { speaker: "Intern", eng: "So, <i class='grammar-target'>is it the same as</i> a receipt?", jpn: "では、それはレシートと同じですか？" },
-            { speaker: "Coworker", eng: "Not exactly. <i class='grammar-target'>It is like</i> a receipt, but you send it before the client pays.", jpn: "正確には違います。それはレシートのようなものですが、クライアントが支払う前に送るものです。" },
-            { speaker: "Intern", eng: "I see. I also see the word 'memo'. What is <i class='grammar-target'>that</i>?", jpn: "なるほど。「memo」という単語も見えます。あれ（それ）は何ですか？" },
-            { speaker: "Coworker", eng: "<span class='swappable'>A memo is a short message <i class='grammar-target'>that</i> we send to our team.</span>", jpn: "memoは（それが）私たちがチームに送る短いメッセージのことです。" },
-            { speaker: "Intern", eng: "Is it just an email?", jpn: "それはただのメールですか？" },
-            { speaker: "Coworker", eng: "Yes, a memo <i class='grammar-target'>is the same as</i> an internal email.", jpn: "はい、memoは社内メールと同じです。" },
-            { speaker: "Intern", eng: "Thank you for explaining <i class='grammar-target'>that</i>. I understand now.", jpn: "あれ（それ）を説明してくれてありがとうございます。今は理解しました。" },
-            { speaker: "Coworker", eng: "You are welcome. Please ask me if you have any more questions.", jpn: "どういたしまして。もっと質問があれば聞いてくださいね。" }
+            { speaker: "A", eng: "Excuse me. <span class='swappable'>I am reading this email, but I do not understand a word.</span>", jpn: "すみません。このメールを読んでいるのですが、一つの単語が理解できません。" },
+            { speaker: "B", eng: "Sure, I can help. <span class='swappable'>What word is confusing you?</span>", jpn: "もちろん、手伝いますよ。どの単語がわかりにくいですか？" },
+            { speaker: "A", eng: "The email says to send an 'invoice'. <span class='swappable'>What is an invoice?</span>", jpn: "メールには「invoice」を送るようにと書いてあります。invoice（請求書）とは何ですか？" },
+            { speaker: "B", eng: "Ah, <span class='swappable'>an invoice is a document <i class='grammar-target'>that</i> asks for money.</span>", jpn: "ああ、invoiceは（それが）お金を要求する書類のことです。" },
+            { speaker: "A", eng: "So, <span class='swappable'><i class='grammar-target'>is it the same as</i> a receipt?</span>", jpn: "では、それはレシートと同じですか？" },
+            { speaker: "B", eng: "Not exactly. <span class='swappable'><i class='grammar-target'>It is like</i> a receipt,</span> but you send it before the client pays.", jpn: "正確には違います。それはレシートのようなものですが、クライアントが支払う前に送るものです。" },
+            { speaker: "A", eng: "I see. I also see the word 'memo'. <span class='swappable'>What is <i class='grammar-target'>that</i>?</span>", jpn: "なるほど。「memo」という単語も見えます。あれ（それ）は何ですか？" },
+            { speaker: "B", eng: "<span class='swappable'>A memo is a short message <i class='grammar-target'>that</i> we send to our team.</span>", jpn: "memoは（それが）私たちがチームに送る短いメッセージのことです。" },
+            { speaker: "A", eng: "Is it just an email?", jpn: "それはただのメールですか？" },
+            { speaker: "B", eng: "Yes, a memo <i class='grammar-target'>is the same as</i> an internal email.", jpn: "はい、memoは社内メールと同じです。" },
+            { speaker: "A", eng: "Thank you for explaining <i class='grammar-target'>that</i>. I understand now.", jpn: "あれ（それ）を説明してくれてありがとうございます。今は理解しました。" },
+            { speaker: "B", eng: "You are welcome. Please ask me if you have any more questions.", jpn: "どういたしまして。もっと質問があれば聞いてくださいね。" }
         ],
         dialogueStructure: [
             "Get attention + State a lack of understanding <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(注意を引く ＋ 理解できていないことを述べる)</span>",
@@ -8303,27 +8365,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Asking what a word is (単語について尋ねる)", 
+                category: "1. [A] Saying you don't understand a word (わからない単語があると伝える)", 
+                options: [
+                    { eng: "I am reading this email, but I do not understand a word.", jpn: "このメールを読んでいるのですが、一つの単語が理解できません。" },
+                    { eng: "I saw a word in this email that I don't know.", jpn: "このメールに知らない単語がありました。" },
+                    { eng: "There is a term in this email I don't understand.", jpn: "このメールに理解できない用語があります。" }
+                ] 
+            },
+            { 
+                category: "2. [A] Asking for the definition of a term (用語の意味を尋ねる)", 
+                options: [
+                    { eng: "What is an invoice?", jpn: "invoice（請求書）とは何ですか？" },
+                    { eng: "What does 'invoice' mean?", jpn: "「invoice」はどういう意味ですか？" },
+                    { eng: "Could you explain what an invoice is?", jpn: "invoiceとは何か説明していただけますか？" }
+                ] 
+            },
+            { 
+                category: "3. [A] Checking if two things are identical (同じものか確認する)", 
+                options: [
+                    { eng: "Is it the same as a receipt?", jpn: "それはレシートと同じですか？" },
+                    { eng: "Does it mean the same thing as a receipt?", jpn: "それはレシートと同じ意味ですか？" },
+                    { eng: "Is an invoice identical to a receipt?", jpn: "invoiceはレシートと全く同じものですか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Asking about a second unfamiliar word (別のわからない単語について尋ねる)", 
+                options: [
+                    { eng: "What is that?", jpn: "それは何ですか？" },
+                    { eng: "What does that word mean?", jpn: "その単語はどういう意味ですか？" },
+                    { eng: "Can you tell me what that is?", jpn: "それが何か教えてもらえますか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking which word is unclear (どの単語がわからないか尋ねる)", 
                 options: [
                     { eng: "What word is confusing you?", jpn: "どの単語がわかりにくいですか？" },
                     { eng: "Which term do you not understand?", jpn: "どの用語が理解できませんか？" },
-                    { eng: "What do you need me to explain?", jpn: "何を説明してほしいですか？" }
+                    { eng: "Which word do you need help with?", jpn: "どの単語について説明が必要ですか？" }
                 ] 
             },
             { 
-                category: "2. Defining a business document (ビジネス文書を定義する)", 
+                category: "6. [B] Defining a document (書類の定義を説明する)", 
                 options: [
                     { eng: "An invoice is a document that asks for money.", jpn: "invoiceとは、お金を要求する書類のことです。" },
-                    { eng: "A contract is a paper that makes an agreement.", jpn: "contractとは、合意を形成する紙（書類）のことです。" },
-                    { eng: "A memo is a message that we send to our team.", jpn: "memoとは、私たちがチームに送るメッセージのことです。" }
+                    { eng: "An invoice is a bill that we send to a client.", jpn: "invoiceとは、顧客に送る請求書のことです。" },
+                    { eng: "An invoice is a paper that shows how much to pay.", jpn: "invoiceとは、いくら支払うかを示す書類です。" }
                 ] 
             },
             { 
-                category: "3. Expressing similarity (類似性を表現する)", 
+                category: "7. [B] Comparing two similar concepts (似た概念を比較して説明する)", 
                 options: [
-                    { eng: "Is it the same as a receipt?", jpn: "それはレシートと同じですか？" },
-                    { eng: "Is it similar to an email?", jpn: "それはメールと似ていますか？" },
-                    { eng: "Is it like a formal letter?", jpn: "それは正式な手紙のようなものですか？" }
+                    { eng: "It is like a receipt,", jpn: "それはレシートのようなものですが、" },
+                    { eng: "It is similar to a receipt,", jpn: "それはレシートに似ていますが、" },
+                    { eng: "It works kind of like a receipt,", jpn: "それはレシートのような働きをしますが、" }
+                ] 
+            },
+            { 
+                category: "8. [B] Defining an internal message (社内メッセージの定義を説明する)", 
+                options: [
+                    { eng: "A memo is a short message that we send to our team.", jpn: "memoとは、私たちがチームに送る短いメッセージのことです。" },
+                    { eng: "A memo is a quick note that goes to our coworkers.", jpn: "memoとは、同僚に送るちょっとしたメモのことです。" },
+                    { eng: "A memo is a brief message that we share inside the office.", jpn: "memoとは、社内で共有する短いメッセージのことです。" }
                 ] 
             }
         ],
@@ -8679,32 +8781,11 @@ situation: {
         }
     },
     {
-        id: 63, 
-        chapter: "Chapter 9: People & Roles", 
-        type: "speakingtest", 
+        id: 63,
+        chapter: "Chapter 9: People & Roles",
+        type: "speakingtest",
         title: "Lesson 063: Speaking Test - My Team",
         goal: "Describe the team you work or study with using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、一緒に働いている（または勉強している）チームについて描写する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Rhythm in the PREP Method",
-    eng: "When giving your Point, speak slowly. When giving your Reason and Example, speed up slightly. Slow down again for your final Point.",
-    jpn: "要点（Point）を述べる時はゆっくり話します。理由（Reason）と具体例（Example）を述べる時は少しスピードを上げます。最後の要点で再びスピードを落としましょう。"
-},
-        vocab: [
-            { eng: "Team", jpn: "チーム", exEng: "Our team is very strong.", exJpn: "私たちのチームはとても強いです。" },
-            { eng: "Role", jpn: "役割", exEng: "What is your role here?", exJpn: "ここでのあなたの役割は何ですか？" },
-            { eng: "Leader", jpn: "リーダー", exEng: "The leader helps the team.", exJpn: "リーダーはチームを助けます。" },
-            { eng: "Department", jpn: "部門 / 部署", exEng: "She is in the sales department.", exJpn: "彼女は営業部門にいます。" },
-            { eng: "Coworker", jpn: "同僚", exEng: "My coworker is very smart.", exJpn: "私の同僚はとても賢いです。" },
-            { eng: "Task", jpn: "タスク / 作業", exEng: "We share our daily tasks.", exJpn: "私たちは日々のタスクを共有します。" },
-            { eng: "Skill", jpn: "スキル / 技能", exEng: "Everyone has different skills.", exJpn: "誰もが異なるスキルを持っています。" },
-            { eng: "Communication", jpn: "コミュニケーション", exEng: "Good communication is important.", exJpn: "良好なコミュニケーションは重要です。" },
-            { eng: "Support", jpn: "サポートする / 支援", exEng: "We support each other.", exJpn: "私たちはお互いをサポートします。" },
-            { eng: "Friendly", jpn: "親しみやすい", exEng: "They are very friendly.", exJpn: "彼らはとても親しみやすいです。" },
-            { eng: "Helpful", jpn: "役に立つ / 助けになる", exEng: "My boss is very helpful.", exJpn: "私の上司はとても助けになります。" },
-            { eng: "Explain", jpn: "説明する", exEng: "Please explain the rule.", exJpn: "ルールを説明してください。" },
-            { eng: "Success", jpn: "成功", exEng: "We celebrate our success.", exJpn: "私たちは成功を祝います。" },
-            { eng: "Future", jpn: "未来 / 将来", exEng: "We plan for the future.", exJpn: "私たちは未来のための計画を立てます。" }
-        ],
         prompt: { 
             main: "Describe the team you work with or study with.", 
             bulletPoints: [
@@ -8719,52 +8800,7 @@ pronunciation: {
             jpn: "本日は、職場の私のチームについてお話ししたいと思います。私は中規模企業のマーケティング部門で働いています。私のグループには5人の人がおり、私たちはインターネット用の広告を作っています。\n\n私たちのチームでは全員が明確な役割を持っています。予算を確認し私たちに新しいタスクを与えるマネージャーが1人います。写真を作るデザイナーが2人おり、私はテキストを書く担当者です。最後に、コンピューターが壊れた時に直してくれるITサポートの労働者が1人います。\n\n私たちはお互いにとてもうまくコミュニケーションをとっています。簡単なメッセージを共有するために、私たちは毎日携帯電話のチャットアプリを使います。また、毎週月曜日の朝には短いチーム会議があります。この会議の間、マネージャーはその週の目標を説明します。\n\n私の意見では、私たちが常に互いをサポートしているため、私たちのチームは非常に成功しています。もし私が問題を抱えたら、デザイナーに助けを求めることができます。私たちの上司はとてもフレンドリーで、決して私たちを怒鳴りません。私たちには良好なコミュニケーションと明確な役割があるため、常に時間通りにプロジェクトを終わらせることができます。" 
         },
         homework: {
-            vocab: [
-                { eng: "Group", jpn: "グループ / 集団", exEng: "We work in a small group.", exJpn: "私たちは小さなグループで働いています。" },
-                { eng: "Project", jpn: "プロジェクト", exEng: "This project is very big.", exJpn: "このプロジェクトはとても大きいです。" },
-                { eng: "Idea", jpn: "アイデア", exEng: "She has a good idea.", exJpn: "彼女は良いアイデアを持っています。" },
-                { eng: "Meeting", jpn: "会議", exEng: "The meeting is at 10 AM.", exJpn: "会議は午前10時です。" },
-                { eng: "Message", jpn: "メッセージ", exEng: "I sent a quick message.", exJpn: "短いメッセージを送りました。" },
-                { eng: "Share", jpn: "共有する", exEng: "We share our work.", exJpn: "私たちは仕事を共有します。" },
-                { eng: "Check", jpn: "確認する", exEng: "Please check the document.", exJpn: "文書を確認してください。" },
-                { eng: "Finish", jpn: "終わらせる", exEng: "I will finish it today.", exJpn: "今日それを終わらせます。" },
-                { eng: "Together", jpn: "一緒に", exEng: "We are stronger together.", exJpn: "私たちは一緒にいるとより強いです。" },
-                { eng: "Important", jpn: "重要な", exEng: "This is an important job.", exJpn: "これは重要な仕事です。" },
-                { eng: "Problem", jpn: "問題", exEng: "We solved the problem.", exJpn: "私たちは問題を解決しました。" },
-                { eng: "Time", jpn: "時間", exEng: "We finished on time.", exJpn: "私たちは時間通りに終わりました。" },
-                { eng: "Respect", jpn: "尊敬する / 敬意", exEng: "I respect my team.", exJpn: "私はチームを尊敬しています。" },
-                { eng: "Trust", jpn: "信頼する / 信頼", exEng: "Trust is very important.", exJpn: "信頼はとても重要です。" }
-            ],
-            writingTask: { promptEng: "Write your own short speech describing your team at work, school, or a club. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "職場、学校、またはクラブでのあなたのチームを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 57-62)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "彼はネットワークを理解している人です。", target: "He is the person who understands networks.", words: ["He", "is", "the", "person", "who", "understands", "networks."] },
-                { prompt: "彼女は部門を管理する責任があります。", target: "She is responsible for managing the department.", words: ["She", "is", "responsible", "for", "managing", "the", "department."] },
-                { prompt: "公式には、それは私の仕事ではありません。", target: "Officially, it is not my job.", words: ["Officially,", "it", "is", "not", "my", "job."] },
-                { prompt: "私が今朝会った人は背が高かったです。", target: "The person I met this morning was tall.", words: ["The", "person", "I", "met", "this", "morning", "was", "tall."] },
-                { prompt: "彼の英語は上手なので、これを読めるはずです。", target: "His English is good so he should be able to read this.", words: ["His", "English", "is", "good", "so", "he", "should", "be", "able", "to", "read", "this."] },
-                { prompt: "彼はハンサムで面白いです。", target: "He is handsome and funny.", words: ["He", "is", "handsome", "and", "funny."] },
-                { prompt: "誰もがピザを好きです。", target: "Everyone likes pizza.", words: ["Everyone", "likes", "pizza."] },
-                { prompt: "話す（べき）人がいます。", target: "There is someone to talk to.", words: ["There", "is", "someone", "to", "talk", "to."] },
-                { prompt: "個人的には、これは悪いアイデアだと思います。", target: "Personally, I think this is a bad idea.", words: ["Personally,", "I", "think", "this", "is", "a", "bad", "idea."] },
-                { prompt: "メモは、私たちが送るメッセージです。", target: "A memo is a message that we send.", words: ["A", "memo", "is", "a", "message", "that", "we", "send."] },
-                { prompt: "あれ（それ）は悪いアイデアだと思います。", target: "I think that is a bad idea.", words: ["I", "think", "that", "is", "a", "bad", "idea."] },
-                { prompt: "それは魔法のようです。", target: "It is like magic.", words: ["It", "is", "like", "magic."] },
-                { prompt: "すべてが高価です。", target: "Everything is expensive.", words: ["Everything", "is", "expensive."] },
-                { prompt: "テレビで面白いものは何もありません。", target: "There is nothing interesting on TV.", words: ["There", "is", "nothing", "interesting", "on", "TV."] },
-                { prompt: "彼女は私の友人（a friend of mine）です。", target: "She is a friend of mine.", words: ["She", "is", "a", "friend", "of", "mine."] },
-                { prompt: "私は東京出身の人に会いました。", target: "I met a person who was from Tokyo.", words: ["I", "met", "a", "person", "who", "was", "from", "Tokyo."] },
-                { prompt: "彼らはプロボクサーだった男と戦いました。", target: "They fought a guy who was a pro boxer.", words: ["They", "fought", "a", "guy", "who", "was", "a", "pro", "boxer."] },
-                { prompt: "私が今朝書いたレポートは悪かったです。", target: "The report I wrote this morning was bad.", words: ["The", "report", "I", "wrote", "this", "morning", "was", "bad."] },
-                { prompt: "彼女はそこへ行くことを選びました。", target: "She chose to go there.", words: ["She", "chose", "to", "go", "there."] },
-                { prompt: "彼は答えることを拒否しました。", target: "He declined to answer.", words: ["He", "declined", "to", "answer."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Importance of Good Roles)",
-                eng: "A successful business is very similar to a symphony orchestra. In an orchestra, there are many different musicians. Some play the violin, some play the drums, and some play the flute. If everyone tries to play the drums at the same time, the music will be terrible. However, if everyone plays their specific instrument and follows the conductor, they make beautiful music together. The same rule applies to an office. For a company to succeed, everyone must have a clear role and perform it well.\n\nIn a business team, the manager is like the conductor. They do not do all the daily tasks themselves. Instead, their role is to guide the team. They make sure the sales workers are talking to clients and the IT workers are fixing the computers. When people have clear roles, they feel confident. They know exactly what they are responsible for. If the roles are confusing, people get stressed. A worker might say, \"Is it my job to answer this email, or is it your job?\" This confusion slows down the work and causes arguments.\n\nFurthermore, having clear roles helps a team solve problems faster. When a disaster happens, like a broken database, the team does not panic. They immediately know who to ask for help. They know that the Data Engineer is the person who can fix the server. A good team member respects the skills of their colleagues. They understand that no one is an expert in everything. By sharing tasks, trusting each other, and communicating openly, a diverse group of people can overcome any challenge and achieve their future goals.",
-                jpn: "成功しているビジネスは、交響楽団（オーケストラ）にとてもよく似ています。オーケストラには多くの異なる音楽家がいます。バイオリンを弾く人もいれば、ドラムを叩く人も、フルートを吹く人もいます。もし全員が同時にドラムを叩こうとすれば、音楽はひどいものになるでしょう。しかし、全員が自分の特定の楽器を演奏し、指揮者に従えば、彼らは一緒に美しい音楽を作ります。同じルールがオフィスにも当てはまります。会社が成功するためには、誰もが明確な役割を持ち、それをうまくこなさなければなりません。\n\nビジネスチームにおいて、マネージャーは指揮者のようなものです。彼らは日々のタスクをすべて自分自身で行うわけではありません。代わりに、彼らの役割はチームを導くことです。彼らは、営業の労働者がクライアントと話し、ITの労働者がコンピューターを直していることを確認します。人々が明確な役割を持っている時、彼らは自信を感じます。彼らは自分が何に責任を持っているかを正確に知っています。もし役割が紛らわしいと、人々はストレスを感じます。労働者は「このメールに返信するのは私の仕事ですか、それともあなたの仕事ですか？」と言うかもしれません。この混乱は仕事を遅らせ、口論を引き起こします。\n\nさらに、明確な役割を持つことは、チームが問題をより早く解決するのにも役立ちます。壊れたデータベースのような惨事が起きた時、チームはパニックになりません。彼らは誰に助けを求めるべきかをすぐに知っています。彼らはデータエンジニアがサーバーを直すことができる人物であることを知っています。優れたチームメンバーは、同僚のスキルを尊重します。彼らは、誰もがすべての専門家ではないことを理解しています。タスクを共有し、互いを信頼し、オープンにコミュニケーションをとることで、多様な人々のグループがどんな課題も乗り越え、将来の目標を達成することができるのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing your team at work, school, or a club. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "職場、学校、またはクラブでのあなたのチームを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -8928,18 +8964,18 @@ pronunciation: {
             { eng: "Manager", jpn: "マネージャー", exEng: "I must tell my manager.", exJpn: "マネージャーに伝えなければなりません。" }
         ],
         dialogue: [
-            { speaker: "Manager", eng: "Hello, this is the sales department.", jpn: "もしもし、営業部です。" },
-            { speaker: "Employee", eng: "Good morning. This is Ken. I am sorry, but <span class='swappable'>I feel very sick today</span>.", jpn: "おはようございます。ケンです。申し訳ありませんが、今日はとても具合が悪いです。" },
-            { speaker: "Manager", eng: "Oh, I am sorry to hear that. What is wrong?", jpn: "ああ、それはお気の毒に。どうしたのですか？" },
-            { speaker: "Employee", eng: "<i class='grammar-target'>I have</i> a high fever and a headache.", jpn: "高熱と頭痛がします。" },
-            { speaker: "Manager", eng: "That sounds bad. You should stay home and rest.", jpn: "それは悪そうですね。家にいて休むべきです。" },
-            { speaker: "Employee", eng: "Thank you. <span class='swappable'>Can I take a day off?</span>", jpn: "ありがとうございます。今日はお休みをいただいてもよろしいですか？" },
-            { speaker: "Manager", eng: "Of course. Do not worry about work.", jpn: "もちろんです。仕事のことは心配しないでください。" },
-            { speaker: "Employee", eng: "I have a meeting at 10 AM. <i class='grammar-target'>I have to</i> cancel it.", jpn: "午前10時に会議があります。私はそれをキャンセルしなければなりません。" },
-            { speaker: "Manager", eng: "I will cancel the meeting for you. Are you going to the hospital?", jpn: "私が代わりに会議をキャンセルしておきます。病院には行きますか？" },
-            { speaker: "Employee", eng: "Yes, <i class='grammar-target'>I need to</i> see a doctor this morning.", jpn: "はい、今朝医者に診てもらう必要があります。" },
-            { speaker: "Manager", eng: "Okay. <span class='swappable'>Please get well soon.</span>", jpn: "わかりました。早く良くなってくださいね。" },
-            { speaker: "Employee", eng: "Thank you. <i class='grammar-target'>I will</i> check my email tomorrow.", jpn: "ありがとうございます。明日メールを確認します。" }
+            { speaker: "A", eng: "Hello, this is the sales department.", jpn: "もしもし、営業部です。" },
+            { speaker: "B", eng: "Good morning. This is Ken. I am sorry, but <span class='swappable'>I feel very sick today</span>.", jpn: "おはようございます。ケンです。申し訳ありませんが、今日はとても具合が悪いです。" },
+            { speaker: "A", eng: "Oh, I am sorry to hear that. <span class='swappable'>What is wrong?</span>", jpn: "ああ、それはお気の毒に。どうしたのですか？" },
+            { speaker: "B", eng: "<span class='swappable'><i class='grammar-target'>I have</i> a high fever and a headache.</span>", jpn: "高熱と頭痛がします。" },
+            { speaker: "A", eng: "That sounds bad. <span class='swappable'>You should stay home and rest.</span>", jpn: "それは悪そうですね。家にいて休むべきです。" },
+            { speaker: "B", eng: "Thank you. <span class='swappable'>Can I take a day off?</span>", jpn: "ありがとうございます。今日はお休みをいただいてもよろしいですか？" },
+            { speaker: "A", eng: "<span class='swappable'>Of course. Do not worry about work.</span>", jpn: "もちろんです。仕事のことは心配しないでください。" },
+            { speaker: "B", eng: "I have a meeting at 10 AM. <span class='swappable'><i class='grammar-target'>I have to</i> cancel it.</span>", jpn: "午前10時に会議があります。私はそれをキャンセルしなければなりません。" },
+            { speaker: "A", eng: "I will cancel the meeting for you. Are you going to the hospital?", jpn: "私が代わりに会議をキャンセルしておきます。病院には行きますか？" },
+            { speaker: "B", eng: "Yes, <i class='grammar-target'>I need to</i> see a doctor this morning.", jpn: "はい、今朝医者に診てもらう必要があります。" },
+            { speaker: "A", eng: "Okay. <span class='swappable'>Please get well soon.</span>", jpn: "わかりました。早く良くなってくださいね。" },
+            { speaker: "B", eng: "Thank you. <i class='grammar-target'>I will</i> check my email tomorrow.", jpn: "ありがとうございます。明日メールを確認します。" }
         ],
         dialogueStructure: [
             "Answer the phone <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(電話に出る)</span>",
@@ -8957,27 +8993,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating illness (病気であることを伝える)", 
+                category: "1. [A] Asking what is wrong (具合が悪い理由を尋ねる)", 
                 options: [
-                    { eng: "I feel very sick today.", jpn: "今日はとても具合が悪いです。" },
-                    { eng: "I am not feeling well.", jpn: "体調が良くありません。" },
-                    { eng: "I caught a bad cold.", jpn: "ひどい風邪をひきました。" }
+                    { eng: "What is wrong?", jpn: "どうしたのですか？" },
+                    { eng: "What are your symptoms?", jpn: "どんな症状がありますか？" },
+                    { eng: "What seems to be the matter?", jpn: "どのような具合ですか？" }
                 ] 
             },
             { 
-                category: "2. Asking for time off (休みの許可を求める)", 
+                category: "2. [A] Advising an employee to rest (休むように勧める)", 
                 options: [
-                    { eng: "Can I take a day off?", jpn: "1日お休みをもらえますか？" },
-                    { eng: "I need to stay home today.", jpn: "今日は家にいる必要があります。" },
-                    { eng: "Is it okay if I rest today?", jpn: "今日休んでもよろしいですか？" }
+                    { eng: "You should stay home and rest.", jpn: "家にいて休むべきです。" },
+                    { eng: "You need to get some rest today.", jpn: "今日はゆっくり休む必要がありますよ。" },
+                    { eng: "It's best if you stay home and recover.", jpn: "家にいて回復に努めるのが一番です。" }
                 ] 
             },
             { 
-                category: "3. Offering well wishes (お見舞いの言葉をかける)", 
+                category: "3. [A] Approving a sick day (病欠を承認して安心させる)", 
+                options: [
+                    { eng: "Of course. Do not worry about work.", jpn: "もちろんです。仕事のことは心配しないでください。" },
+                    { eng: "Yes, certainly. Don't worry about your tasks.", jpn: "はい、もちろんです。仕事のことは気にしないで。" },
+                    { eng: "No problem at all. Focus on getting better.", jpn: "全く問題ありません。良くなることに集中してください。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Wishing a sick colleague recovery (お見舞いの言葉をかける)", 
                 options: [
                     { eng: "Please get well soon.", jpn: "早く良くなってくださいね。" },
-                    { eng: "Take care of yourself.", jpn: "お大事に。" },
-                    { eng: "I hope you feel better.", jpn: "気分が良くなることを願っています。" }
+                    { eng: "Take care of yourself and feel better soon.", jpn: "お大事にして、早く良くなってください。" },
+                    { eng: "I hope you feel better very soon.", jpn: "すぐに体調が良くなることを願っています。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Calling in sick (体調不良を報告する)", 
+                options: [
+                    { eng: "I feel very sick today", jpn: "今日はとても具合が悪いです" },
+                    { eng: "I am not feeling well today", jpn: "今日は体調が良くありません" },
+                    { eng: "I am feeling quite unwell this morning", jpn: "今朝はかなり気分が優れません" }
+                ] 
+            },
+            { 
+                category: "6. [B] Describing physical symptoms (具体的な症状を伝える)", 
+                options: [
+                    { eng: "I have a high fever and a headache.", jpn: "高熱と頭痛がします。" },
+                    { eng: "I've got a bad fever and a sore throat.", jpn: "ひどい熱と喉の痛みがあります。" },
+                    { eng: "I have a fever and feel very dizzy.", jpn: "熱があってとてもめまいがします。" }
+                ] 
+            },
+            { 
+                category: "7. [B] Requesting a sick day off (病欠の許可を求める)", 
+                options: [
+                    { eng: "Can I take a day off?", jpn: "今日はお休みをいただいてもよろしいですか？" },
+                    { eng: "May I take a sick day today?", jpn: "今日は病欠をいただいてもよろしいですか？" },
+                    { eng: "Is it okay if I take today off?", jpn: "今日お休みをいただいても大丈夫ですか？" }
+                ] 
+            },
+            { 
+                category: "8. [B] Mentioning a meeting that needs canceling (キャンセルが必要な会議を伝える)", 
+                options: [
+                    { eng: "I have to cancel it.", jpn: "それをキャンセルしなければなりません。" },
+                    { eng: "I need to reschedule my meeting.", jpn: "会議の予定を変更する必要があります。" },
+                    { eng: "I'll have to cancel my 10 AM meeting.", jpn: "午前10時の会議をキャンセルしなければなりません。" }
                 ] 
             }
         ],
@@ -9229,17 +9305,17 @@ pronunciation: {
             { eng: "Insurance", jpn: "保険", exEng: "Please bring your insurance card.", exJpn: "保険証を持ってきてください。" }
         ],
         dialogue: [
-            { speaker: "Receptionist", eng: "Hello, City Clinic. How can I help you?", jpn: "こんにちは、シティクリニックです。どのようなご用件でしょうか？" },
-            { speaker: "Patient", eng: "Hi. <span class='swappable'><i class='grammar-target'>I would like to</i> see a doctor</span>, please.", jpn: "こんにちは。医者に診ていただきたいのですが、お願いします。" },
-            { speaker: "Receptionist", eng: "Okay. Are you a new patient? What are your symptoms?", jpn: "わかりました。初めての患者様ですか？症状は何ですか？" },
-            { speaker: "Patient", eng: "No, I came last year. <span class='swappable'>My stomach hurts</span>, and I have a fever.", jpn: "いいえ、去年来ました。お腹が痛くて、熱があります。" },
-            { speaker: "Receptionist", eng: "I am sorry to hear that. When would you like to come in?", jpn: "それはお気の毒に。いつご来院をご希望ですか？" },
-            { speaker: "Patient", eng: "<span class='swappable'><i class='grammar-target'>I am coming</i> to the city</span> <i class='grammar-target'>tomorrow</i>. Do you have time?", jpn: "明日、市内に来ます（行く予定です）。時間はありますか？" },
-            { speaker: "Receptionist", eng: "Let me check. We have an opening <i class='grammar-target'>at</i> 3 PM <i class='grammar-target'>on</i> Tuesday.", jpn: "確認させてください。火曜日の午後3時に空きがあります。" },
-            { speaker: "Patient", eng: "3 PM is perfect for me.", jpn: "午後3時が私には完璧です。" },
-            { speaker: "Receptionist", eng: "Great. Please bring your insurance card with you.", jpn: "素晴らしい。保険証をお持ちください。" },
-            { speaker: "Patient", eng: "I will bring it. Thank you for your help.", jpn: "持っていきます。助けていただきありがとうございます。" },
-            { speaker: "Receptionist", eng: "You are welcome. See you tomorrow <i class='grammar-target'>at</i> 3 PM.", jpn: "どういたしまして。明日午後3時にお待ちしております。" }
+            { speaker: "A", eng: "Hello, City Clinic. <span class='swappable'>How can I help you?</span>", jpn: "こんにちは、シティクリニックです。どのようなご用件でしょうか？" },
+            { speaker: "B", eng: "Hi. <span class='swappable'><i class='grammar-target'>I would like to</i> see a doctor</span>, please.", jpn: "こんにちは。医者に診ていただきたいのですが、お願いします。" },
+            { speaker: "A", eng: "Okay. Are you a new patient? <span class='swappable'>What are your symptoms?</span>", jpn: "わかりました。初めての患者様ですか？症状は何ですか？" },
+            { speaker: "B", eng: "No, I came last year. <span class='swappable'>My stomach hurts</span>, and I have a fever.", jpn: "いいえ、去年来ました。お腹が痛くて、熱があります。" },
+            { speaker: "A", eng: "I am sorry to hear that. <span class='swappable'>When would you like to come in?</span>", jpn: "それはお気の毒に。いつご来院をご希望ですか？" },
+            { speaker: "B", eng: "<span class='swappable'><i class='grammar-target'>I am coming</i> to the city <i class='grammar-target'>tomorrow</i>.</span> Do you have time?", jpn: "明日、市内に来ます（行く予定です）。時間はありますか？" },
+            { speaker: "A", eng: "Let me check. <span class='swappable'>We have an opening <i class='grammar-target'>at</i> 3 PM <i class='grammar-target'>on</i> Tuesday.</span>", jpn: "確認させてください。火曜日の午後3時に空きがあります。" },
+            { speaker: "B", eng: "<span class='swappable'>3 PM is perfect for me.</span>", jpn: "午後3時が私には完璧です。" },
+            { speaker: "A", eng: "Great. Please bring your insurance card with you.", jpn: "素晴らしい。保険証をお持ちください。" },
+            { speaker: "B", eng: "I will bring it. Thank you for your help.", jpn: "持っていきます。助けていただきありがとうございます。" },
+            { speaker: "A", eng: "You are welcome. See you tomorrow <i class='grammar-target'>at</i> 3 PM.", jpn: "どういたしまして。明日午後3時にお待ちしております。" }
         ],
         dialogueStructure: [
             "Answer phone + Offer help <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(電話に出る ＋ 助けを申し出る)</span>",
@@ -9256,27 +9332,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Requesting an appointment (予約をお願いする)", 
+                category: "1. [A] Answering a clinic phone call (クリニックの電話に応対する)", 
                 options: [
-                    { eng: "I would like to see a doctor.", jpn: "医者に診ていただきたいのですが。" },
-                    { eng: "I need to make an appointment.", jpn: "予約を取る必要があります。" },
-                    { eng: "Can I book a time for tomorrow?", jpn: "明日の時間を予約できますか？" }
+                    { eng: "How can I help you?", jpn: "どのようなご用件でしょうか？" },
+                    { eng: "How may I assist you today?", jpn: "本日はどのようなご用件でしょうか？" },
+                    { eng: "What can I do for you?", jpn: "ご用件をお伺いいたします。" }
                 ] 
             },
             { 
-                category: "2. Describing symptoms (症状を説明する)", 
+                category: "2. [A] Asking about medical symptoms (症状について尋ねる)", 
                 options: [
-                    { eng: "My stomach hurts.", jpn: "お腹が痛いです。" },
-                    { eng: "I have a bad pain in my back.", jpn: "背中にひどい痛みがあります。" },
-                    { eng: "I feel very dizzy.", jpn: "とてもめまいがします。" }
+                    { eng: "What are your symptoms?", jpn: "症状は何ですか？" },
+                    { eng: "How are you feeling today?", jpn: "今日はどのような具合ですか？" },
+                    { eng: "What seems to be the problem?", jpn: "どのような症状でお困りですか？" }
                 ] 
             },
             { 
-                category: "3. Confirming the time (時間を確認・承諾する)", 
+                category: "3. [A] Asking for a preferred appointment day (希望の来院日を尋ねる)", 
+                options: [
+                    { eng: "When would you like to come in?", jpn: "いつご来院をご希望ですか？" },
+                    { eng: "What day works best for you?", jpn: "何曜日が一番ご都合がよろしいですか？" },
+                    { eng: "When are you hoping to see the doctor?", jpn: "いつ診察をご希望ですか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Offering an available appointment slot (予約可能な時間を提示する)", 
+                options: [
+                    { eng: "We have an opening at 3 PM on Tuesday.", jpn: "火曜日の午後3時に空きがあります。" },
+                    { eng: "The doctor is free at 3 PM on Tuesday.", jpn: "火曜日の午後3時でしたら医師が空いております。" },
+                    { eng: "We can see you at 3 PM on Tuesday.", jpn: "火曜日の午後3時に診察可能です。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Requesting a doctor's appointment (診察の予約をお願いする)", 
+                options: [
+                    { eng: "I would like to see a doctor", jpn: "医者に診ていただきたいのですが" },
+                    { eng: "I need to make an appointment", jpn: "予約を取る必要があります" },
+                    { eng: "Can I book an appointment with a doctor", jpn: "医師の診察予約を取れますか" }
+                ] 
+            },
+            { 
+                category: "6. [B] Describing where you feel pain (痛む場所や症状を伝える)", 
+                options: [
+                    { eng: "My stomach hurts", jpn: "お腹が痛いです" },
+                    { eng: "I have a bad stomachache", jpn: "ひどい腹痛があります" },
+                    { eng: "I am having pain in my stomach", jpn: "お腹に痛みがあります" }
+                ] 
+            },
+            { 
+                category: "7. [B] Explaining when you will be available (来院できる日を伝える)", 
+                options: [
+                    { eng: "I am coming to the city tomorrow.", jpn: "明日、市内に来る予定です。" },
+                    { eng: "I will be in the area tomorrow.", jpn: "明日そちらの近くに行く予定です。" },
+                    { eng: "I am free to come in tomorrow.", jpn: "明日なら伺うことができます。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Confirming an appointment time (提案された予約時間を承諾する)", 
                 options: [
                     { eng: "3 PM is perfect for me.", jpn: "午後3時が私には完璧です。" },
-                    { eng: "Does 3 PM work for you?", jpn: "午後3時でご都合はよろしいですか？" },
-                    { eng: "Is 3 PM okay?", jpn: "午後3時で大丈夫ですか？" }
+                    { eng: "3 PM works great for me.", jpn: "午後3時でとても都合が良いです。" },
+                    { eng: "That time is fine with me.", jpn: "その時間で大丈夫です。" }
                 ] 
             }
         ],
@@ -9613,32 +9729,11 @@ pronunciation: {
         }
     },
     {
-        id: 70, 
-        chapter: "Chapter 10: Health & Wellness", 
-        type: "speakingtest", 
+        id: 70,
+        chapter: "Chapter 10: Health & Wellness",
+        type: "speakingtest",
         title: "Lesson 070: Speaking Test - A Healthy Change",
         goal: "Describe a healthy change you made in your life using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、自分の生活の中で起こした健康的な変化について描写する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Storytelling Intonation",
-    eng: "When sharing a personal experience, use a varied intonation pattern. Don't speak in a flat, robotic tone. Let your voice rise and fall with your emotions.",
-    jpn: "個人的な経験を共有する時は、変化に富んだイントネーションのパターンを使いましょう。平坦でロボットのようなトーンで話さないでください。感情に合わせて声を上げ下げしましょう。"
-},
-        vocab: [
-            { eng: "Healthy", jpn: "健康的な", exEng: "I want to be a healthy person.", exJpn: "私は健康的な人になりたいです。" },
-            { eng: "Change", jpn: "変化 / 変える", exEng: "I made a big change in my life.", exJpn: "私は人生で大きな変化を起こしました。" },
-            { eng: "Habit", jpn: "習慣", exEng: "Walking is a good daily habit.", exJpn: "歩くことは良い日々の習慣です。" },
-            { eng: "Diet", jpn: "食事 / ダイエット", exEng: "I started a new healthy diet.", exJpn: "私は新しい健康的な食事を始めました。" },
-            { eng: "Exercise", jpn: "運動する / 運動", exEng: "I try to exercise every morning.", exJpn: "私は毎朝運動しようと努めています。" },
-            { eng: "Weight", jpn: "体重", exEng: "I lost some weight last year.", exJpn: "私は去年少し体重が減りました。" },
-            { eng: "Energy", jpn: "エネルギー / 活力", exEng: "I have a lot of energy now.", exJpn: "今はたくさんの活力があります。" },
-            { eng: "Sleep", jpn: "睡眠 / 眠る", exEng: "I need eight hours of sleep.", exJpn: "私は8時間の睡眠が必要です。" },
-            { eng: "Stop", jpn: "やめる / 止まる", exEng: "I decided to stop eating sugar.", exJpn: "砂糖を食べるのをやめることに決めました。" },
-            { eng: "Start", jpn: "始める", exEng: "I will start going to the gym.", exJpn: "ジムに行き始めます。" },
-            { eng: "Feel", jpn: "感じる", exEng: "I feel much better today.", exJpn: "今日はずっと気分が良いです。" },
-            { eng: "Body", jpn: "体", exEng: "My body feels very strong.", exJpn: "私の体はとても強く感じます。" },
-            { eng: "Mind", jpn: "心", exEng: "Reading is good for your mind.", exJpn: "読書は心に良いです。" },
-            { eng: "Reason", jpn: "理由", exEng: "Health is the main reason.", exJpn: "健康が主な理由です。" }
-        ],
         prompt: { 
             main: "Describe a healthy change you made in your life.", 
             bulletPoints: [
@@ -9653,52 +9748,7 @@ pronunciation: {
             jpn: "本日は、私が人生の中で起こした健康的な変化についてお話ししたいと思います。その変化とは、混雑したバスに乗る代わりに、歩いて職場に行くことに決めたことでした。\n\n私は約1年前にこの変化を起こしました。それ以前は、オフィスが少し遠かったのでいつもバスに乗っていました。座りすぎのせいで私はいつも疲れており、背中（腰）が痛かったです。最初、私の友人たちは驚きました。彼らは歩いて通勤するのは悪いアイデアだと考えました。私が疲れすぎて仕事ができないだろうと彼らは言いました。\n\nしかし、この変化は私にとってとても前向きなものでした。主な理由は、今でははるかに多くのエネルギーがあるからです。朝歩くことで新鮮な空気を吸い、頭がスッキリします。オフィスに着く前に、日々のタスクについて静かに考えることができます。また、毎日の運動のおかげで体重が少し減りました。足は強くなり、背中ももう痛くありません。\n\n私の意見では、誰もが毎日もう少し歩くように努めるべきです。シンプルな習慣ですが、自分の感じ方を完全に変えることができます。私は新しいルーティンにとても満足しています。" 
         },
         homework: {
-            vocab: [
-                { eng: "Decision", jpn: "決定 / 決断", exEng: "That was a good decision.", exJpn: "それは良い決断でした。" },
-                { eng: "Instead of", jpn: "〜の代わりに", exEng: "I drink water instead of juice.", exJpn: "ジュースの代わりに水を飲みます。" },
-                { eng: "Far", jpn: "遠い", exEng: "The station is very far.", exJpn: "駅はとても遠いです。" },
-                { eng: "Surprised", jpn: "驚いた", exEng: "I was surprised by the news.", exJpn: "そのニュースに驚きました。" },
-                { eng: "Tiring", jpn: "疲れさせる / しんどい", exEng: "Walking in the rain is tiring.", exJpn: "雨の中を歩くのは疲れます（しんどいです）。" },
-                { eng: "Positive", jpn: "前向きな / 良い", exEng: "We had a positive result.", exJpn: "前向きな結果が出ました。" },
-                { eng: "Clear", jpn: "スッキリさせる / 澄んだ", exEng: "A walk will clear your mind.", exJpn: "散歩は頭をスッキリさせます。" },
-                { eng: "Quietly", jpn: "静かに", exEng: "Please speak quietly in here.", exJpn: "ここでは静かに話してください。" },
-                { eng: "Leg", jpn: "脚 / 足", exEng: "My legs are strong from running.", exJpn: "走っているので私の脚は強いです。" },
-                { eng: "Anymore", jpn: "もはや（〜ない）", exEng: "I do not smoke anymore.", exJpn: "私はもうタバコを吸いません。" },
-                { eng: "Routine", jpn: "ルーティン / 日課", exEng: "I like my morning routine.", exJpn: "私は朝のルーティンが好きです。" },
-                { eng: "Proud", jpn: "誇りに思う", exEng: "I am proud of my hard work.", exJpn: "私は自分の努力を誇りに思います。" },
-                { eng: "Advice", jpn: "アドバイス / 助言", exEng: "Thank you for the good advice.", exJpn: "良いアドバイスをありがとうございます。" },
-                { eng: "Goal", jpn: "目標", exEng: "I reached my fitness goal.", exJpn: "私はフィットネスの目標に到達しました。" }
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a healthy change you made. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが起こした健康的な変化を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 64-69)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "自分の体を大切にしなければなりません（have to）。", target: "You have to take care of your body.", words: ["You", "have", "to", "take", "care", "of", "your", "body."] },
-                { prompt: "目を休める必要があります（need to）。", target: "You need to rest your eyes.", words: ["You", "need", "to", "rest", "your", "eyes."] },
-                { prompt: "健康的な軽食を持ってくるべきです（should）。", target: "You should bring healthy snacks.", words: ["You", "should", "bring", "healthy", "snacks."] },
-                { prompt: "高熱と頭痛がします。", target: "I have a high fever and a headache.", words: ["I", "have", "a", "high", "fever", "and", "a", "headache."] },
-                { prompt: "明日あなたに電話します。", target: "I will call you tomorrow.", words: ["I", "will", "call", "you", "tomorrow."] },
-                { prompt: "走ることは楽しいです。", target: "Running is fun.", words: ["Running", "is", "fun."] },
-                { prompt: "彼女は映画を見るのを楽しんでいます。", target: "She enjoys watching movies.", words: ["She", "enjoys", "watching", "movies."] },
-                { prompt: "彼女は価格について心配しています。", target: "She is worried about the price.", words: ["She", "is", "worried", "about", "the", "price."] },
-                { prompt: "医者に診ていただきたいのですが。", target: "I would like to see a doctor.", words: ["I", "would", "like", "to", "see", "a", "doctor."] },
-                { prompt: "午後1時にサムとランチを食べる予定です。", target: "I am having lunch with Sam at 1pm.", words: ["I", "am", "having", "lunch", "with", "Sam", "at", "1pm."] },
-                { prompt: "金曜日にそれをやりました。", target: "I did that on Friday.", words: ["I", "did", "that", "on", "Friday."] },
-                { prompt: "この店には多すぎる（too many）人がいます。", target: "There are too many people in this shop.", words: ["There", "are", "too", "many", "people", "in", "this", "shop."] },
-                { prompt: "どのくらいの頻度でピザを食べますか？", target: "How often do you eat pizza?", words: ["How", "often", "do", "you", "eat", "pizza?"] },
-                { prompt: "このジムははるかに高価です。", target: "This gym is much more expensive.", words: ["This", "gym", "is", "much", "more", "expensive."] },
-                { prompt: "私はここで5年間働いています。", target: "I have worked here for five years.", words: ["I", "have", "worked", "here", "for", "five", "years."] },
-                { prompt: "エアコンのシステムが完全に壊れています。", target: "The air conditioning system is completely broken.", words: ["The", "air", "conditioning", "system", "is", "completely", "broken."] },
-                { prompt: "私たちは決して休憩を取りません。", target: "We never take a break.", words: ["We", "never", "take", "a", "break."] },
-                { prompt: "彼らは24時間眠っていません。", target: "They haven't slept for 24 hours.", words: ["They", "haven't", "slept", "for", "24", "hours."] },
-                { prompt: "私のコンピューターの画面は低すぎます。", target: "My computer screen is too low.", words: ["My", "computer", "screen", "is", "too", "low."] },
-                { prompt: "彼らは常にロボットについて心配しています。", target: "They are always worried about robots.", words: ["They", "are", "always", "worried", "about", "robots."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Power of Habit)",
-                eng: "Making a healthy change in your life is very easy to talk about, but it is incredibly difficult to actually do. Every January, millions of people make New Year's resolutions. They promise to go to the gym, stop eating sugar, and wake up early every day. However, by February, most of these people have already given up. They return to their old, comfortable routines. Why does this happen? The problem is that human motivation does not last a long time. Motivation is like a fire; it burns brightly at first, but it quickly dies if you do not add wood.\n\nTo make a permanent change, you cannot rely on motivation. You must build a habit. A habit is a small action that you do automatically, without thinking. The secret to building a habit is starting very small. If you want to get fit, you shouldn't promise to run ten kilometers every day. That is too hard, and your brain will fight it. Instead, you should promise to put on your running shoes and walk outside for just five minutes. Five minutes is so easy that you cannot say no. After a few weeks, putting on your shoes becomes an automatic habit. Then, you can slowly increase the time to ten minutes, then twenty minutes.\n\nWhen we describe a healthy change, we are usually describing the result of hundreds of small, boring choices. Choosing water instead of juice, choosing the stairs instead of the elevator, or choosing to sleep instead of watching TV. These small choices do not feel important today, but over a year, they completely change your body and your mind. Small habits create big success.",
-                jpn: "人生において健康的な変化を起こすことは、口で言うのはとても簡単ですが、実際に実行するのは信じられないほど難しいです。毎年1月になると、何百万人もの人々が新年の抱負を立てます。彼らはジムに行き、砂糖を食べるのをやめ、毎日早起きすることを約束します。しかし2月になる頃には、これらの人々のほとんどがすでに諦めてしまっています。彼らは古くて快適なルーティンに戻るのです。なぜこのようなことが起きるのでしょうか？問題は、人間のモチベーション（やる気）は長く続かないということです。モチベーションは火のようなもので、最初は明るく燃えますが、薪をくべなければすぐに消えてしまいます。\n\n永続的な変化を起こすために、モチベーションに頼ることはできません。習慣を築かなければならないのです。習慣とは、考えずとも自動的に行う小さな行動のことです。習慣を築く秘訣は、非常に小さなことから始めることです。もし健康になりたいなら、毎日10キロ走ると約束すべきではありません。それは難しすぎますし、あなたの脳はそれに抵抗するでしょう。代わりに、ランニングシューズを履いて、たった5分間だけ外を歩くことを約束するべきです。5分間はとても簡単なので、ノーとは言えません。数週間後、靴を履くことは自動的な習慣になります。その後、ゆっくりと時間を10分、そして20分へと増やしていくことができます。\n\n私たちが健康的な変化を描写する時、私たちは通常、何百もの小さくて退屈な選択の結果を描写しています。ジュースの代わりに水を選ぶこと、エレベーターの代わりに階段を選ぶこと、またはテレビを見る代わりに寝ることを選ぶことなどです。これらの小さな選択は今日重要には感じられないかもしれませんが、1年を通じて、あなたの体と心を完全に変えてしまいます。小さな習慣が大きな成功を生み出すのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a healthy change you made. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが起こした健康的な変化を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -9862,18 +9912,18 @@ pronunciation: {
             { eng: "Sign", jpn: "サインする / 署名する", exEng: "I will sign the paper today.", exJpn: "今日その書類にサインします。" }
         ],
         dialogue: [
-            { speaker: "Agent", eng: "Hello. Welcome to the real estate office. How can I help you?", jpn: "こんにちは。不動産オフィスへようこそ。どのようなご用件でしょうか？" },
-            { speaker: "Client", eng: "Hi. I am looking for a one-bedroom apartment near the station.", jpn: "こんにちは。駅の近くの1ベッドルームのアパートを探しています。" },
-            { speaker: "Agent", eng: "We have a nice room on the third floor. It is a five-minute walk to the station.", jpn: "3階に良い部屋がありますよ。駅まで徒歩5分です。" },
-            { speaker: "Client", eng: "That sounds good. <span class='swappable'><i class='grammar-target'>How much</i> is the rent?</span>", jpn: "それは良さそうですね。家賃はいくらですか？" },
-            { speaker: "Agent", eng: "The rent is 80,000 yen a month.", jpn: "家賃は月に8万円です。" },
-            { speaker: "Client", eng: "That is perfect. <span class='swappable'><i class='grammar-target'>Is there</i> a balcony?</span>", jpn: "それは完璧です。バルコニーはありますか？" },
-            { speaker: "Agent", eng: "Yes, there is a small balcony. You can put a chair outside.", jpn: "はい、小さなバルコニーがあります。外に椅子を置くことができます。" },
-            { speaker: "Client", eng: "I see. Also, <span class='swappable'><i class='grammar-target'>can I</i> keep a pet?</span> I have a small cat.", jpn: "なるほど。あと、ペットを飼ってもいいですか？小さな猫を飼っています。" },
-            { speaker: "Agent", eng: "Yes, you can keep one cat. But dogs are not allowed.", jpn: "はい、猫を1匹飼うことができます。しかし犬は許可されていません。" },
-            { speaker: "Client", eng: "That is fine. Can I see the apartment today?", jpn: "それで結構です。今日そのアパートを見てもいいですか？" },
-            { speaker: "Agent", eng: "Yes, I can show you the room right now.", jpn: "はい、今すぐ部屋をお見せできます。" },
-            { speaker: "Client", eng: "Thank you. Let's go.", jpn: "ありがとう。行きましょう。" }
+            { speaker: "A", eng: "Hello. Welcome to the real estate office. <span class='swappable'>How can I help you?</span>", jpn: "こんにちは。不動産オフィスへようこそ。どのようなご用件でしょうか？" },
+            { speaker: "B", eng: "Hi. <span class='swappable'>I am looking for a one-bedroom apartment</span> near the station.", jpn: "こんにちは。駅の近くの1ベッドルームのアパートを探しています。" },
+            { speaker: "A", eng: "We have a nice room on the third floor. <span class='swappable'>It is a five-minute walk to the station.</span>", jpn: "3階に良い部屋がありますよ。駅まで徒歩5分です。" },
+            { speaker: "B", eng: "That sounds good. <span class='swappable'><i class='grammar-target'>How much</i> is the rent?</span>", jpn: "それは良さそうですね。家賃はいくらですか？" },
+            { speaker: "A", eng: "<span class='swappable'>The rent is 80,000 yen a month.</span>", jpn: "家賃は月に8万円です。" },
+            { speaker: "B", eng: "That is perfect. <span class='swappable'><i class='grammar-target'>Is there</i> a balcony?</span>", jpn: "それは完璧です。バルコニーはありますか？" },
+            { speaker: "A", eng: "Yes, there is a small balcony. You can put a chair outside.", jpn: "はい、小さなバルコニーがあります。外に椅子を置くことができます。" },
+            { speaker: "B", eng: "I see. Also, <span class='swappable'><i class='grammar-target'>can I</i> keep a pet?</span> I have a small cat.", jpn: "なるほど。あと、ペットを飼ってもいいですか？小さな猫を飼っています。" },
+            { speaker: "A", eng: "<span class='swappable'>Yes, you can keep one cat.</span> But dogs are not allowed.", jpn: "はい、猫を1匹飼うことができます。しかし犬は許可されていません。" },
+            { speaker: "B", eng: "That is fine. Can I see the apartment today?", jpn: "それで結構です。今日そのアパートを見てもいいですか？" },
+            { speaker: "A", eng: "Yes, I can show you the room right now.", jpn: "はい、今すぐ部屋をお見せできます。" },
+            { speaker: "B", eng: "Thank you. Let's go.", jpn: "ありがとう。行きましょう。" }
         ],
         dialogueStructure: [
             "Greet + Offer help <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 助けを申し出る)</span>",
@@ -9891,27 +9941,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Asking about price (価格について尋ねる)", 
+                category: "1. [A] Greeting a client at an agency (不動産屋で客を迎える)", 
+                options: [
+                    { eng: "How can I help you?", jpn: "どのようなご用件でしょうか？" },
+                    { eng: "What kind of place are you looking for?", jpn: "どのようなお部屋をお探しですか？" },
+                    { eng: "How may I assist you today?", jpn: "本日はどのようなお部屋をお探しでしょうか？" }
+                ] 
+            },
+            { 
+                category: "2. [A] Describing distance to a station (駅までの距離を説明する)", 
+                options: [
+                    { eng: "It is a five-minute walk to the station.", jpn: "駅まで徒歩5分です。" },
+                    { eng: "It's only five minutes from the station on foot.", jpn: "駅から歩いてたった5分です。" },
+                    { eng: "The station is a five-minute walk away.", jpn: "駅は歩いて5分のところにあります。" }
+                ] 
+            },
+            { 
+                category: "3. [A] Stating the monthly rent (毎月の家賃を伝える)", 
+                options: [
+                    { eng: "The rent is 80,000 yen a month.", jpn: "家賃は月に8万円です。" },
+                    { eng: "It costs 80,000 yen per month.", jpn: "1ヶ月あたり8万円かかります。" },
+                    { eng: "The monthly rent is 80,000 yen.", jpn: "毎月の家賃は8万円です。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Explaining pet rules (ペットのルールについて答える)", 
+                options: [
+                    { eng: "Yes, you can keep one cat.", jpn: "はい、猫を1匹飼うことができます。" },
+                    { eng: "Yes, one cat is allowed.", jpn: "はい、猫1匹なら許可されています。" },
+                    { eng: "Yes, you are allowed to have one cat.", jpn: "はい、猫を1匹飼っても大丈夫です。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Describing the apartment you want (探している物件の条件を伝える)", 
+                options: [
+                    { eng: "I am looking for a one-bedroom apartment", jpn: "1ベッドルームのアパートを探しています" },
+                    { eng: "I'd like to rent a one-bedroom apartment", jpn: "1ベッドルームのアパートを借りたいのですが" },
+                    { eng: "I'm hoping to find a one-bedroom place", jpn: "1ベッドルームの部屋を見つけたいと思っています" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking about the rent price (家賃について尋ねる)", 
                 options: [
                     { eng: "How much is the rent?", jpn: "家賃はいくらですか？" },
-                    { eng: "How much is it per month?", jpn: "1ヶ月あたりいくらですか？" },
-                    { eng: "What is the cost?", jpn: "費用はいくらですか？" }
+                    { eng: "How much does it cost per month?", jpn: "1ヶ月あたりいくらかかりますか？" },
+                    { eng: "What is the monthly rent?", jpn: "毎月の家賃はいくらですか？" }
                 ] 
             },
             { 
-                category: "2. Asking about features (特徴・設備について尋ねる)", 
+                category: "7. [B] Asking about apartment features (部屋の設備について尋ねる)", 
                 options: [
                     { eng: "Is there a balcony?", jpn: "バルコニーはありますか？" },
-                    { eng: "Is there an elevator?", jpn: "エレベーターはありますか？" },
-                    { eng: "Does it have a big kitchen?", jpn: "大きなキッチンはありますか？" }
+                    { eng: "Does the room have a balcony?", jpn: "その部屋にはバルコニーがついていますか？" },
+                    { eng: "Is there an elevator in the building?", jpn: "建物にエレベーターはありますか？" }
                 ] 
             },
             { 
-                category: "3. Asking about rules (ルールについて尋ねる)", 
+                category: "8. [B] Asking if pets are allowed (ペットを飼えるか尋ねる)", 
                 options: [
                     { eng: "Can I keep a pet?", jpn: "ペットを飼ってもいいですか？" },
-                    { eng: "Can I play music?", jpn: "音楽を流しても（演奏しても）いいですか？" },
-                    { eng: "Is it okay to have a dog?", jpn: "犬を飼っても大丈夫ですか？" }
+                    { eng: "Are pets allowed in the apartment?", jpn: "このアパートはペット可ですか？" },
+                    { eng: "Is it okay to have a cat?", jpn: "猫を飼っても大丈夫ですか？" }
                 ] 
             }
         ],
@@ -10154,18 +10244,18 @@ pronunciation: {
             { eng: "Landlord", jpn: "大家 / 地主", exEng: "I called my landlord.", exJpn: "私は大家に電話しました。" }
         ],
         dialogue: [
-            { speaker: "Tenant", eng: "Hello. Is this the building manager?", jpn: "もしもし。建物の管理人さんですか？" },
-            { speaker: "Manager", eng: "Yes, this is the manager. How can I help you?", jpn: "はい、管理人です。どうなさいましたか？" },
-            { speaker: "Tenant", eng: "Hi, this is room 302. <span class='swappable'>I have a big problem with my shower.</span>", jpn: "こんにちは、302号室です。シャワーに大きな問題があります。" },
-            { speaker: "Manager", eng: "Oh no. What is wrong with it?", jpn: "おや。何が問題なのですか？" },
-            { speaker: "Tenant", eng: "The water does not stop. <span class='swappable'><i class='grammar-target'>It was leaking</i> all night.</span>", jpn: "水が止まりません。一晩中水漏れしていました。" },
-            { speaker: "Manager", eng: "I am sorry to hear that. Is the floor wet?", jpn: "それは申し訳ありません。床は濡れていますか？" },
-            { speaker: "Tenant", eng: "Yes, it is very wet. <span class='swappable'>You <i class='grammar-target'>need to</i> fix it today.</span>", jpn: "はい、とても濡れています。今日直す必要があります。" },
-            { speaker: "Manager", eng: "I understand. I will send a repair person to your room.", jpn: "わかりました。あなたの部屋に修理の人を派遣します。" },
-            { speaker: "Tenant", eng: "When will they arrive?", jpn: "彼らはいつ到着しますか？" },
-            { speaker: "Manager", eng: "They will arrive <i class='grammar-target'>by</i> 2 PM. Please wait in your room.", jpn: "午後2時までに到着します。お部屋でお待ちください。" },
-            { speaker: "Tenant", eng: "Okay, I will wait. Thank you.", jpn: "わかりました、待ちます。ありがとう。" },
-            { speaker: "Manager", eng: "You are welcome. I apologize for the trouble.", jpn: "どういたしまして。ご迷惑をおかけして申し訳ありません。" }
+            { speaker: "A", eng: "Hello. <span class='swappable'>Is this the building manager?</span>", jpn: "もしもし。建物の管理人さんですか？" },
+            { speaker: "B", eng: "Yes, this is the manager. <span class='swappable'>How can I help you?</span>", jpn: "はい、管理人です。どうなさいましたか？" },
+            { speaker: "A", eng: "Hi, this is room 302. <span class='swappable'>I have a big problem with my shower.</span>", jpn: "こんにちは、302号室です。シャワーに大きな問題があります。" },
+            { speaker: "B", eng: "Oh no. <span class='swappable'>What is wrong with it?</span>", jpn: "おや。何が問題なのですか？" },
+            { speaker: "A", eng: "The water does not stop. <span class='swappable'><i class='grammar-target'>It was leaking</i> all night.</span>", jpn: "水が止まりません。一晩中水漏れしていました。" },
+            { speaker: "B", eng: "I am sorry to hear that. Is the floor wet?", jpn: "それは申し訳ありません。床は濡れていますか？" },
+            { speaker: "A", eng: "Yes, it is very wet. <span class='swappable'>You <i class='grammar-target'>need to</i> fix it today.</span>", jpn: "はい、とても濡れています。今日直す必要があります。" },
+            { speaker: "B", eng: "I understand. <span class='swappable'>I will send a repair person to your room.</span>", jpn: "わかりました。あなたの部屋に修理の人を派遣します。" },
+            { speaker: "A", eng: "When will they arrive?", jpn: "彼らはいつ到着しますか？" },
+            { speaker: "B", eng: "<span class='swappable'>They will arrive <i class='grammar-target'>by</i> 2 PM.</span> Please wait in your room.", jpn: "午後2時までに到着します。お部屋でお待ちください。" },
+            { speaker: "A", eng: "Okay, I will wait. Thank you.", jpn: "わかりました、待ちます。ありがとう。" },
+            { speaker: "B", eng: "You are welcome. I apologize for the trouble.", jpn: "どういたしまして。ご迷惑をおかけして申し訳ありません。" }
         ],
         dialogueStructure: [
             "Confirm the person's identity <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(相手の身元を確認する)</span>",
@@ -10183,27 +10273,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Stating a housing problem (住居の問題を述べる)", 
+                category: "1. [A] Confirming who you are speaking to (管理人かどうか確認する)", 
+                options: [
+                    { eng: "Is this the building manager?", jpn: "建物の管理人さんですか？" },
+                    { eng: "Am I speaking to the building manager?", jpn: "建物の管理人さんとお話ししていますか？" },
+                    { eng: "Can I speak to the building manager?", jpn: "管理人さんとお話しできますか？" }
+                ] 
+            },
+            { 
+                category: "2. [A] Reporting a maintenance problem (部屋の不具合を報告する)", 
                 options: [
                     { eng: "I have a big problem with my shower.", jpn: "シャワーに大きな問題があります。" },
-                    { eng: "The air conditioner is broken.", jpn: "エアコンが壊れています。" },
-                    { eng: "The door does not close.", jpn: "ドアが閉まりません。" }
+                    { eng: "There is a serious issue with my shower.", jpn: "シャワーに深刻な不具合があります。" },
+                    { eng: "My shower is broken and won't turn off.", jpn: "シャワーが壊れて止まりません。" }
                 ] 
             },
             { 
-                category: "2. Explaining ongoing issues (継続中の問題を説明する)", 
+                category: "3. [A] Describing a problem that continued overnight (一晩中続いていた問題を説明する)", 
                 options: [
                     { eng: "It was leaking all night.", jpn: "一晩中水漏れしていました。" },
-                    { eng: "It was making a strange noise.", jpn: "奇妙な音を立てていました。" },
-                    { eng: "The alarm was ringing all morning.", jpn: "午前中ずっとアラームが鳴っていました。" }
+                    { eng: "Water was dripping all night long.", jpn: "一晩中ずっと水が垂れていました。" },
+                    { eng: "It kept leaking throughout the night.", jpn: "夜の間ずっと水漏れが続いていました。" }
                 ] 
             },
             { 
-                category: "3. Demanding a fix (修理を要求する)", 
+                category: "4. [A] Requesting an urgent repair (至急の修理を求める)", 
                 options: [
-                    { eng: "You need to fix it today.", jpn: "今日それを直す必要があります。" },
-                    { eng: "I need someone to look at it.", jpn: "誰かにそれを見てもらう必要があります。" },
-                    { eng: "We need a repair person fast.", jpn: "早く修理の人が必要です。" }
+                    { eng: "You need to fix it today.", jpn: "今日直す必要があります。" },
+                    { eng: "Can someone fix it today?", jpn: "今日中に誰かに直してもらえますか？" },
+                    { eng: "We need this repaired right away.", jpn: "すぐにこれを修理してもらう必要があります。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Answering a tenant's call (入居者の電話に応対する)", 
+                options: [
+                    { eng: "How can I help you?", jpn: "どうなさいましたか？" },
+                    { eng: "What can I do for you today?", jpn: "本日はどのようなご用件でしょうか？" },
+                    { eng: "How may I help you?", jpn: "何かお困りでしょうか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking for details about the issue (不具合の詳細を尋ねる)", 
+                options: [
+                    { eng: "What is wrong with it?", jpn: "何が問題なのですか？" },
+                    { eng: "What seems to be the problem?", jpn: "どのような不具合でしょうか？" },
+                    { eng: "Can you tell me what happened?", jpn: "何が起きているか教えていただけますか？" }
+                ] 
+            },
+            { 
+                category: "7. [B] Promising to send maintenance staff (修理業者を手配すると約束する)", 
+                options: [
+                    { eng: "I will send a repair person to your room.", jpn: "あなたの部屋に修理の人を派遣します。" },
+                    { eng: "I'll have someone come look at it.", jpn: "誰かに見に行かせるようにします。" },
+                    { eng: "I will call a plumber to fix it.", jpn: "修理するために水道業者を呼びます。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Giving an arrival deadline (到着予定時刻を伝える)", 
+                options: [
+                    { eng: "They will arrive by 2 PM.", jpn: "午後2時までに到着します。" },
+                    { eng: "Someone will be there before 2 PM.", jpn: "午後2時前には誰かがそちらに着きます。" },
+                    { eng: "They should get there by 2 PM.", jpn: "午後2時までには到着するはずです。" }
                 ] 
             }
         ],
@@ -10540,32 +10670,11 @@ pronunciation: {
         }
     },
     {
-        id: 77, 
-        chapter: "Chapter 11: Housing & Living", 
-        type: "speakingtest", 
+        id: 77,
+        chapter: "Chapter 11: Housing & Living",
+        type: "speakingtest",
         title: "Lesson 077: Speaking Test - A Great Home",
         goal: "Describe a great home or apartment using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、素晴らしい家やアパートについて描写する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Highlighting Adjectives",
-    eng: "When describing a place, put extra vocal power and length on your positive adjectives (e.g., very BRIIIGHT, so CON-VEEE-nient).",
-    jpn: "場所を描写する時は、肯定的な形容詞に声の力と長さを加えましょう（例：very BRIIIGHT, so CON-VEEE-nient）。"
-},
-        vocab: [
-            { eng: "Home", jpn: "家 / 自宅", exEng: "I love my new home.", exJpn: "私は新しい家が大好きです。" },
-            { eng: "Apartment", jpn: "アパート", exEng: "The apartment is very large.", exJpn: "そのアパートはとても大きいです。" },
-            { eng: "Location", jpn: "立地 / 場所", exEng: "The location is near the station.", exJpn: "立地は駅の近くです。" },
-            { eng: "Rent", jpn: "家賃", exEng: "The rent is not expensive.", exJpn: "家賃は高くありません。" },
-            { eng: "Comfortable", jpn: "快適な", exEng: "My bed is very comfortable.", exJpn: "私のベッドはとても快適です。" },
-            { eng: "Bright", jpn: "明るい", exEng: "The living room is very bright.", exJpn: "リビングルームはとても明るいです。" },
-            { eng: "Convenient", jpn: "便利な", exEng: "Living here is very convenient.", exJpn: "ここに住むのはとても便利です。" },
-            { eng: "Quiet", jpn: "静かな", exEng: "The neighborhood is quiet at night.", exJpn: "その近所は夜は静かです。" },
-            { eng: "Neighbor", jpn: "隣人", exEng: "My neighbors are friendly.", exJpn: "私の隣人たちは親しみやすいです。" },
-            { eng: "Safe", jpn: "安全な", exEng: "This town is very safe.", exJpn: "この町はとても安全です。" },
-            { eng: "Memory", jpn: "思い出 / 記憶", exEng: "I have good memories here.", exJpn: "ここには良い思い出があります。" },
-            { eng: "Relax", jpn: "リラックスする", exEng: "I can relax in the bath.", exJpn: "お風呂でリラックスできます。" },
-            { eng: "Clean", jpn: "きれいな", exEng: "The building is very clean.", exJpn: "その建物はとてもきれいです。" },
-            { eng: "Recommend", jpn: "勧める", exEng: "I recommend living in this city.", exJpn: "この都市に住むことをお勧めします。" }
-        ],
         prompt: { 
             main: "Describe a great home or apartment you lived in or visited.", 
             bulletPoints: [
@@ -10580,52 +10689,7 @@ pronunciation: {
             jpn: "本日は、私が住んでいた素晴らしいアパートについてお話ししたいと思います。それは東京の中心部にある、とても便利な駅の近くの小さなアパートでした。\n\n中に入ると、アパートはあまり大きくありませんでしたが、とても明るく清潔でした。素敵なキッチンと小さなバルコニーがありました。バルコニーからは美しい公園が見えました。壁は白く、床は温かみのある木でできていました。\n\n立地がとても良かったので、私は楽しいことをたくさんしました。週末には公園まで歩き、木の下で本を読みました。また、ドアから歩いてたった2分のところにある地元のスーパーで買い物もしました。隣人はとても静かだったので、夜はいつもよく眠れました。\n\nこのアパートは完璧にバランスが取れていたので、私は本当に気に入っていました。家賃は私にとって十分に安かったですが、立地は信じられないほど便利でした。長い一日の仕事の後に帰ってくるのに、安全でリラックスできる場所でした。そこに住んでいた時の素晴らしい思い出がたくさんあります。" 
         },
         homework: {
-            vocab: [
-                { eng: "Kitchen", jpn: "キッチン / 台所", exEng: "I cook dinner in the kitchen.", exJpn: "私はキッチンで夕食を料理します。" },
-                { eng: "Balcony", jpn: "バルコニー", exEng: "We stand on the balcony.", exJpn: "私たちはバルコニーに立ちます。" },
-                { eng: "Park", jpn: "公園", exEng: "The children play in the park.", exJpn: "子供たちは公園で遊びます。" },
-                { eng: "Wood", jpn: "木 / 木材", exEng: "The table is made of wood.", exJpn: "そのテーブルは木でできています。" },
-                { eng: "Weekend", jpn: "週末", exEng: "I relax on the weekend.", exJpn: "私は週末にリラックスします。" },
-                { eng: "Supermarket", jpn: "スーパーマーケット", exEng: "I buy food at the supermarket.", exJpn: "スーパーで食べ物を買います。" },
-                { eng: "Sleep", jpn: "眠る", exEng: "I sleep for eight hours.", exJpn: "私は8時間眠ります。" },
-                { eng: "Perfectly", jpn: "完璧に", exEng: "The room is perfectly clean.", exJpn: "その部屋は完璧にきれいです。" },
-                { eng: "Balanced", jpn: "バランスの取れた", exEng: "This is a balanced lifestyle.", exJpn: "これはバランスの取れたライフスタイルです。" },
-                { eng: "Incredibly", jpn: "信じられないほど", exEng: "The train is incredibly fast.", exJpn: "電車は信じられないほど速いです。" },
-                { eng: "Share", jpn: "共有する / シェアする", exEng: "I share a room with my friend.", exJpn: "私は友人と部屋をシェアしています。" },
-                { eng: "Cost", jpn: "費用 / コスト", exEng: "The cost is very low.", exJpn: "費用はとても低いです。" },
-                { eng: "Area", jpn: "地域 / エリア", exEng: "This is a nice area.", exJpn: "ここは素敵な地域です。" },
-                { eng: "Choose", jpn: "選ぶ", exEng: "I will choose the big room.", exJpn: "私は大きな部屋を選びます。" }
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a great home or apartment. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "素晴らしい家やアパートを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 71-76)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "この部屋は十分な大きさです。", target: "This room is big enough.", words: ["This", "room", "is", "big", "enough."] },
-                { prompt: "お湯は十分に熱くありません。", target: "The water is not hot enough.", words: ["The", "water", "is", "not", "hot", "enough."] },
-                { prompt: "その家賃は高すぎます。", target: "The rent is too expensive.", words: ["The", "rent", "is", "too", "expensive."] },
-                { prompt: "都市と田舎のどちらかを選ばなければなりません。", target: "You must decide between the city and the country.", words: ["You", "must", "decide", "between", "the", "city", "and", "the", "country."] },
-                { prompt: "家賃はいくらですか？", target: "How much is the rent?", words: ["How", "much", "is", "the", "rent?"] },
-                { prompt: "バルコニーはありますか？", target: "Is there a balcony?", words: ["Is", "there", "a", "balcony?"] },
-                { prompt: "ペットを飼ってもいいですか？", target: "Can I keep a pet?", words: ["Can", "I", "keep", "a", "pet?"] },
-                { prompt: "服を片付けてください。", target: "Please put away your clothes.", words: ["Please", "put", "away", "your", "clothes."] },
-                { prompt: "古い紙を捨ててください。", target: "Throw away the old paper.", words: ["Throw", "away", "the", "old", "paper."] },
-                { prompt: "今日は家にいなければなりません（have to）。", target: "I have to stay home today.", words: ["I", "have", "to", "stay", "home", "today."] },
-                { prompt: "それを持ち続ける必要はありません（don't have to）。", target: "You don't have to keep it.", words: ["You", "don't", "have", "to", "keep", "it."] },
-                { prompt: "私たちはもっとリンゴを買う必要があります（need to）。", target: "We need to buy more apples.", words: ["We", "need", "to", "buy", "more", "apples."] },
-                { prompt: "私は昨日バーコードをスキャンしていました。", target: "I was scanning a barcode yesterday.", words: ["I", "was", "scanning", "a", "barcode", "yesterday."] },
-                { prompt: "その機械は大きな音を立てていました。", target: "The machine was making a loud noise.", words: ["The", "machine", "was", "making", "a", "loud", "noise."] },
-                { prompt: "金曜日までにレポートを終わらせてください。", target: "Please finish the report by Friday.", words: ["Please", "finish", "the", "report", "by", "Friday."] },
-                { prompt: "走ることは楽しいです。", target: "Running is fun.", words: ["Running", "is", "fun."] },
-                { prompt: "隣人を怒鳴るべきではありません。", target: "You shouldn't yell at your neighbors.", words: ["You", "shouldn't", "yell", "at", "your", "neighbors."] },
-                { prompt: "良い隣人とは、親しみやすい人のことです。", target: "A good neighbor is a person who is friendly.", words: ["A", "good", "neighbor", "is", "a", "person", "who", "is", "friendly."] },
-                { prompt: "私はここで5年間働いています。", target: "I have worked here for five years.", words: ["I", "have", "worked", "here", "for", "five", "years."] },
-                { prompt: "非常に悪い天候のせいで船が遅れています。", target: "The boats are late because of very bad weather.", words: ["The", "boats", "are", "late", "because", "of", "very", "bad", "weather."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (Making a House a Home)",
-                eng: "A house is just a building made of wood, glass, and metal, but a \"home\" is something much deeper. A home is a place where you feel completely safe, comfortable, and happy. Finding the perfect apartment is only the first step. To truly enjoy your living space, you have to turn that empty apartment into a personal home. \n\nOne of the best ways to make a home is through decoration. When you move into a new place, the walls are usually blank and white. By hanging pictures of your family, your friends, or your favorite travel memories, you give the room personality. Adding green plants is also a wonderful idea. Plants bring life into a dark room and make the air feel fresher. Furthermore, lighting changes the mood of a room completely. Using soft, warm lamps instead of bright ceiling lights helps your eyes relax after a long day of looking at computer screens. \n\nHowever, making a home is not just about buying things; it is also about the habits you build inside it. A home should be a place of peace. If you always bring your office stress and business emails into your bedroom, you will never truly rest. You should try to create a relaxing evening routine. Cooking a nice dinner, listening to quiet music, or drinking tea on the balcony can wash away the stress of the city. A great home protects you from the busy, noisy world outside. It is your private sanctuary where you can recharge your energy for the next day.",
-                jpn: "家（house）は木、ガラス、金属でできた単なる建物ですが、「家庭（home）」はずっと深いものです。家庭とは、あなたが完全に安全で、快適で、幸せだと感じる場所です。完璧なアパートを見つけることは最初のステップにすぎません。自分の生活空間を本当に楽しむためには、その空っぽのアパートを個人的な家庭に変えなければなりません。\n\n家庭を作る最良の方法の一つは装飾（デコレーション）です。新しい場所に引っ越した時、壁はたいてい何もなく真っ白です。家族や友人、あるいはお気に入りの旅行の思い出の写真を掛けることで、部屋に個性を与えます。緑の植物を追加することも素晴らしいアイデアです。植物は暗い部屋に命をもたらし、空気をより新鮮に感じさせます。さらに、照明は部屋の雰囲気を完全に変えます。明るい天井の照明の代わりに柔らかく温かみのあるランプを使うことは、コンピューターの画面を長く見た一日の後に目をリラックスさせるのに役立ちます。\n\nしかし、家庭を作るということは単に物を買うことだけではなく、その中で築く習慣のことでもあります。家庭は平和な場所であるべきです。もし常にオフィスのストレスやビジネスメールを寝室に持ち込んでいたら、本当に休むことは決してできないでしょう。リラックスできる夜のルーティンを作るよう努めるべきです。美味しい夕食を作ったり、静かな音楽を聴いたり、バルコニーでお茶を飲んだりすることで、都市のストレスを洗い流すことができます。素晴らしい家庭は、外の忙しくて騒がしい世界からあなたを守ってくれます。それは、翌日のためにエネルギーを充電できるあなただけのプライベートな聖域なのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a great home or apartment. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "素晴らしい家やアパートを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -10789,18 +10853,18 @@ pronunciation: {
             { eng: "Choose", jpn: "選ぶ", exEng: "Please choose your seat.", exJpn: "あなたの座席を選んでください。" }
         ],
         dialogue: [
-            { speaker: "Clerk", eng: "Hello, welcome to the box office. How can I help you?", jpn: "こんにちは、チケット売り場へようこそ。どのようなご用件でしょうか？" },
-            { speaker: "Customer", eng: "Hi. <span class='swappable'><i class='grammar-target'>I would like to</i> buy two tickets</span> for the jazz concert tonight.", jpn: "こんにちは。今夜のジャズコンサートのチケットを2枚買いたいのですが。" },
-            { speaker: "Clerk", eng: "Okay. Let me check the computer. Yes, we have tickets.", jpn: "わかりました。コンピューターを確認させてください。はい、チケットはあります。" },
-            { speaker: "Customer", eng: "Great. <span class='swappable'><i class='grammar-target'>Are there</i> any seats</span> in the front row?", jpn: "素晴らしい。最前列に空き座席はありますか？" },
-            { speaker: "Clerk", eng: "I am sorry, the front is completely sold out.", jpn: "申し訳ありません、前方は完全に売り切れです。" },
-            { speaker: "Customer", eng: "Oh, that is too bad. Where are the open seats?", jpn: "ああ、それは残念です。空いている席はどこですか？" },
-            { speaker: "Clerk", eng: "We have some seats in the back. They are fifty dollars each.", jpn: "後ろの方にいくつか席があります。それぞれ50ドルです。" },
-            { speaker: "Customer", eng: "Fifty dollars is fine. Can I see the stage well from there?", jpn: "50ドルで結構です。そこからステージはよく見えますか？" },
-            { speaker: "Clerk", eng: "Yes, the view is very clear from the back.", jpn: "はい、後ろからでも視界はとてもクリアです。" },
-            { speaker: "Customer", eng: "Okay, <span class='swappable'><i class='grammar-target'>I will</i> take them.</span> Here is my credit card.", jpn: "わかりました、それらを買います（取ります）。こちらが私のクレジットカードです。" },
-            { speaker: "Clerk", eng: "Thank you. Here are your two tickets. Enjoy the music!", jpn: "ありがとうございます。こちらが2枚のチケットです。音楽をお楽しみください！" },
-            { speaker: "Customer", eng: "Thank you very much. Have a good evening.", jpn: "誠にありがとうございます。良い夕べを。" }
+            { speaker: "A", eng: "Hello, welcome to the box office. <span class='swappable'>How can I help you?</span>", jpn: "こんにちは、チケット売り場へようこそ。どのようなご用件でしょうか？" },
+            { speaker: "B", eng: "Hi. <span class='swappable'><i class='grammar-target'>I would like to</i> buy two tickets</span> for the jazz concert tonight.", jpn: "こんにちは。今夜のジャズコンサートのチケットを2枚買いたいのですが。" },
+            { speaker: "A", eng: "Okay. Let me check the computer. <span class='swappable'>Yes, we have tickets.</span>", jpn: "わかりました。コンピューターを確認させてください。はい、チケットはあります。" },
+            { speaker: "B", eng: "Great. <span class='swappable'><i class='grammar-target'>Are there</i> any seats</span> in the front row?", jpn: "素晴らしい。最前列に空き座席はありますか？" },
+            { speaker: "A", eng: "<span class='swappable'>I am sorry, the front is completely sold out.</span>", jpn: "申し訳ありません、前方は完全に売り切れです。" },
+            { speaker: "B", eng: "Oh, that is too bad. <span class='swappable'>Where are the open seats?</span>", jpn: "ああ、それは残念です。空いている席はどこですか？" },
+            { speaker: "A", eng: "<span class='swappable'>We have some seats in the back.</span> They are fifty dollars each.", jpn: "後ろの方にいくつか席があります。それぞれ50ドルです。" },
+            { speaker: "B", eng: "Fifty dollars is fine. Can I see the stage well from there?", jpn: "50ドルで結構です。そこからステージはよく見えますか？" },
+            { speaker: "A", eng: "Yes, the view is very clear from the back.", jpn: "はい、後ろからでも視界はとてもクリアです。" },
+            { speaker: "B", eng: "Okay, <span class='swappable'><i class='grammar-target'>I will</i> take them.</span> Here is my credit card.", jpn: "わかりました、それらを買います（取ります）。こちらが私のクレジットカードです。" },
+            { speaker: "A", eng: "Thank you. Here are your two tickets. Enjoy the music!", jpn: "ありがとうございます。こちらが2枚のチケットです。音楽をお楽しみください！" },
+            { speaker: "B", eng: "Thank you very much. Have a good evening.", jpn: "誠にありがとうございます。良い夕べを。" }
         ],
         dialogueStructure: [
             "Greet + Offer help <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 助けを申し出る)</span>",
@@ -10818,27 +10882,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Making a polite request (丁寧な依頼をする)", 
+                category: "1. [A] Greeting a customer at a ticket counter (チケット売り場で客を迎える)", 
                 options: [
-                    { eng: "I would like to buy two tickets.", jpn: "チケットを2枚買いたいのですが。" },
-                    { eng: "I would like to reserve a seat.", jpn: "席を予約したいのですが。" },
-                    { eng: "I would like to get tickets for tonight.", jpn: "今夜のチケットを取りたいのですが。" }
+                    { eng: "How can I help you?", jpn: "どのようなご用件でしょうか？" },
+                    { eng: "Which show would you like to see?", jpn: "どの公演をご覧になりますか？" },
+                    { eng: "How may I assist you today?", jpn: "本日はどのようなチケットをお探しでしょうか？" }
                 ] 
             },
             { 
-                category: "2. Asking about availability (空き状況について尋ねる)", 
+                category: "2. [A] Confirming ticket availability (チケットの在庫があることを伝える)", 
                 options: [
-                    { eng: "Are there any seats in the front?", jpn: "前方に空き座席はありますか？" },
-                    { eng: "Are there any tickets left?", jpn: "チケットは残っていますか？" },
-                    { eng: "Is there space in the back?", jpn: "後ろにスペース（空き）はありますか？" }
+                    { eng: "Yes, we have tickets.", jpn: "はい、チケットはあります。" },
+                    { eng: "Yes, there are still tickets available.", jpn: "はい、まだチケットの空きがございます。" },
+                    { eng: "Yes, we still have some seats left.", jpn: "はい、まだいくつかお席が残っております。" }
                 ] 
             },
             { 
-                category: "3. Making a purchasing decision (購入の決定をする)", 
+                category: "3. [A] Saying a section is sold out (指定の席が売り切れだと伝える)", 
+                options: [
+                    { eng: "I am sorry, the front is completely sold out.", jpn: "申し訳ありません、前方は完全に売り切れです。" },
+                    { eng: "I'm afraid there are no front-row seats left.", jpn: "恐れ入りますが、最前列のお席は残っておりません。" },
+                    { eng: "Sorry, the front section is already full.", jpn: "すみませんが、前方のエリアはすでに満席です。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Offering available seating locations (空いている席の場所を案内する)", 
+                options: [
+                    { eng: "We have some seats in the back.", jpn: "後ろの方にいくつか席があります。" },
+                    { eng: "There are open seats in the back row.", jpn: "後ろの列に空いている席がございます。" },
+                    { eng: "We can offer you seats near the back.", jpn: "後方のお席でしたらご用意できます。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Requesting event tickets (チケットを購入したいと伝える)", 
+                options: [
+                    { eng: "I would like to buy two tickets", jpn: "チケットを2枚買いたいのですが" },
+                    { eng: "I'd like to get two tickets", jpn: "チケットを2枚いただきたいのですが" },
+                    { eng: "Can I buy two tickets", jpn: "チケットを2枚買えますか" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking about front-row seats (最前列の空きを尋ねる)", 
+                options: [
+                    { eng: "Are there any seats in the front row?", jpn: "最前列に空き座席はありますか？" },
+                    { eng: "Do you have any seats near the stage?", jpn: "ステージの近くに空き席はありますか？" },
+                    { eng: "Are any front seats available?", jpn: "前方の席は空いていますか？" }
+                ] 
+            },
+            { 
+                category: "7. [B] Asking where open seats are located (空いている席がどこにあるか尋ねる)", 
+                options: [
+                    { eng: "Where are the open seats?", jpn: "空いている席はどこですか？" },
+                    { eng: "Which seats are still available?", jpn: "どのお席がまだ空いていますか？" },
+                    { eng: "Where can we sit instead?", jpn: "代わりにどのあたりに座れますか？" }
+                ] 
+            },
+            { 
+                category: "8. [B] Confirming you will buy the tickets (チケットの購入を決める)", 
                 options: [
                     { eng: "I will take them.", jpn: "それらを買います（取ります）。" },
-                    { eng: "I will buy these.", jpn: "これを買います。" },
-                    { eng: "I will choose the back row.", jpn: "後ろの列を選びます。" }
+                    { eng: "I'll buy those two tickets.", jpn: "その2枚のチケットを買います。" },
+                    { eng: "We'll take those seats, please.", jpn: "その席をお願いします。" }
                 ] 
             }
         ],
@@ -11081,18 +11185,18 @@ pronunciation: {
             { eng: "Welcome", jpn: "歓迎する", exEng: "Everyone is welcome here.", exJpn: "ここは誰もが歓迎されます。" }
         ],
         dialogue: [
-            { speaker: "Applicant", eng: "Hello. <span class='swappable'>I would like to join the tennis club.</span>", jpn: "こんにちは。テニスクラブに参加したいのですが。" },
-            { speaker: "Manager", eng: "Welcome! We are always looking for new members.", jpn: "ようこそ！私たちは常に新しいメンバーを探しています。" },
-            { speaker: "Applicant", eng: "I am a beginner. <i class='grammar-target'>Can I</i> still join?", jpn: "私は初心者です。それでも参加できますか？" },
-            { speaker: "Manager", eng: "Yes, of course. Beginners are very welcome here.", jpn: "はい、もちろんです。初心者はここで大歓迎ですよ。" },
-            { speaker: "Applicant", eng: "That is good. When do you practice?", jpn: "それは良かったです。いつ練習していますか？" },
-            { speaker: "Manager", eng: "We practice <i class='grammar-target'>every</i> Tuesday and Thursday evening.", jpn: "毎週火曜日と木曜日の夕方に練習しています。" },
-            { speaker: "Applicant", eng: "<span class='swappable'><i class='grammar-target'>Do I have to</i> buy my own equipment?</span>", jpn: "自分の道具を買わなければなりませんか？" },
-            { speaker: "Manager", eng: "No, you <i class='grammar-target'>don't have to</i> buy anything. We provide the rackets.", jpn: "いいえ、何も買う必要はありません。私たちがラケットを提供します。" },
-            { speaker: "Applicant", eng: "Okay. How much is the club fee?", jpn: "わかりました。クラブの会費はいくらですか？" },
-            { speaker: "Manager", eng: "<span class='swappable'>You <i class='grammar-target'>have to</i> pay fifty dollars</span> <i class='grammar-target'>every</i> month.", jpn: "毎月50ドルを支払わなければなりません。" },
-            { speaker: "Applicant", eng: "That is fine. What should I do next?", jpn: "それで大丈夫です。次は何をすべきですか？" },
-            { speaker: "Manager", eng: "Please sign this form to become a member.", jpn: "メンバーになるために、この用紙にサインしてください。" }
+            { speaker: "A", eng: "Hello. <span class='swappable'>I would like to join the tennis club.</span>", jpn: "こんにちは。テニスクラブに参加したいのですが。" },
+            { speaker: "B", eng: "Welcome! <span class='swappable'>We are always looking for new members.</span>", jpn: "ようこそ！私たちは常に新しいメンバーを探しています。" },
+            { speaker: "A", eng: "I am a beginner. <span class='swappable'><i class='grammar-target'>Can I</i> still join?</span>", jpn: "私は初心者です。それでも参加できますか？" },
+            { speaker: "B", eng: "Yes, of course. Beginners are very welcome here.", jpn: "はい、もちろんです。初心者はここで大歓迎ですよ。" },
+            { speaker: "A", eng: "That is good. <span class='swappable'>When do you practice?</span>", jpn: "それは良かったです。いつ練習していますか？" },
+            { speaker: "B", eng: "<span class='swappable'>We practice <i class='grammar-target'>every</i> Tuesday and Thursday evening.</span>", jpn: "毎週火曜日と木曜日の夕方に練習しています。" },
+            { speaker: "A", eng: "<span class='swappable'><i class='grammar-target'>Do I have to</i> buy my own equipment?</span>", jpn: "自分の道具を買わなければなりませんか？" },
+            { speaker: "B", eng: "<span class='swappable'>No, you <i class='grammar-target'>don't have to</i> buy anything.</span> We provide the rackets.", jpn: "いいえ、何も買う必要はありません。私たちがラケットを提供します。" },
+            { speaker: "A", eng: "Okay. How much is the club fee?", jpn: "わかりました。クラブの会費はいくらですか？" },
+            { speaker: "B", eng: "<span class='swappable'>You <i class='grammar-target'>have to</i> pay fifty dollars</span> <i class='grammar-target'>every</i> month.", jpn: "毎月50ドルを支払わなければなりません。" },
+            { speaker: "A", eng: "That is fine. What should I do next?", jpn: "それで大丈夫です。次は何をすべきですか？" },
+            { speaker: "B", eng: "Please sign this form to become a member.", jpn: "メンバーになるために、この用紙にサインしてください。" }
         ],
         dialogueStructure: [
             "Greet + Express desire using 'would like to' <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 'would like to' を使って希望を述べる)</span>",
@@ -11110,27 +11214,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Asking to join (参加を申し出る)", 
+                category: "1. [A] Expressing interest in joining a club (クラブに入りたいと伝える)", 
                 options: [
-                    { eng: "I would like to join the club.", jpn: "クラブに参加したいのですが。" },
-                    { eng: "I want to become a member.", jpn: "メンバーになりたいです。" },
-                    { eng: "Can I sign up for the team?", jpn: "チームに申し込んでもいいですか？" }
+                    { eng: "I would like to join the tennis club.", jpn: "テニスクラブに参加したいのですが。" },
+                    { eng: "I'm interested in joining the tennis club.", jpn: "テニスクラブに入ることに興味があります。" },
+                    { eng: "I want to become a member of this club.", jpn: "このクラブのメンバーになりたいです。" }
                 ] 
             },
             { 
-                category: "2. Asking about obligations (義務について尋ねる)", 
+                category: "2. [A] Asking if beginners are allowed (初心者でも参加できるか尋ねる)", 
                 options: [
-                    { eng: "Do I have to buy a uniform?", jpn: "ユニフォームを買わなければなりませんか？" },
-                    { eng: "Do I have to come every week?", jpn: "毎週来なければなりませんか？" },
-                    { eng: "Do I have to pay a fee?", jpn: "会費を払わなければなりませんか？" }
+                    { eng: "Can I still join?", jpn: "それでも参加できますか？" },
+                    { eng: "Is it okay if I have no experience?", jpn: "経験がなくても大丈夫ですか？" },
+                    { eng: "Are beginners allowed to join?", jpn: "初心者でも入会できますか？" }
                 ] 
             },
             { 
-                category: "3. Explaining rules (ルールを説明する)", 
+                category: "3. [A] Asking about the practice schedule (練習スケジュールを尋ねる)", 
                 options: [
-                    { eng: "You have to pay every month.", jpn: "毎月支払わなければなりません。" },
-                    { eng: "You don't have to buy anything.", jpn: "何も買う必要はありません。" },
-                    { eng: "You have to fill out this form.", jpn: "この用紙に記入しなければなりません。" }
+                    { eng: "When do you practice?", jpn: "いつ練習していますか？" },
+                    { eng: "What days do you meet?", jpn: "何曜日に集まっていますか？" },
+                    { eng: "What is the practice schedule?", jpn: "練習のスケジュールはどうなっていますか？" }
+                ] 
+            },
+            { 
+                category: "4. [A] Asking if you need to buy equipment (道具を買う必要があるか尋ねる)", 
+                options: [
+                    { eng: "Do I have to buy my own equipment?", jpn: "自分の道具を買わなければなりませんか？" },
+                    { eng: "Do I need to bring my own racket?", jpn: "自分のラケットを持ってくる必要がありますか？" },
+                    { eng: "Should I buy any equipment before starting?", jpn: "始める前に何か道具を買うべきですか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Welcoming a potential new member (新しい入会希望者を歓迎する)", 
+                options: [
+                    { eng: "We are always looking for new members.", jpn: "私たちは常に新しいメンバーを探しています。" },
+                    { eng: "We'd love to have you on the team.", jpn: "ぜひチームに加わっていただきたいです。" },
+                    { eng: "New members are always welcome here.", jpn: "新しいメンバーはいつでも大歓迎です。" }
+                ] 
+            },
+            { 
+                category: "6. [B] Stating regular practice days (定期的な練習日を伝える)", 
+                options: [
+                    { eng: "We practice every Tuesday and Thursday evening.", jpn: "毎週火曜日と木曜日の夕方に練習しています。" },
+                    { eng: "Our sessions are on Tuesday and Thursday nights.", jpn: "練習は火曜と木曜の夜にあります。" },
+                    { eng: "We meet twice a week on Tuesdays and Thursdays.", jpn: "火曜と木曜の週2回集まっています。" }
+                ] 
+            },
+            { 
+                category: "7. [B] Explaining a lack of obligation (買う必要がないと伝える)", 
+                options: [
+                    { eng: "No, you don't have to buy anything.", jpn: "いいえ、何も買う必要はありません。" },
+                    { eng: "No, you don't need to buy your own gear.", jpn: "いいえ、自分の道具を買う必要はありませんよ。" },
+                    { eng: "No, buying equipment isn't necessary.", jpn: "いいえ、道具を購入する必要はありません。" }
+                ] 
+            },
+            { 
+                category: "8. [B] Stating a mandatory monthly fee (毎月の必須会費を伝える)", 
+                options: [
+                    { eng: "You have to pay fifty dollars", jpn: "50ドルを支払わなければなりません" },
+                    { eng: "The membership fee is fifty dollars", jpn: "会費は50ドルです" },
+                    { eng: "Members need to pay fifty dollars", jpn: "メンバーは50ドル支払う必要があります" }
                 ] 
             }
         ],
@@ -11486,32 +11630,11 @@ situation: {
         }
     },
     {
-        id: 84, 
-        chapter: "Chapter 12: Hobbies & Entertainment", 
-        type: "speakingtest", 
+        id: 84,
+        chapter: "Chapter 12: Hobbies & Entertainment",
+        type: "speakingtest",
         title: "Lesson 084: Speaking Test - A Great Hobby",
         goal: "Describe a hobby or an event you attended using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、趣味や参加したイベントについて描写する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Expressing Excitement",
-    eng: "When talking about your favorite hobby, raise the pitch of your voice slightly to show your real interest and excitement.",
-    jpn: "お気に入りの趣味について話す時は、本当の興味と興奮を示すために声のトーン（ピッチ）を少し上げましょう。"
-},
-        vocab: [
-            { eng: "Hobby", jpn: "趣味", exEng: "Reading is my favorite hobby.", exJpn: "読書は私のお気に入りの趣味です。" },
-            { eng: "Event", jpn: "イベント / 行事", exEng: "The sports event was exciting.", exJpn: "そのスポーツイベントはエキサイティングでした。" },
-            { eng: "Interest", jpn: "興味 / 関心", exEng: "I have a strong interest in art.", exJpn: "私はアートに強い興味を持っています。" },
-            { eng: "Relax", jpn: "リラックスする", exEng: "I want to relax on Sunday.", exJpn: "日曜日はリラックスしたいです。" },
-            { eng: "Enjoy", jpn: "楽しむ", exEng: "Did you enjoy the movie?", exJpn: "映画は楽しみましたか？" },
-            { eng: "Practice", jpn: "練習する / 練習", exEng: "You must practice the piano.", exJpn: "ピアノの練習をしなければなりません。" },
-            { eng: "Join", jpn: "参加する", exEng: "I will join the tennis club.", exJpn: "テニスクラブに参加します。" },
-            { eng: "Friend", jpn: "友達", exEng: "I went with my best friend.", exJpn: "親友と一緒に行きました。" },
-            { eng: "Weekend", jpn: "週末", exEng: "I have free time on the weekend.", exJpn: "週末は自由な時間があります。" },
-            { eng: "Skill", jpn: "スキル / 技能", exEng: "Cooking is a useful skill.", exJpn: "料理は役立つスキルです。" },
-            { eng: "Fun", jpn: "楽しい", exEng: "Playing games is very fun.", exJpn: "ゲームをするのはとても楽しいです。" },
-            { eng: "Experience", jpn: "経験 / 体験", exEng: "It was a wonderful experience.", exJpn: "それは素晴らしい経験でした。" },
-            { eng: "Stress", jpn: "ストレス", exEng: "Hobbies help remove stress.", exJpn: "趣味はストレスを取り除くのに役立ちます。" },
-            { eng: "Health", jpn: "健康", exEng: "Exercise is good for your health.", exJpn: "運動は健康に良いです。" }
-        ],
         prompt: { 
             main: "Describe a hobby you enjoy or a fun event you attended.", 
             bulletPoints: [
@@ -11526,52 +11649,7 @@ pronunciation: {
             jpn: "本日は、私のお気に入りの趣味についてお話ししたいと思います。私のお気に入りの趣味は、自然の写真を撮ることです。私はカメラを持って外を歩き、美しい木や花を見つけるのを楽しんでいます。\n\n私はたいてい日曜日の朝にこの趣味を行います。朝早く起きて、家の近くの大きな公園に行くのが好きです。時々、秋に紅葉を見るために山へ旅行することもあります。とても静かなので、私は主に一人でこの趣味を行います。しかし、最高の写真はいつもインターネット上で友人や家族と共有します。\n\nこの趣味は完全にリラックスできるので、私にとって非常に重要です。平日の間、私の仕事はとてもストレスが多いです。一日中コンピューターの画面を見なければならず、目がとても疲れます。カメラを持って公園を歩いている時、私はオフィスの仕事のことを忘れます。それは私の心にとって短い休暇のようなものです。\n\n私の意見では、誰もが静かな趣味を持つべきです。写真を撮ることは私が健康で幸せであり続けるのを助け、私の週末をずっと良いものにしてくれます。" 
         },
         homework: {
-            vocab: [
-                { eng: "Nature", jpn: "自然", exEng: "I love spending time in nature.", exJpn: "自然の中で過ごすのが大好きです。" },
-                { eng: "Camera", jpn: "カメラ", exEng: "I bought a new digital camera.", exJpn: "新しいデジタルカメラを買いました。" },
-                { eng: "Morning", jpn: "朝 / 午前", exEng: "I wake up early in the morning.", exJpn: "私は朝早く起きます。" },
-                { eng: "Mountain", jpn: "山", exEng: "We climbed the tall mountain.", exJpn: "私たちは高い山に登りました。" },
-                { eng: "Autumn", jpn: "秋", exEng: "The leaves turn red in autumn.", exJpn: "秋には葉が赤くなります。" },
-                { eng: "Leaf", jpn: "葉", exEng: "A yellow leaf fell from the tree.", exJpn: "黄色い葉が木から落ちました。" },
-                { eng: "Quiet", jpn: "静かな", exEng: "The library is a quiet place.", exJpn: "図書館は静かな場所です。" },
-                { eng: "Online", jpn: "オンラインで", exEng: "I play games online with friends.", exJpn: "友達とオンラインでゲームをします。" },
-                { eng: "Tired", jpn: "疲れた", exEng: "I am very tired after work.", exJpn: "仕事の後はとても疲れます。" },
-                { eng: "Forget", jpn: "忘れる", exEng: "Do not forget your ticket.", exJpn: "チケットを忘れないでください。" },
-                { eng: "Mind", jpn: "心 / 精神", exEng: "A good book relaxes the mind.", exJpn: "良い本は心をリラックスさせます。" },
-                { eng: "Happy", jpn: "幸せな", exEng: "Playing sports makes me happy.", exJpn: "スポーツをすることは私を幸せにします。" },
-                { eng: "Better", jpn: "より良い", exEng: "I feel much better today.", exJpn: "今日はずっと気分が良いです。" },
-                { eng: "Share", jpn: "共有する", exEng: "I will share my idea with you.", exJpn: "私のアイデアをあなたと共有します。" }
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a hobby or event. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "趣味やイベントを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 78-83)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "私は家で映画を見るのを楽しんでいます。", target: "I enjoy watching movies at home.", words: ["I", "enjoy", "watching", "movies", "at", "home."] },
-                { prompt: "暑かったのでそこに行きました。", target: "I went there because it was hot.", words: ["I", "went", "there", "because", "it", "was", "hot."] },
-                { prompt: "映画のチケットはしばしば高すぎます。", target: "Movie tickets are often too expensive.", words: ["Movie", "tickets", "are", "often", "too", "expensive."] },
-                { prompt: "チケットを2枚買いたいのですが。", target: "I would like to buy two tickets.", words: ["I", "would", "like", "to", "buy", "two", "tickets."] },
-                { prompt: "前方に空き座席はありますか？", target: "Are there any seats in the front?", words: ["Are", "there", "any", "seats", "in", "the", "front?"] },
-                { prompt: "それらを買います（その場での決定）。", target: "I will take them.", words: ["I", "will", "take", "them."] },
-                { prompt: "彼女は弟よりも速く走ります。", target: "She runs faster than her brother.", words: ["She", "runs", "faster", "than", "her", "brother."] },
-                { prompt: "夜はよりよく眠れるでしょう。", target: "You will sleep better at night.", words: ["You", "will", "sleep", "better", "at", "night."] },
-                { prompt: "彼女はテニスをするのが得意です。", target: "She is good at playing tennis.", words: ["She", "is", "good", "at", "playing", "tennis."] },
-                { prompt: "ユニフォームを買わなければなりませんか？", target: "Do I have to buy a uniform?", words: ["Do", "I", "have", "to", "buy", "a", "uniform?"] },
-                { prompt: "あなたはこれをやらなくてもよいです（don't have to）。", target: "You don't have to do this.", words: ["You", "don't", "have", "to", "do", "this."] },
-                { prompt: "私たちは毎週火曜日に練習します。", target: "We practice every Tuesday.", words: ["We", "practice", "every", "Tuesday."] },
-                { prompt: "スポーツをするのが好きな人もいます。", target: "Some people like to play sports.", words: ["Some", "people", "like", "to", "play", "sports."] },
-                { prompt: "彼はその質問に丁寧に答えました。", target: "He answered the question politely.", words: ["He", "answered", "the", "question", "politely."] },
-                { prompt: "常に学ぶべき何かがあります。", target: "There is always something to learn.", words: ["There", "is", "always", "something", "to", "learn."] },
-                { prompt: "午前中ずっと雨が降っていました。", target: "It was raining all morning.", words: ["It", "was", "raining", "all", "morning."] },
-                { prompt: "そこに立つのは危険すぎます。", target: "It is too dangerous to stand there.", words: ["It", "is", "too", "dangerous", "to", "stand", "there."] },
-                { prompt: "雨のせいでメインスピーカーが壊れています。", target: "The main speakers are broken because of the rain.", words: ["The", "main", "speakers", "are", "broken", "because", "of", "the", "rain."] },
-                { prompt: "彼らは20分間列で待っていました。", target: "They were waiting in line for twenty minutes.", words: ["They", "were", "waiting", "in", "line", "for", "twenty", "minutes."] },
-                { prompt: "バグのせいでシステムがクラッシュしました。", target: "The system crashed because of a bug.", words: ["The", "system", "crashed", "because", "of", "a", "bug."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Importance of Free Time)",
-                eng: "In today's very busy world, people spend most of their time working, studying, or taking care of their families. From Monday to Friday, life feels like a race. Because of this fast schedule, people often forget to take care of their own minds. Having a hobby is not just a fun way to waste time; it is actually very important for your mental and physical health. A hobby is any activity that you do regularly for pleasure during your free time.\n\nHobbies come in many different forms. Some people prefer active hobbies, like playing soccer, joining a tennis club, or hiking in the mountains. These physical activities keep the body strong and help people sleep better at night. Other people prefer quiet, creative hobbies. They might enjoy painting pictures, playing the piano, or reading thick books in a quiet cafe. Creative hobbies are excellent for the brain. They allow people to express their emotions and escape from the stress of their daily office work.\n\nOne of the greatest benefits of having a hobby is meeting new people. When you join a local sports club or an art class, you naturally meet people who share your interests. You already have something in common, so it is very easy to start a conversation and make new friends. These friendships make life much richer. Even if you only have one free hour a week, you should find an activity you love. Whether it is cooking a new dish, taking beautiful photos, or simply watching a good movie, taking time for yourself is the secret to a happy and balanced life.",
-                jpn: "今日の非常に忙しい世界において、人々は仕事、勉強、または家族の世話に時間のほとんどを費やしています。月曜日から金曜日まで、生活はレースのように感じられます。この速いスケジュールのせいで、人々はしばしば自分の心をケアすることを忘れてしまいます。趣味を持つことは、単に時間を潰すための楽しい方法ではありません。それは実際、あなたの精神的・身体的な健康にとって非常に重要なのです。趣味とは、あなたが自由な時間に楽しみのために定期的に行うあらゆる活動のことです。\n\n趣味には多くの異なる形があります。サッカーをしたり、テニスクラブに参加したり、山でハイキングをしたりといった、活動的な趣味を好む人もいます。これらの身体的活動は体を強く保ち、夜よりよく眠るのを助けます。静かで創造的な趣味を好む人もいます。彼らは絵を描いたり、ピアノを弾いたり、静かなカフェで分厚い本を読んだりするのを楽しむかもしれません。創造的な趣味は脳にとって優れています。それらは人々に自分の感情を表現させ、日々のオフィスワークのストレスから逃れさせてくれます。\n\n趣味を持つことの最大の利点の一つは、新しい人々に出会えることです。地元のスポーツクラブやアートクラスに参加すると、自然にあなたと同じ興味を持つ人々と出会います。すでに共通の話題があるため、会話を始めて新しい友達を作るのはとても簡単です。これらの友情は人生をはるかに豊かなものにします。たとえ週に1時間しか自由な時間がなくても、あなたは自分の好きな活動を見つけるべきです。新しい料理を作ることであれ、美しい写真を撮ることであれ、あるいは単に良い映画を見ることであれ、自分のための時間を持つことが、幸せでバランスの取れた生活の秘訣なのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a hobby or event. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "趣味やイベントを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -11735,18 +11813,18 @@ pronunciation: {
             { eng: "Tell", jpn: "伝える / 話す", exEng: "Please tell me the story.", exJpn: "その話を私に伝えてください。" }
         ],
         dialogue: [
-            { speaker: "Coworker", eng: "Hi. <span class='swappable'><i class='grammar-target'>Have you heard</i> the news</span> about the local train station?", jpn: "こんにちは。地元の駅についてのニュースは聞きましたか？" },
-            { speaker: "You", eng: "No, I haven't. What happened?", jpn: "いいえ、聞いていません。何があったのですか？" },
-            { speaker: "Coworker", eng: "A large water pipe <i class='grammar-target'>broke</i> yesterday morning.", jpn: "昨日の朝、大きな水道管が壊れたんです。" },
-            { speaker: "You", eng: "That sounds terrible. <span class='swappable'><i class='grammar-target'>Who found</i> the broken pipe?</span>", jpn: "それはひどいですね。誰が壊れたパイプを見つけたのですか？" },
-            { speaker: "Coworker", eng: "A station worker <i class='grammar-target'>saw</i> the water while he was walking.", jpn: "駅の作業員が歩いている時に水を見たんです。" },
-            { speaker: "You", eng: "Is the station closed right now?", jpn: "駅は今閉まっているのですか？" },
-            { speaker: "Coworker", eng: "Yes, it is. The repair team <i class='grammar-target'>has not finished</i> the work yet.", jpn: "はい、そうです。修理チームはまだ作業を終えていません。" },
-            { speaker: "You", eng: "That is a big problem. How will you go home?", jpn: "それは大きな問題ですね。どうやって家に帰るのですか？" },
-            { speaker: "Coworker", eng: "I am going to take the bus instead.", jpn: "代わりにバスに乗るつもりです。" },
-            { speaker: "You", eng: "That is a good idea. I hope they fix it soon.", jpn: "それは良いアイデアですね。すぐに直るといいのですが。" },
-            { speaker: "Coworker", eng: "Me too. I will check the news app for updates.", jpn: "私もです。最新情報がないかニュースアプリを確認します。" },
-            { speaker: "You", eng: "<span class='swappable'>Please tell me</span> if you hear anything new.", jpn: "何か新しいことを聞いたら教えてくださいね。" }
+            { speaker: "A", eng: "Hi. <span class='swappable'><i class='grammar-target'>Have you heard</i> the news</span> about the local train station?", jpn: "こんにちは。地元の駅についてのニュースは聞きましたか？" },
+            { speaker: "B", eng: "No, I haven't. <span class='swappable'>What happened?</span>", jpn: "いいえ、聞いていません。何があったのですか？" },
+            { speaker: "A", eng: "<span class='swappable'>A large water pipe <i class='grammar-target'>broke</i> yesterday morning.</span>", jpn: "昨日の朝、大きな水道管が壊れたんです。" },
+            { speaker: "B", eng: "That sounds terrible. <span class='swappable'><i class='grammar-target'>Who found</i> the broken pipe?</span>", jpn: "それはひどいですね。誰が壊れたパイプを見つけたのですか？" },
+            { speaker: "A", eng: "A station worker <i class='grammar-target'>saw</i> the water while he was walking.", jpn: "駅の作業員が歩いている時に水を見たんです。" },
+            { speaker: "B", eng: "<span class='swappable'>Is the station closed right now?</span>", jpn: "駅は今閉まっているのですか？" },
+            { speaker: "A", eng: "Yes, it is. <span class='swappable'>The repair team <i class='grammar-target'>has not finished</i> the work yet.</span>", jpn: "はい、そうです。修理チームはまだ作業を終えていません。" },
+            { speaker: "B", eng: "That is a big problem. How will you go home?", jpn: "それは大きな問題ですね。どうやって家に帰るのですか？" },
+            { speaker: "A", eng: "<span class='swappable'>I am going to take the bus instead.</span>", jpn: "代わりにバスに乗るつもりです。" },
+            { speaker: "B", eng: "That is a good idea. I hope they fix it soon.", jpn: "それは良いアイデアですね。すぐに直るといいのですが。" },
+            { speaker: "A", eng: "Me too. I will check the news app for updates.", jpn: "私もです。最新情報がないかニュースアプリを確認します。" },
+            { speaker: "B", eng: "<span class='swappable'>Please tell me</span> if you hear anything new.", jpn: "何か新しいことを聞いたら教えてくださいね。" }
         ],
         dialogueStructure: [
             "Greet + Ask if they heard the news (Present Perfect) <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 現在完了形でニュースを聞いたか尋ねる)</span>",
@@ -11764,27 +11842,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Introducing a news topic (ニュースの話題を導入する)", 
+                category: "1. [A] Introducing a recent news topic (最近のニュースの話題を切り出す)", 
                 options: [
-                    { eng: "Have you heard the news?", jpn: "そのニュースを聞きましたか？" },
-                    { eng: "Did you see the article?", jpn: "その記事を見ましたか？" },
-                    { eng: "Do you know what happened?", jpn: "何が起きたか知っていますか？" }
+                    { eng: "Have you heard the news", jpn: "そのニュースを聞きましたか" },
+                    { eng: "Did you hear what happened", jpn: "何が起きたか聞きましたか" },
+                    { eng: "Have you seen the news", jpn: "そのニュースを見ましたか" }
                 ] 
             },
             { 
-                category: "2. Asking subject questions (主語を尋ねる疑問文)", 
+                category: "2. [A] Summarizing a past incident (過去に起きた出来事を説明する)", 
+                options: [
+                    { eng: "A large water pipe broke yesterday morning.", jpn: "昨日の朝、大きな水道管が壊れたんです。" },
+                    { eng: "There was a big water leak yesterday morning.", jpn: "昨日の朝、大きな水漏れがありました。" },
+                    { eng: "A main water pipe burst yesterday morning.", jpn: "昨日の朝、主要な水道管が破裂したんです。" }
+                ] 
+            },
+            { 
+                category: "3. [A] Explaining that repairs are ongoing (修理がまだ終わっていないと伝える)", 
+                options: [
+                    { eng: "The repair team has not finished the work yet.", jpn: "修理チームはまだ作業を終えていません。" },
+                    { eng: "Workers are still fixing the damage.", jpn: "作業員がまだ損傷を修理している最中です。" },
+                    { eng: "They haven't finished repairing it yet.", jpn: "まだ修理は完了していません。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Stating an alternative travel plan (代わりの帰宅手段を伝える)", 
+                options: [
+                    { eng: "I am going to take the bus instead.", jpn: "代わりにバスに乗るつもりです。" },
+                    { eng: "I'll take a bus home instead.", jpn: "代わりにバスで帰ることにします。" },
+                    { eng: "I plan to use the bus today.", jpn: "今日はバスを利用する予定です。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking what happened in a news story (ニュースで何が起きたか尋ねる)", 
+                options: [
+                    { eng: "What happened?", jpn: "何があったのですか？" },
+                    { eng: "What is the news about?", jpn: "どんなニュースなんですか？" },
+                    { eng: "What went on there?", jpn: "そこで何があったのですか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking a subject question about discovery (誰が見つけたか尋ねる)", 
                 options: [
                     { eng: "Who found the broken pipe?", jpn: "誰が壊れたパイプを見つけたのですか？" },
-                    { eng: "Who did that?", jpn: "誰がそれをやったのですか？" },
-                    { eng: "What caused the accident?", jpn: "何がその事故を引き起こしたのですか？" }
+                    { eng: "Who noticed the problem first?", jpn: "誰が最初に問題に気づいたのですか？" },
+                    { eng: "Who discovered the leak?", jpn: "誰が水漏れを発見したのですか？" }
                 ] 
             },
             { 
-                category: "3. Asking to be informed (情報を共有するようお願いする)", 
+                category: "7. [B] Asking about current status (現在の営業・運行状況を尋ねる)", 
                 options: [
-                    { eng: "Please tell me if you hear anything new.", jpn: "何か新しいことを聞いたら教えてください。" },
-                    { eng: "Let me know if there is an update.", jpn: "最新情報があれば私に知らせてください。" },
-                    { eng: "Keep me updated, please.", jpn: "引き続き最新情報を教えてください。" }
+                    { eng: "Is the station closed right now?", jpn: "駅は今閉まっているのですか？" },
+                    { eng: "Are the trains stopped right now?", jpn: "今電車は止まっているのですか？" },
+                    { eng: "Is the station still shut down?", jpn: "駅はまだ閉鎖されたままですか？" }
+                ] 
+            },
+            { 
+                category: "8. [B] Asking to be kept updated (最新情報を教えてほしいと頼む)", 
+                options: [
+                    { eng: "Please tell me", jpn: "教えてくださいね" },
+                    { eng: "Please let me know", jpn: "私に知らせてください" },
+                    { eng: "Keep me updated", jpn: "最新情報を教えてください" }
                 ] 
             }
         ],
@@ -12027,18 +12145,18 @@ pronunciation: {
             { eng: "Believe", jpn: "信じる", exEng: "I cannot believe this.", exJpn: "私はこれを信じることができません。" }
         ],
         dialogue: [
-            { speaker: "Colleague", eng: "Hi. Did you see <span class='swappable'>the video <i class='grammar-target'>that</i> I sent you</span> this morning?", jpn: "こんにちは。今朝私が送った動画は見ましたか？" },
-            { speaker: "You", eng: "Yes, I watched it on the train. It was very funny.", jpn: "はい、電車の中で見ました。とても面白かったです。" },
-            { speaker: "Colleague", eng: "I know! I was <i class='grammar-target'>surprised by</i> the cute dog.", jpn: "ですよね！私はその可愛い犬に驚きました。" },
-            { speaker: "You", eng: "The dog was riding a skateboard, right?", jpn: "犬がスケートボードに乗っていたんですよね？" },
-            { speaker: "Colleague", eng: "Yes. <span class='swappable'>My friend <i class='grammar-target'>said that</i> it is</span> the most popular video on the internet today.", jpn: "はい。私の友人は、それが今日インターネットで一番人気のある動画だと言っていました。" },
-            { speaker: "You", eng: "I believe it. I think <i class='grammar-target'>it will be</i> famous for a long time.", jpn: "信じられます。それは長い間有名になると思います（有名であり続けるでしょう）。" },
-            { speaker: "Colleague", eng: "I sent it to my sister, too. She loves animals.", jpn: "妹にも送りました。彼女は動物が大好きなのです。" },
-            { speaker: "You", eng: "My brother is <i class='grammar-target'>interested in</i> skateboarding, so I will show him.", jpn: "私の弟はスケートボードに興味があるので、彼に見せます。" },
-            { speaker: "Colleague", eng: "He will definitely laugh at it.", jpn: "彼は絶対にそれで笑うでしょうね。" },
-            { speaker: "You", eng: "Yes, <i class='grammar-target'>he will</i>. It is much funnier than normal videos.", jpn: "はい、そうでしょうね。普通の動画よりもはるかに面白いです。" },
-            { speaker: "Colleague", eng: "Let's find more videos like that tomorrow.", jpn: "明日、あのような動画をもっと見つけましょう。" },
-            { speaker: "You", eng: "Good idea. They make the workday much better.", jpn: "良いアイデアですね。仕事の一日がずっと良くなります。" }
+            { speaker: "A", eng: "Hi. Did you see <span class='swappable'>the video <i class='grammar-target'>that</i> I sent you</span> this morning?", jpn: "こんにちは。今朝私が送った動画は見ましたか？" },
+            { speaker: "B", eng: "<span class='swappable'>Yes, I watched it on the train.</span> It was very funny.", jpn: "はい、電車の中で見ました。とても面白かったです。" },
+            { speaker: "A", eng: "I know! <span class='swappable'>I was <i class='grammar-target'>surprised by</i> the cute dog.</span>", jpn: "ですよね！私はその可愛い犬に驚きました。" },
+            { speaker: "B", eng: "The dog was riding a skateboard, right?", jpn: "犬がスケートボードに乗っていたんですよね？" },
+            { speaker: "A", eng: "Yes. <span class='swappable'>My friend <i class='grammar-target'>said that</i> it is</span> the most popular video on the internet today.", jpn: "はい。私の友人は、それが今日インターネットで一番人気のある動画だと言っていました。" },
+            { speaker: "B", eng: "I believe it. <span class='swappable'>I think <i class='grammar-target'>it will be</i> famous</span> for a long time.", jpn: "信じられます。それは長い間有名になると思います（有名であり続けるでしょう）。" },
+            { speaker: "A", eng: "I sent it to my sister, too. She loves animals.", jpn: "妹にも送りました。彼女は動物が大好きなのです。" },
+            { speaker: "B", eng: "<span class='swappable'>My brother is <i class='grammar-target'>interested in</i> skateboarding,</span> so I will show him.", jpn: "私の弟はスケートボードに興味があるので、彼に見せます。" },
+            { speaker: "A", eng: "<span class='swappable'>He will definitely laugh at it.</span>", jpn: "彼は絶対にそれで笑うでしょうね。" },
+            { speaker: "B", eng: "Yes, <i class='grammar-target'>he will</i>. <span class='swappable'>It is much funnier than normal videos.</span>", jpn: "はい、そうでしょうね。普通の動画よりもはるかに面白いです。" },
+            { speaker: "A", eng: "Let's find more videos like that tomorrow.", jpn: "明日、あのような動画をもっと見つけましょう。" },
+            { speaker: "B", eng: "Good idea. They make the workday much better.", jpn: "良いアイデアですね。仕事の一日がずっと良くなります。" }
         ],
         dialogueStructure: [
             "Greet + Ask about a shared item using 'that' <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 'that' を使って共有したアイテムについて尋ねる)</span>",
@@ -12056,27 +12174,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Referring to shared media (共有されたメディアに言及する)", 
+                category: "1. [A] Referring to content you shared (自分が共有した動画や記事に言及する)", 
                 options: [
-                    { eng: "Did you see the video that I sent you?", jpn: "私が送った動画は見ましたか？" },
-                    { eng: "Did you read the article that I shared?", jpn: "私がシェアした記事は読みましたか？" },
-                    { eng: "Did you look at the photo that I posted?", jpn: "私が投稿した写真は見ましたか？" }
+                    { eng: "the video that I sent you", jpn: "私が送った動画" },
+                    { eng: "the link that I shared with you", jpn: "私が共有したリンク" },
+                    { eng: "the post that I showed you", jpn: "私があなたに見せた投稿" }
                 ] 
             },
             { 
-                category: "2. Reporting what someone said (誰かが言ったことを報告する)", 
+                category: "2. [A] Expressing surprise about content (内容に驚いたと伝える)", 
                 options: [
-                    { eng: "My friend said that it is popular.", jpn: "私の友人はそれが人気だと言っていました。" },
-                    { eng: "The news said that it is true.", jpn: "ニュースはそれが真実だと言っていました。" },
-                    { eng: "He said that he liked it.", jpn: "彼はそれが好きだと言っていました。" }
+                    { eng: "I was surprised by the cute dog.", jpn: "私はその可愛い犬に驚きました。" },
+                    { eng: "I was amazed by how smart the dog was.", jpn: "その犬がどれほど賢いか驚きました。" },
+                    { eng: "I couldn't believe how cute the dog was.", jpn: "その犬の可愛さには驚きました。" }
                 ] 
             },
             { 
-                category: "3. Making predictions (予測をする)", 
+                category: "3. [A] Reporting what someone else said (他人が言っていたことを伝える)", 
                 options: [
-                    { eng: "It will be famous.", jpn: "それは有名になるでしょう。" },
-                    { eng: "People will definitely laugh.", jpn: "人々は絶対に笑うでしょう。" },
-                    { eng: "It will change everything.", jpn: "それはすべてを変えるでしょう。" }
+                    { eng: "My friend said that it is", jpn: "私の友人は、それが〜だと言っていました" },
+                    { eng: "My coworker told me that it is", jpn: "同僚が、それは〜だと言っていました" },
+                    { eng: "Someone mentioned that it is", jpn: "誰かが、それは〜だと言っていました" }
+                ] 
+            },
+            { 
+                category: "4. [A] Predicting someone's reaction (相手の反応を予測する)", 
+                options: [
+                    { eng: "He will definitely laugh at it.", jpn: "彼は絶対にそれで笑うでしょうね。" },
+                    { eng: "He is going to love it.", jpn: "彼はきっと気に入りますよ。" },
+                    { eng: "He will find it really funny.", jpn: "彼はそれをとても面白いと思うはずです。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Confirming you watched or read something (見た・読んだことを伝える)", 
+                options: [
+                    { eng: "Yes, I watched it on the train.", jpn: "はい、電車の中で見ました。" },
+                    { eng: "Yes, I saw it earlier today.", jpn: "はい、今日さっき見ました。" },
+                    { eng: "Yes, I checked it out this morning.", jpn: "はい、今朝チェックしました。" }
+                ] 
+            },
+            { 
+                category: "6. [B] Making a future prediction about popularity (人気が続くと予測する)", 
+                options: [
+                    { eng: "I think it will be famous", jpn: "それは有名になると思います" },
+                    { eng: "I'm sure it will stay popular", jpn: "きっと人気が続くだろうと思います" },
+                    { eng: "It will probably go viral", jpn: "おそらく大流行するでしょう" }
+                ] 
+            },
+            { 
+                category: "7. [B] Saying someone is interested in a topic (誰かが何かに興味があると伝える)", 
+                options: [
+                    { eng: "My brother is interested in skateboarding,", jpn: "私の弟はスケートボードに興味があるので、" },
+                    { eng: "My brother really likes skateboarding,", jpn: "私の弟はスケートボードが大好きなので、" },
+                    { eng: "My brother is a big fan of skateboarding,", jpn: "私の弟はスケートボードの大ファンなので、" }
+                ] 
+            },
+            { 
+                category: "8. [B] Comparing two things positively (他のものよりずっと面白いと比べる)", 
+                options: [
+                    { eng: "It is much funnier than normal videos.", jpn: "普通の動画よりもはるかに面白いです。" },
+                    { eng: "It's way better than usual videos.", jpn: "普段の動画よりずっと良いです。" },
+                    { eng: "It is much more entertaining than other clips.", jpn: "他の動画よりもはるかに楽しいです。" }
                 ] 
             }
         ],
@@ -12432,32 +12590,11 @@ pronunciation: {
         }
     },
     {
-        id: 91, 
-        chapter: "Chapter 13: News & Media", 
-        type: "speakingtest", 
+        id: 91,
+        chapter: "Chapter 13: News & Media",
+        type: "speakingtest",
         title: "Lesson 091: Speaking Test - A Memorable News Event",
         goal: "Describe a memorable news event or media story using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、記憶に残るニュースの出来事やメディアのストーリーについて描写する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Emotional Phrasing",
-    eng: "When describing a memorable event, stretch the vowel sounds in emotional adjectives like 'shoooocked' or 'surpriiiiised' to show your true feelings.",
-    jpn: "記憶に残る出来事を描写する時は、本当の感情を示すために「shoooocked」や「surpriiiiised」のような感情的な形容詞の母音を長く伸ばしましょう。"
-},
-        vocab: [
-            { eng: "News", jpn: "ニュース / 知らせ", exEng: "I watch the evening news.", exJpn: "私は夕方のニュースを見ます。" },
-            { eng: "Event", jpn: "出来事 / イベント", exEng: "It was a big global event.", exJpn: "それは大きな世界的な出来事でした。" },
-            { eng: "Remember", jpn: "覚えている / 思い出す", exEng: "Do you remember that day?", exJpn: "あの日を覚えていますか？" },
-            { eng: "Shocked", jpn: "ショックを受けた", exEng: "I was shocked by the story.", exJpn: "私はその話にショックを受けました。" },
-            { eng: "Surprised", jpn: "驚いた", exEng: "We were very surprised.", exJpn: "私たちはとても驚きました。" },
-            { eng: "Important", jpn: "重要な", exEng: "This is an important message.", exJpn: "これは重要なメッセージです。" },
-            { eng: "Happen", jpn: "起こる", exEng: "When did the accident happen?", exJpn: "その事故はいつ起きたのですか？" },
-            { eng: "Share", jpn: "共有する / 教える", exEng: "My friend shared the video.", exJpn: "私の友人がその動画をシェアしました。" },
-            { eng: "Talk", jpn: "話す", exEng: "We talked about it all day.", exJpn: "私たちは一日中それについて話しました。" },
-            { eng: "Change", jpn: "変わる / 変化", exEng: "The news changed my plan.", exJpn: "そのニュースは私の計画を変えました。" },
-            { eng: "Believe", jpn: "信じる", exEng: "I could not believe my eyes.", exJpn: "私は自分の目を信じられませんでした。" },
-            { eng: "Information", jpn: "情報", exEng: "I need more information.", exJpn: "私はもっと情報が必要です。" },
-            { eng: "Truth", jpn: "真実", exEng: "They told us the truth.", exJpn: "彼らは私たちに真実を話しました。" },
-            { eng: "Society", jpn: "社会", exEng: "It was a good change for society.", exJpn: "それは社会にとって良い変化でした。" }
-        ],
         prompt: { 
             main: "Describe a memorable news event or media story that you saw.", 
             bulletPoints: [
@@ -12472,52 +12609,7 @@ pronunciation: {
             jpn: "本日は、記憶に残るニュースの出来事についてお話ししたいと思います。その話は、私たちの都市が巨大な新しい公園とスポーツセンターを建設するというものでした。\n\n私は約2ヶ月前にこのニュースを聞きました。私がオフィスで昼食を食べていた時、同僚が携帯電話でその記事を見せてくれました。最初、私はそれを信じることができませんでした。私たちはそのニュースにとても驚き、良い意味でショックを受けました。友人と私は午後ずっとそのことについて話しました。私たちはすぐに他の友人たちにメッセージを送り、このエキサイティングな情報を共有しました。\n\n私はスポーツをするのが大好きですが、私たちの都市にはプレイする良い場所がなかったため、このニュースは私にとって非常に重要でした。この新しい公園のおかげで、私たちは週末に安全に走り、リラックスできる場所を得るでしょう。また、それは多くの人々を一つにし、強いコミュニティを築くでしょう。\n\n私の意見では、このような地元のニュースは最高の種類のニュースです。それは私たちに前向きに楽しみにできるものを与え、私たちの日々の生活をずっと良くしてくれます。" 
         },
         homework: {
-            vocab: [
-                { eng: "Memorable", jpn: "記憶に残る", exEng: "It was a memorable trip.", exJpn: "それは記憶に残る旅行でした。" },
-                { eng: "Local", jpn: "地元の", exEng: "I read the local newspaper.", exJpn: "私は地元の新聞を読みます。" },
-                { eng: "National", jpn: "全国的な / 国の", exEng: "It was on the national news.", exJpn: "それは全国ニュースで流れました。" },
-                { eng: "Headline", jpn: "見出し", exEng: "The headline was very scary.", exJpn: "その見出しはとても怖かったです。" },
-                { eng: "Article", jpn: "記事", exEng: "Did you read the full article?", exJpn: "記事を最後まで読みましたか？" },
-                { eng: "Journalist", jpn: "ジャーナリスト / 記者", exEng: "The journalist asked questions.", exJpn: "記者が質問をしました。" },
-                { eng: "Broadcast", jpn: "放送 / 放送する", exEng: "We watched the live broadcast.", exJpn: "私たちは生放送を見ました。" },
-                { eng: "React", jpn: "反応する", exEng: "How did he react to the story?", exJpn: "彼はその話にどう反応しましたか？" },
-                { eng: "Positive", jpn: "前向きな / 肯定的な", exEng: "I have a positive feeling.", exJpn: "私は前向きな気分です。" },
-                { eng: "Negative", jpn: "否定的な", exEng: "Do not read negative comments.", exJpn: "否定的なコメントは読まないでください。" },
-                { eng: "Impact", jpn: "影響", exEng: "The news had a big impact.", exJpn: "そのニュースは大きな影響を与えました。" },
-                { eng: "Community", jpn: "コミュニティ / 地域社会", exEng: "It is good for the community.", exJpn: "それはコミュニティにとって良いことです。" },
-                { eng: "Exciting", jpn: "エキサイティングな / わくわくする", exEng: "This is an exciting event.", exJpn: "これはエキサイティングなイベントです。" },
-                { eng: "Memory", jpn: "思い出 / 記憶", exEng: "I have a good memory of that day.", exJpn: "あの日についての良い思い出があります。" }
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a memorable news story or media event you saw. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが目にした記憶に残るニュースやメディアの出来事を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 85-90)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "電話が鳴った時、私はコーヒーを飲んでいました。", target: "I was drinking coffee when the phone rang.", words: ["I", "was", "drinking", "coffee", "when", "the", "phone", "rang."] },
-                { prompt: "雨が降り始めた時、彼女は歩いていました。", target: "She was walking when it started to rain.", words: ["She", "was", "walking", "when", "it", "started", "to", "rain."] },
-                { prompt: "ニュースは悲しいですが、私たちは読まなければなりません。", target: "Although the news is sad, we must read it.", words: ["Although", "the", "news", "is", "sad,", "we", "must", "read", "it."] },
-                { prompt: "たぶん彼は携帯電話を忘れたのでしょう。", target: "Maybe he forgot his phone.", words: ["Maybe", "he", "forgot", "his", "phone."] },
-                { prompt: "そのニュースを聞きましたか？", target: "Have you heard the news?", words: ["Have", "you", "heard", "the", "news?"] },
-                { prompt: "誰が壊れたパイプを見つけたのですか？", target: "Who found the broken pipe?", words: ["Who", "found", "the", "broken", "pipe?"] },
-                { prompt: "多くの人が画面を見ることにあまりにも多くの時間を費やしています。", target: "Many people spend too much time looking at screens.", words: ["Many", "people", "spend", "too", "much", "time", "looking", "at", "screens."] },
-                { prompt: "もし退屈なら、私はすぐに携帯電話をチェックします。", target: "If I am bored, I check my phone immediately.", words: ["If", "I", "am", "bored,", "I", "check", "my", "phone", "immediately."] },
-                { prompt: "彼らはアプリを削除することに決めました。", target: "They decided to delete the apps.", words: ["They", "decided", "to", "delete", "the", "apps."] },
-                { prompt: "私が送った動画は見ましたか？", target: "Did you see the video that I sent you?", words: ["Did", "you", "see", "the", "video", "that", "I", "sent", "you?"] },
-                { prompt: "私の友人はそれが人気だと言っていました。", target: "My friend said that it is popular.", words: ["My", "friend", "said", "that", "it", "is", "popular."] },
-                { prompt: "私はスケートボードに興味があります。", target: "I am interested in skateboarding.", words: ["I", "am", "interested", "in", "skateboarding."] },
-                { prompt: "もしあなたがフェイクニュースを共有すれば、あなたの友人はその嘘を信じるでしょう。", target: "If you share fake news, your friends will believe the lie.", words: ["If", "you", "share", "fake", "news,", "your", "friends", "will", "believe", "the", "lie."] },
-                { prompt: "信頼できるニュース会社を探すべきです。", target: "You should look for a trusted news company.", words: ["You", "should", "look", "for", "a", "trusted", "news", "company."] },
-                { prompt: "オンラインで読むものすべてを信頼することはできません。", target: "We cannot trust everything we read online.", words: ["We", "cannot", "trust", "everything", "we", "read", "online."] },
-                { prompt: "彼はヨーロッパを旅行していました。", target: "He was traveling in Europe.", words: ["He", "was", "traveling", "in", "Europe."] },
-                { prompt: "動画がオンラインになった時、私は寝ていました。", target: "I was sleeping when the video went online.", words: ["I", "was", "sleeping", "when", "the", "video", "went", "online."] },
-                { prompt: "彼が忙しかったため、誰もそれをレビューしませんでした。", target: "Because he was busy, no one reviewed it.", words: ["Because", "he", "was", "busy,", "no", "one", "reviewed", "it."] },
-                { prompt: "彼の遅い変更のせいで、私たちには時間がありませんでした。", target: "Because of his late changes, we had no time.", words: ["Because", "of", "his", "late", "changes,", "we", "had", "no", "time."] },
-                { prompt: "誰も動画を注意深くレビューしませんでした。", target: "No one reviewed the video carefully.", words: ["No", "one", "reviewed", "the", "video", "carefully."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Power of Good News)",
-                eng: "In today's fast world, it is very easy to feel stressed when we turn on the television or open a news app. The headlines are often full of negative stories about accidents, money problems, or political arguments. News companies know that scary stories catch people's attention. Because of this, they show us the worst things happening in the world. If a person watches this negative news every day, they might start to believe that the world is a terrible and dangerous place. This can make them feel sad, anxious, and tired.\n\nHowever, it is very important to remember that good things happen every day, too. Positive news stories are just as real as negative ones. For example, a local news station might report about a community coming together to clean a dirty river. They might show a story about a scientist who invented a new medicine, or a young student who won a national art prize. These positive stories are incredibly powerful. When we hear about people helping each other and achieving great things, it gives us hope. It inspires us to be better people in our own lives.\n\nMany health experts suggest changing your \"news diet.\" You shouldn't ignore the serious problems in the world, but you should actively look for positive stories to balance your mind. There are even special websites that only publish good news. When you read a happy story, you should share it with your friends and coworkers. Talking about positive events creates a much better environment in the office or at school. A simple story about a new park or a successful charity can make everyone's day a little bit brighter.",
-                jpn: "今日の速い世界では、テレビをつけたりニュースアプリを開いたりした時にストレスを感じるのはとても簡単です。見出しはしばしば、事故、お金の問題、または政治的な口論に関する否定的な（ネガティブな）話でいっぱいです。ニュース企業は、怖い話が人々の注意を引くことを知っています。このため、彼らは世界で起きている最悪の出来事を私たちに見せます。もし人が毎日この否定的なニュースを見ていると、世界はひどく危険な場所だと信じ始めるかもしれません。これは彼らを悲しく、不安に、そして疲れさせる可能性があります。\n\nしかし、毎日良いことも起きていると覚えておくことは非常に重要です。前向きな（ポジティブな）ニュースも、否定的なニュースと同じくらい現実のものです。例えば、地元のニュース局は、汚れた川をきれいにするために地域社会が団結したことについて報じるかもしれません。新しい薬を発明した科学者や、全国的な芸術賞を受賞した若い学生についてのストーリーを見せるかもしれません。これらの前向きなストーリーは信じられないほど強力です。人々がお互いを助け合い、素晴らしいことを成し遂げていると聞くと、私たちに希望を与えてくれます。それは私たちに、自分自身の人生においてより良い人間になるようインスピレーションを与えてくれます。\n\n多くの健康の専門家は、「ニュース・ダイエット」を変えることを提案しています。世界にある深刻な問題を無視すべきではありませんが、心のバランスをとるために前向きなストーリーを積極的に探すべきです。良いニュースだけを発表する特別なウェブサイトさえあります。幸せなストーリーを読んだら、それを友人や同僚と共有すべきです。前向きな出来事について話すことは、オフィスや学校にはるかに良い環境を作り出します。新しい公園や成功したチャリティに関するシンプルなストーリーが、みんなの1日をほんの少し明るくすることができるのです。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a memorable news story or media event you saw. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが目にした記憶に残るニュースやメディアの出来事を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -12681,18 +12773,18 @@ pronunciation: {
             { eng: "Perfect", jpn: "完璧な", exEng: "That time is perfect.", exJpn: "その時間は完璧です。" }
         ],
         dialogue: [
-            { speaker: "Colleague A", eng: "Hello. Do you have a minute?", jpn: "こんにちは。ちょっといいですか？" },
-            { speaker: "Colleague B", eng: "Yes, I am free. What is it?", jpn: "はい、空いています。何ですか？" },
-            { speaker: "Colleague A", eng: "<span class='swappable'><i class='grammar-target'>I am having</i> a dinner party</span> this Friday. <i class='grammar-target'>I would like to</i> invite you.", jpn: "今週の金曜日にディナーパーティーを開く予定です。あなたを招待したいのですが。" },
-            { speaker: "Colleague B", eng: "Thank you! <span class='swappable'><i class='grammar-target'>I would love to</i> come.</span> What time does it start?", jpn: "ありがとう！ぜひ行きたいです。何時に始まりますか？" },
-            { speaker: "Colleague A", eng: "It starts at 7 PM. <i class='grammar-target'>We are eating</i> pizza.", jpn: "午後7時に始まります。ピザを食べる予定です。" },
-            { speaker: "Colleague B", eng: "That sounds great. Should I bring anything?", jpn: "それは素晴らしいですね。何か持っていくべきですか？" },
-            { speaker: "Colleague A", eng: "You don't have to bring anything. I will buy all the food.", jpn: "何も持ってくる必要はありません。私がすべての食べ物を買います。" },
-            { speaker: "Colleague B", eng: "Okay. <i class='grammar-target'>I am bringing</i> my sister to the city on Friday. Can she come too?", jpn: "わかりました。金曜日、妹を市内に連れてくる予定なのです。彼女も来ていいですか？" },
-            { speaker: "Colleague A", eng: "Yes, she can come. I have plenty of space.", jpn: "はい、来てもいいですよ。スペースはたくさんありますから。" },
-            { speaker: "Colleague B", eng: "Thank you. We will be there at 7 PM.", jpn: "ありがとう。午後7時にそちらに行きます。" },
-            { speaker: "Colleague A", eng: "Perfect. See you on Friday.", jpn: "完璧ですね。では金曜日に。" },
-            { speaker: "Colleague B", eng: "See you then.", jpn: "その時に会いましょう。" }
+            { speaker: "A", eng: "Hello. <span class='swappable'>Do you have a minute?</span>", jpn: "こんにちは。ちょっといいですか？" },
+            { speaker: "B", eng: "Yes, I am free. <span class='swappable'>What is it?</span>", jpn: "はい、空いています。何ですか？" },
+            { speaker: "A", eng: "<span class='swappable'><i class='grammar-target'>I am having</i> a dinner party</span> this Friday. <i class='grammar-target'>I would like to</i> invite you.", jpn: "今週の金曜日にディナーパーティーを開く予定です。あなたを招待したいのですが。" },
+            { speaker: "B", eng: "Thank you! <span class='swappable'><i class='grammar-target'>I would love to</i> come.</span> What time does it start?", jpn: "ありがとう！ぜひ行きたいです。何時に始まりますか？" },
+            { speaker: "A", eng: "It starts at 7 PM. <span class='swappable'><i class='grammar-target'>We are eating</i> pizza.</span>", jpn: "午後7時に始まります。ピザを食べる予定です。" },
+            { speaker: "B", eng: "That sounds great. <span class='swappable'>Should I bring anything?</span>", jpn: "それは素晴らしいですね。何か持っていくべきですか？" },
+            { speaker: "A", eng: "<span class='swappable'>You don't have to bring anything.</span> I will buy all the food.", jpn: "何も持ってくる必要はありません。私がすべての食べ物を買います。" },
+            { speaker: "B", eng: "Okay. <i class='grammar-target'>I am bringing</i> my sister to the city on Friday. <span class='swappable'>Can she come too?</span>", jpn: "わかりました。金曜日、妹を市内に連れてくる予定なのです。彼女も来ていいですか？" },
+            { speaker: "A", eng: "Yes, she can come. I have plenty of space.", jpn: "はい、来てもいいですよ。スペースはたくさんありますから。" },
+            { speaker: "B", eng: "Thank you. We will be there at 7 PM.", jpn: "ありがとう。午後7時にそちらに行きます。" },
+            { speaker: "A", eng: "Perfect. See you on Friday.", jpn: "完璧ですね。では金曜日に。" },
+            { speaker: "B", eng: "See you then.", jpn: "その時に会いましょう。" }
         ],
         dialogueStructure: [
             "Greet + Ask if they are free <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(挨拶 ＋ 空いているか尋ねる)</span>",
@@ -12710,27 +12802,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Making an invitation (招待をする)", 
+                category: "1. [A] Getting a coworker's attention (同僚に声をかける)", 
                 options: [
-                    { eng: "I would like to invite you.", jpn: "あなたを招待したいのですが。" },
-                    { eng: "Do you want to come to my party?", jpn: "私のパーティーに来ませんか？" },
-                    { eng: "Would you like to join us?", jpn: "私たちに加わりませんか？" }
+                    { eng: "Do you have a minute?", jpn: "ちょっといいですか？" },
+                    { eng: "Are you free for a second?", jpn: "少し時間がありますか？" },
+                    { eng: "Do you have a quick moment?", jpn: "ちょっとだけお時間よろしいですか？" }
                 ] 
             },
             { 
-                category: "2. Accepting an invitation (招待を承諾する)", 
+                category: "2. [A] Inviting someone to a social event (イベントやパーティーに招待する)", 
+                options: [
+                    { eng: "I am having a dinner party", jpn: "ディナーパーティーを開く予定です" },
+                    { eng: "I'm hosting a small dinner", jpn: "ちょっとした夕食会を開く予定です" },
+                    { eng: "We are having a get-together", jpn: "集まりを開く予定です" }
+                ] 
+            },
+            { 
+                category: "3. [A] Sharing food plans for an event (食事の予定を伝える)", 
+                options: [
+                    { eng: "We are eating pizza.", jpn: "ピザを食べる予定です。" },
+                    { eng: "We are ordering pizza and drinks.", jpn: "ピザと飲み物を注文する予定です。" },
+                    { eng: "I am making pasta for everyone.", jpn: "みんなのためにパスタを作る予定です。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Telling a guest not to bring anything (手ぶらでいいと伝える)", 
+                options: [
+                    { eng: "You don't have to bring anything.", jpn: "何も持ってくる必要はありません。" },
+                    { eng: "You don't need to bring a thing.", jpn: "何も持参しなくて大丈夫ですよ。" },
+                    { eng: "Please just bring yourself.", jpn: "手ぶらで気軽に来てください。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Responding to a coworker (同僚の呼びかけに応じる)", 
+                options: [
+                    { eng: "What is it?", jpn: "何ですか？" },
+                    { eng: "What's on your mind?", jpn: "どうしましたか？" },
+                    { eng: "What can I help you with?", jpn: "何か用事ですか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Enthusiastically accepting an invitation (招待を喜んで受ける)", 
                 options: [
                     { eng: "I would love to come.", jpn: "ぜひ行きたいです。" },
-                    { eng: "That sounds great.", jpn: "それは素晴らしいですね。" },
-                    { eng: "Thank you, I will be there.", jpn: "ありがとう、行きます。" }
+                    { eng: "That sounds wonderful, I'd love to join.", jpn: "素敵ですね、ぜひ参加したいです。" },
+                    { eng: "Count me in! I'd love to come.", jpn: "ぜひ参加させてください！" }
                 ] 
             },
             { 
-                category: "3. Declining an invitation (招待を辞退する)", 
+                category: "7. [B] Asking if you should bring food or drinks (何か持参すべきか尋ねる)", 
                 options: [
-                    { eng: "I am sorry, but I cannot go.", jpn: "申し訳ありませんが、行けません。" },
-                    { eng: "I would love to, but I have plans.", jpn: "ぜひ行きたいのですが、予定があります。" },
-                    { eng: "I am very busy this week.", jpn: "今週はとても忙しいのです。" }
+                    { eng: "Should I bring anything?", jpn: "何か持っていくべきですか？" },
+                    { eng: "Can I bring some drinks or snacks?", jpn: "飲み物か軽食を持っていきましょうか？" },
+                    { eng: "Do you want me to bring anything?", jpn: "何か持ってきてほしいものはありますか？" }
+                ] 
+            },
+            { 
+                category: "8. [B] Asking to bring an extra guest (同伴者を連れて行っていいか尋ねる)", 
+                options: [
+                    { eng: "Can she come too?", jpn: "彼女も来ていいですか？" },
+                    { eng: "Would it be okay if I bring her along?", jpn: "彼女も一緒に連れて行っても大丈夫ですか？" },
+                    { eng: "Is it alright if she joins us?", jpn: "彼女も参加してよろしいですか？" }
                 ] 
             }
         ],
@@ -12973,18 +13105,18 @@ pronunciation: {
             { eng: "Forward", jpn: "前へ / 楽しみにする", exEng: "I look forward to it.", exJpn: "楽しみにしています。" }
         ],
         dialogue: [
-            { speaker: "Staff", eng: "Hello, this is the Blue Ocean Restaurant. How can I help you?", jpn: "こんにちは、ブルーオーシャン・レストランです。どのようなご用件でしょうか？" },
-            { speaker: "Caller", eng: "Hi. <span class='swappable'><i class='grammar-target'>I need to</i> reserve a table</span> for tomorrow evening.", jpn: "こんにちは。明日の夕方にテーブルを予約する必要があるのですが。" },
-            { speaker: "Staff", eng: "Certainly. For how many people?", jpn: "かしこまりました。何名様ですか？" },
-            { speaker: "Caller", eng: "We have a large group. <i class='grammar-target'>Can I</i> book a table for ten people?", jpn: "大人数のグループです。10人用のテーブルを予約できますか？" },
-            { speaker: "Staff", eng: "Ten people. Okay. What time would you like to come?", jpn: "10名様ですね。わかりました。何時にお越しになりたいですか？" },
-            { speaker: "Caller", eng: "We would like to come <i class='grammar-target'>at</i> 7 PM, please.", jpn: "午後7時に伺いたいのですが、お願いします。" },
-            { speaker: "Staff", eng: "I am sorry, but we are fully booked <i class='grammar-target'>at</i> 7 PM. <span class='swappable'>Is 8 PM okay instead?</span>", jpn: "申し訳ありませんが、午後7時は満席です。代わりに午後8時でもよろしいですか？" },
-            { speaker: "Caller", eng: "Yes, 8 PM is fine. We are celebrating a birthday.", jpn: "はい、午後8時で結構です。私たちは誕生日を祝う予定です。" },
-            { speaker: "Staff", eng: "That is wonderful. Under what name is the reservation?", jpn: "それは素晴らしいですね。どのお名前で予約をお取りしますか？" },
-            { speaker: "Caller", eng: "The name is Smith. S-M-I-T-H.", jpn: "名前はスミスです。S-M-I-T-H。" },
-            { speaker: "Staff", eng: "Thank you, Mr. Smith. Your table for ten is confirmed for 8 PM tomorrow.", jpn: "ありがとうございます、スミス様。明日午後8時、10名様用のテーブルを確定いたしました。" },
-            { speaker: "Caller", eng: "Perfect. We look forward to it. Goodbye.", jpn: "完璧です。楽しみにしています。さようなら。" }
+            { speaker: "A", eng: "Hello, this is the Blue Ocean Restaurant. <span class='swappable'>How can I help you?</span>", jpn: "こんにちは、ブルーオーシャン・レストランです。どのようなご用件でしょうか？" },
+            { speaker: "B", eng: "Hi. <span class='swappable'><i class='grammar-target'>I need to</i> reserve a table</span> for tomorrow evening.", jpn: "こんにちは。明日の夕方にテーブルを予約する必要があるのですが。" },
+            { speaker: "A", eng: "Certainly. <span class='swappable'>For how many people?</span>", jpn: "かしこまりました。何名様ですか？" },
+            { speaker: "B", eng: "We have a large group. <span class='swappable'><i class='grammar-target'>Can I</i> book a table for ten people?</span>", jpn: "大人数のグループです。10人用のテーブルを予約できますか？" },
+            { speaker: "A", eng: "Ten people. Okay. What time would you like to come?", jpn: "10名様ですね。わかりました。何時にお越しになりたいですか？" },
+            { speaker: "B", eng: "<span class='swappable'>We would like to come <i class='grammar-target'>at</i> 7 PM, please.</span>", jpn: "午後7時に伺いたいのですが、お願いします。" },
+            { speaker: "A", eng: "I am sorry, but we are fully booked <i class='grammar-target'>at</i> 7 PM. <span class='swappable'>Is 8 PM okay instead?</span>", jpn: "申し訳ありませんが、午後7時は満席です。代わりに午後8時でもよろしいですか？" },
+            { speaker: "B", eng: "Yes, 8 PM is fine. We are celebrating a birthday.", jpn: "はい、午後8時で結構です。私たちは誕生日を祝う予定です。" },
+            { speaker: "A", eng: "That is wonderful. <span class='swappable'>Under what name is the reservation?</span>", jpn: "それは素晴らしいですね。どのお名前で予約をお取りしますか？" },
+            { speaker: "B", eng: "The name is Smith. S-M-I-T-H.", jpn: "名前はスミスです。S-M-I-T-H。" },
+            { speaker: "A", eng: "Thank you, Mr. Smith. Your table for ten is confirmed for 8 PM tomorrow.", jpn: "ありがとうございます、スミス様。明日午後8時、10名様用のテーブルを確定いたしました。" },
+            { speaker: "B", eng: "Perfect. <span class='swappable'>We look forward to it.</span> Goodbye.", jpn: "完璧です。楽しみにしています。さようなら。" }
         ],
         dialogueStructure: [
             "Answer phone + Offer help <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(電話に出る ＋ 助けを申し出る)</span>",
@@ -13002,27 +13134,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Making a reservation (予約をする)", 
+                category: "1. [A] Answering a restaurant phone call (レストランの電話に応対する)", 
                 options: [
-                    { eng: "I need to reserve a table.", jpn: "テーブルを予約する必要があります。" },
-                    { eng: "I would like to book a room.", jpn: "部屋を予約したいのですが。" },
-                    { eng: "Can I make a reservation?", jpn: "予約を取ることはできますか？" }
+                    { eng: "How can I help you?", jpn: "どのようなご用件でしょうか？" },
+                    { eng: "How may I assist you today?", jpn: "本日はどのようなご用件でしょうか？" },
+                    { eng: "Would you like to make a reservation?", jpn: "ご予約でしょうか？" }
                 ] 
             },
             { 
-                category: "2. Offering alternatives (代替案を提示する)", 
+                category: "2. [A] Asking about party size (人数を尋ねる)", 
+                options: [
+                    { eng: "For how many people?", jpn: "何名様ですか？" },
+                    { eng: "How many guests will be joining?", jpn: "何名様でご来店ですか？" },
+                    { eng: "How large is your group?", jpn: "何名様のグループでしょうか？" }
+                ] 
+            },
+            { 
+                category: "3. [A] Offering an alternative reservation time (別の予約時間を提案する)", 
                 options: [
                     { eng: "Is 8 PM okay instead?", jpn: "代わりに午後8時でもよろしいですか？" },
-                    { eng: "Can we do tomorrow instead?", jpn: "代わりに明日にできますか？" },
-                    { eng: "How about next week instead?", jpn: "代わりに来週はどうですか？" }
+                    { eng: "Would 8 PM work for you instead?", jpn: "代わりに午後8時ではいかがでしょうか？" },
+                    { eng: "Could you come at 8 PM instead?", jpn: "代わりに午後8時にお越しいただけますか？" }
                 ] 
             },
             { 
-                category: "3. Ending the call (電話を終える)", 
+                category: "4. [A] Asking for the guest's name (予約者の名前を尋ねる)", 
+                options: [
+                    { eng: "Under what name is the reservation?", jpn: "どのお名前で予約をお取りしますか？" },
+                    { eng: "May I have your name, please?", jpn: "お名前をお伺いできますか？" },
+                    { eng: "What name should I put this under?", jpn: "どのお名前で登録いたしましょうか？" }
+                ] 
+            },
+            { 
+                category: "5. [B] Requesting a restaurant table (テーブルの予約をお願いする)", 
+                options: [
+                    { eng: "I need to reserve a table", jpn: "テーブルを予約する必要があります" },
+                    { eng: "I would like to book a table", jpn: "テーブルを予約したいのですが" },
+                    { eng: "Can I make a dinner reservation", jpn: "ディナーの予約を取れますか" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking for a large group table (大人数用の席を頼む)", 
+                options: [
+                    { eng: "Can I book a table for ten people?", jpn: "10人用のテーブルを予約できますか？" },
+                    { eng: "Do you have space for a group of ten?", jpn: "10名のグループが入れる席はありますか？" },
+                    { eng: "We need a table for ten guests.", jpn: "10名用のテーブルが必要です。" }
+                ] 
+            },
+            { 
+                category: "7. [B] Stating your preferred arrival time (希望の来店時間を伝える)", 
+                options: [
+                    { eng: "We would like to come at 7 PM, please.", jpn: "午後7時に伺いたいのですが、お願いします。" },
+                    { eng: "We'd prefer 7 PM if possible.", jpn: "可能であれば午後7時を希望します。" },
+                    { eng: "Can we book it for 7 PM?", jpn: "午後7時で予約できますか？" }
+                ] 
+            },
+            { 
+                category: "8. [B] Expressing anticipation before hanging up (電話を切る前に楽しみだと伝える)", 
                 options: [
                     { eng: "We look forward to it.", jpn: "楽しみにしています。" },
-                    { eng: "See you tomorrow.", jpn: "明日お会いしましょう。" },
-                    { eng: "Thank you for your help.", jpn: "助けていただきありがとうございます。" }
+                    { eng: "We're looking forward to dinner.", jpn: "ディナーを楽しみにしています。" },
+                    { eng: "See you tomorrow evening.", jpn: "明日の夕方にお伺いします。" }
                 ] 
             }
         ],
@@ -13359,32 +13531,11 @@ expressions: [
         }
     },
     {
-        id: 98, 
-        chapter: "Chapter 14: Socializing & Events", 
-        type: "speakingtest", 
+        id: 98,
+        chapter: "Chapter 14: Socializing & Events",
+        type: "speakingtest",
         title: "Lesson 098: Speaking Test - A Special Event",
         goal: "Describe a special event or party you attended using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、あなたが参加した特別なイベントやパーティーについて描写する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Enthusiastic Intonation",
-    eng: "When describing a party or celebration, use a higher pitch and a brighter tone of voice to express joy and excitement.",
-    jpn: "パーティーやお祝い事について描写する時は、喜びや興奮を表現するために、声のピッチ（高さ）を上げ、明るいトーンを使いましょう。"
-},
-        vocab: [
-            { eng: "Event", jpn: "イベント / 行事", exEng: "The sports event was very fun.", exJpn: "そのスポーツイベントはとても楽しかったです。" },
-            { eng: "Party", jpn: "パーティー", exEng: "We had a big birthday party.", exJpn: "私たちは大きな誕生日パーティーを開きました。" },
-            { eng: "Celebrate", jpn: "祝う", exEng: "I want to celebrate my success.", exJpn: "私の成功を祝いたいです。" },
-            { eng: "Invite", jpn: "招待する", exEng: "Did you invite your family?", exJpn: "家族を招待しましたか？" },
-            { eng: "Guest", jpn: "客 / ゲスト", exEng: "The guest arrived at 7 PM.", exJpn: "客は午後7時に到着しました。" },
-            { eng: "Food", jpn: "食べ物", exEng: "The party food was delicious.", exJpn: "パーティーの食べ物は美味しかったです。" },
-            { eng: "Drink", jpn: "飲み物 / 飲む", exEng: "Please have a cold drink.", exJpn: "冷たい飲み物をどうぞ。" },
-            { eng: "Music", jpn: "音楽", exEng: "We listened to relaxing music.", exJpn: "私たちはリラックスできる音楽を聴きました。" },
-            { eng: "Dance", jpn: "踊る", exEng: "Everyone danced in the room.", exJpn: "全員が部屋で踊りました。" },
-            { eng: "Talk", jpn: "話す", exEng: "I talked to many old friends.", exJpn: "私は多くの古い友人と話しました。" },
-            { eng: "Memory", jpn: "思い出 / 記憶", exEng: "I have a good memory of that night.", exJpn: "あの夜の良い思い出があります。" },
-            { eng: "Enjoy", jpn: "楽しむ", exEng: "Did you enjoy the evening?", exJpn: "その夜を楽しみましたか？" },
-            { eng: "Important", jpn: "重要な", exEng: "It was an important day.", exJpn: "それは重要な日でした。" },
-            { eng: "Reason", jpn: "理由", exEng: "The reason I went was to see him.", exJpn: "私が行った理由は彼に会うためでした。" }
-        ],
         prompt: { 
             main: "Describe a special event or party you attended.", 
             bulletPoints: [
@@ -13399,52 +13550,7 @@ pronunciation: {
             jpn: "本日は、私が昨年に参加したとても特別なイベントについてお話ししたいと思います。そのイベントは私の親友の結婚パーティーでした。それは海の近くの美しいホテルで行われました。\n\n私は妹と一緒にパーティーに行きました。到着した時、部屋は人でいっぱいでした。大学時代の古い友人にたくさん会いました。私たちは大きな丸いテーブルに座り、昔の思い出について話しました。部屋はピンクの花と明るい照明で美しく見えました。\n\nパーティーの間、私たちは美味しい食べ物をたくさん食べました。シェフが新鮮な魚と、巨大で甘いケーキを作ってくれました。食べ終わった後、バンドが音楽の演奏を始めました。全員が立ち上がり、一緒に踊りました。私は友人たちと2時間踊りました。その夜を忘れないために、たくさんの写真を撮りました。\n\n友人たちが幸せそうなのを見ることができたので、このイベントは私にとって非常に重要でした。忙しい生活の中で、私たちが集まって一緒に祝う時間はめったにありません。このパーティーのおかげで、私はとてもリラックスし、喜びに満ちていると感じました。それは私の人生で最高の思い出の一つです。" 
         },
         homework: {
-            vocab: [
-                { eng: "Wedding", jpn: "結婚式", exEng: "I went to a summer wedding.", exJpn: "私は夏の結婚式に行きました。" },
-                { eng: "Hotel", jpn: "ホテル", exEng: "The hotel was very large.", exJpn: "そのホテルはとても大きかったです。" },
-                { eng: "Ocean", jpn: "海 / 海洋", exEng: "I could see the ocean from the window.", exJpn: "窓から海が見えました。" },
-                { eng: "University", jpn: "大学", exEng: "We met at the university.", exJpn: "私たちは大学で出会いました。" },
-                { eng: "Flower", jpn: "花", exEng: "She held a red flower.", exJpn: "彼女は赤い花を持っていました。" },
-                { eng: "Bright", jpn: "明るい", exEng: "The room was very bright.", exJpn: "部屋はとても明るかったです。" },
-                { eng: "Chef", jpn: "シェフ / 料理長", exEng: "The chef made a great soup.", exJpn: "シェフは素晴らしいスープを作りました。" },
-                { eng: "Cake", jpn: "ケーキ", exEng: "We ate chocolate cake.", exJpn: "私たちはチョコレートケーキを食べました。" },
-                { eng: "Band", jpn: "バンド / 楽団", exEng: "The band played loud music.", exJpn: "バンドは大音量の音楽を演奏しました。" },
-                { eng: "Photo", jpn: "写真", exEng: "I took a photo of the group.", exJpn: "私はグループの写真を撮りました。" },
-                { eng: "Busy", jpn: "忙しい", exEng: "I am very busy with work.", exJpn: "私は仕事でとても忙しいです。" },
-                { eng: "Rarely", jpn: "めったに〜ない", exEng: "We rarely see each other.", exJpn: "私たちはめったにお互いに会いません。" },
-                { eng: "Joy", jpn: "喜び", exEng: "The baby brings a lot of joy.", exJpn: "その赤ちゃんは多くの喜びをもたらします。" },
-                { eng: "Life", jpn: "生活 / 人生", exEng: "He has a happy life.", exJpn: "彼は幸せな人生を送っています。" }
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a special event or party you attended. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが参加した特別なイベントやパーティーを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 92-97)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "これまでにローマに行ったことはありますか？", target: "Have you ever been to Rome?", words: ["Have", "you", "ever", "been", "to", "Rome?"] },
-                { prompt: "私は韓国に行ったことがあります。", target: "I have been to Korea.", words: ["I", "have", "been", "to", "Korea."] },
-                { prompt: "彼はその質問に丁寧に答えました。", target: "He answered the question politely.", words: ["He", "answered", "the", "question", "politely."] },
-                { prompt: "走ることは楽しいです。", target: "Running is fun.", words: ["Running", "is", "fun."] },
-                { prompt: "あなたを夕食に招待したいのですが。", target: "I would like to invite you to dinner.", words: ["I", "would", "like", "to", "invite", "you", "to", "dinner."] },
-                { prompt: "あなたのチームにぜひ参加したいです。", target: "I would love to join your team.", words: ["I", "would", "love", "to", "join", "your", "team."] },
-                { prompt: "明日あなたに会う予定です。", target: "I am meeting you tomorrow.", words: ["I", "am", "meeting", "you", "tomorrow."] },
-                { prompt: "会議があるため行けません。", target: "I cannot come because I have a meeting.", words: ["I", "cannot", "come", "because", "I", "have", "a", "meeting."] },
-                { prompt: "実用的な贈り物とは、人を助けるもののことです。", target: "A practical gift is something that helps a person.", words: ["A", "practical", "gift", "is", "something", "that", "helps", "a", "person."] },
-                { prompt: "思い出は物よりも価値があります。", target: "Memories are more valuable than things.", words: ["Memories", "are", "more", "valuable", "than", "things."] },
-                { prompt: "彼が好きそうな何かを買いたいです。", target: "I want to buy something that he likes.", words: ["I", "want", "to", "buy", "something", "that", "he", "likes."] },
-                { prompt: "今日は皿を洗う必要があります（need to）。", target: "I need to wash the dishes today.", words: ["I", "need", "to", "wash", "the", "dishes", "today."] },
-                { prompt: "これを試着してもいいですか？", target: "Can I try this on?", words: ["Can", "I", "try", "this", "on?"] },
-                { prompt: "午後4時にあなたに会う予定です。", target: "I am meeting you at 4 PM.", words: ["I", "am", "meeting", "you", "at", "4", "PM."] },
-                { prompt: "もし週末に時間があれば、あなたは手伝うことができます。", target: "If you have time on the weekend, you can help.", words: ["If", "you", "have", "time", "on", "the", "weekend,", "you", "can", "help."] },
-                { prompt: "私はたいてい午後5時まで働きます。", target: "I usually work until 5 pm.", words: ["I", "usually", "work", "until", "5", "pm."] },
-                { prompt: "彼が電話してきた時、私は昼食を食べていました。", target: "I was eating lunch when he called.", words: ["I", "was", "eating", "lunch", "when", "he", "called."] },
-                { prompt: "チケットは高すぎます。", target: "The ticket is too expensive.", words: ["The", "ticket", "is", "too", "expensive."] },
-                { prompt: "誰もがストレスを感じています。", target: "Everyone is stressed.", words: ["Everyone", "is", "stressed."] },
-                { prompt: "私たちには見せるものが何もありません。", target: "We have nothing to show.", words: ["We", "have", "nothing", "to", "show."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Importance of Celebrations)",
-                eng: "Throughout history, human beings have always found reasons to celebrate. Whether it is a birthday, a graduation, or a company anniversary, special events bring people together. In our fast and busy modern lives, it is easy to forget to celebrate. We finish a big project at work and immediately start the next one. We have a birthday and just eat a quick dinner. However, psychology experts say that celebrating our achievements is extremely important for our mental health and happiness.\n\nWhen we have a party or a special event, we create a \"pause\" in our normal routine. This pause gives us a chance to look back and feel proud of what we have done. If you worked hard for four years to graduate from university, wearing a special suit and taking photos with your family helps your brain understand your success. Celebrations also strengthen our relationships. When you invite your friends and colleagues to a party, you share your joy with them. Eating good food, listening to music, and talking in a relaxed environment builds deep trust. These shared memories become the stories we tell for many years.\n\nFurthermore, celebrating small wins at the office can completely change a company's culture. If a manager buys a cake for the team after they finish a difficult task, the workers feel respected and valued. They will work much harder on the next project because they know their effort is seen. A party does not have to be expensive to be successful. A simple gathering with some cold drinks and good conversation is often enough. The next time you achieve a goal, do not just move on to the next task. Take a moment, invite some friends, and celebrate your hard work.",
-                jpn: "歴史を通じて、人類は常に祝うべき理由を見つけてきました。誕生日であれ、卒業式であれ、会社の記念日であれ、特別なイベントは人々を一つにします。速くて忙しい現代の生活の中では、祝うことを忘れてしまいがちです。私たちは職場で大きなプロジェクトを終わらせると、すぐに次のプロジェクトを始めます。誕生日を迎えても、ただ手早く夕食を食べるだけです。しかし、心理学の専門家は、私たちの達成を祝うことはメンタルヘルス（心の健康）と幸福にとって極めて重要であると言っています。\n\n私たちがパーティーや特別なイベントを開く時、通常のルーティンの中に「一時停止」を作り出します。この一時停止は、私たちに振り返り、自分がやったことを誇りに思うチャンスを与えてくれます。もしあなたが大学を卒業するために4年間一生懸命勉強したなら、特別なスーツを着て家族と写真を撮ることは、あなたの脳があなたの成功を理解するのを助けます。お祝いは私たちの人間関係も強固にします。友人や同僚をパーティーに招待する時、あなたは彼らと喜びを共有します。美味しい食べ物を食べ、音楽を聴き、リラックスした環境で話すことは、深い信頼を築きます。これらの共有された思い出が、私たちが長年語り継ぐ物語となるのです。\n\nさらに、オフィスで小さな勝利を祝うことは、企業文化を完全に変えることができます。もし難しいタスクを終えた後にマネージャーがチームにケーキを買ってあげれば、労働者たちは自分たちが尊重され、価値を認められていると感じます。自分の努力が見られていると知っているので、彼らは次のプロジェクトではるかに一生懸命働くでしょう。パーティーは成功するために高価である必要はありません。冷たい飲み物と良い会話があるシンプルな集まりで十分なことがよくあります。次に目標を達成した時は、ただ次のタスクに進まないでください。少し時間を取り、友人を数人招待し、あなたの努力を祝ってください。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a special event or party you attended. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが参加した特別なイベントやパーティーを描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     },
 {
@@ -13608,18 +13714,18 @@ pronunciation: {
             { eng: "Relax", jpn: "リラックスする", exEng: "I want to relax on the beach.", exJpn: "私はビーチでリラックスしたいです。" }
         ],
         dialogue: [
-            { speaker: "Employee", eng: "Excuse me. Do you have a minute to talk?", jpn: "すみません。お話しする時間は少しありますか？" },
-            { speaker: "Manager", eng: "Yes, I am free. What do you need?", jpn: "はい、空いています。何が必要ですか？" },
-            { speaker: "Employee", eng: "<span class='swappable'><i class='grammar-target'>I would like to</i> take a few days off</span> next month.", jpn: "来月、数日お休みをいただきたいのですが。" },
-            { speaker: "Manager", eng: "Okay. Which days do you want to take?", jpn: "わかりました。どの日を取りたいですか？" },
-            { speaker: "Employee", eng: "I want to take Wednesday and Thursday off.", jpn: "水曜日と木曜日を休みたいです。" },
-            { speaker: "Manager", eng: "Why do you need those days off?", jpn: "なぜその日に休みが必要なのですか？" },
-            { speaker: "Employee", eng: "I need them <i class='grammar-target'>because</i> I am traveling to Hokkaido for a family trip.", jpn: "家族旅行で北海道へ行く予定なので、その日が必要です。" },
-            { speaker: "Manager", eng: "I see. <span class='swappable'>Who <i class='grammar-target'>will</i> cover your project</span> while you are away?", jpn: "なるほど。あなたがいない間、誰があなたのプロジェクトをカバー（代行）するのですか？" },
-            { speaker: "Employee", eng: "<span class='swappable'><i class='grammar-target'>I will</i> ask Ken to handle my clients.</span>", jpn: "ケンに私のクライアントの対応をお願いするつもりです。" },
-            { speaker: "Manager", eng: "That sounds fine. I will approve your request.", jpn: "それで結構です。あなたの申請を承認します。" },
-            { speaker: "Employee", eng: "Thank you very much. I will submit the official form today.", jpn: "誠にありがとうございます。本日、公式の用紙を提出します。" },
-            { speaker: "Manager", eng: "You are welcome. Have a wonderful trip.", jpn: "どういたしまして。素晴らしい旅行にしてください。" }
+            { speaker: "A", eng: "Excuse me. <span class='swappable'>Do you have a minute to talk?</span>", jpn: "すみません。お話しする時間は少しありますか？" },
+            { speaker: "B", eng: "Yes, I am free. <span class='swappable'>What do you need?</span>", jpn: "はい、空いています。何が必要ですか？" },
+            { speaker: "A", eng: "<span class='swappable'><i class='grammar-target'>I would like to</i> take a few days off</span> next month.", jpn: "来月、数日お休みをいただきたいのですが。" },
+            { speaker: "B", eng: "Okay. Which days do you want to take?", jpn: "わかりました。どの日を取りたいですか？" },
+            { speaker: "A", eng: "I want to take Wednesday and Thursday off.", jpn: "水曜日と木曜日を休みたいです。" },
+            { speaker: "B", eng: "<span class='swappable'>Why do you need those days off?</span>", jpn: "なぜその日に休みが必要なのですか？" },
+            { speaker: "A", eng: "<span class='swappable'>I need them <i class='grammar-target'>because</i> I am traveling to Hokkaido</span> for a family trip.", jpn: "家族旅行で北海道へ行く予定なので、その日が必要です。" },
+            { speaker: "B", eng: "I see. <span class='swappable'>Who <i class='grammar-target'>will</i> cover your project</span> while you are away?", jpn: "なるほど。あなたがいない間、誰があなたのプロジェクトをカバー（代行）するのですか？" },
+            { speaker: "A", eng: "<span class='swappable'><i class='grammar-target'>I will</i> ask Ken to handle my clients.</span>", jpn: "ケンに私のクライアントの対応をお願いするつもりです。" },
+            { speaker: "B", eng: "That sounds fine. <span class='swappable'>I will approve your request.</span>", jpn: "それで結構です。あなたの申請を承認します。" },
+            { speaker: "A", eng: "Thank you very much. I will submit the official form today.", jpn: "誠にありがとうございます。本日、公式の用紙を提出します。" },
+            { speaker: "B", eng: "You are welcome. Have a wonderful trip.", jpn: "どういたしまして。素晴らしい旅行にしてください。" }
         ],
         dialogueStructure: [
             "Get attention + Ask for time <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(注意を引く ＋ 時間を求める)</span>",
@@ -13637,27 +13743,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Requesting time off (休みを申請する)", 
+                category: "1. [A] Asking a manager for a moment to talk (上司に話す時間があるか尋ねる)", 
                 options: [
-                    { eng: "I would like to take a few days off.", jpn: "数日お休みをいただきたいのですが。" },
-                    { eng: "I would like to request a vacation.", jpn: "休暇を申請したいのですが。" },
-                    { eng: "Can I take Friday off?", jpn: "金曜日にお休みをもらえますか？" }
+                    { eng: "Do you have a minute to talk?", jpn: "お話しする時間は少しありますか？" },
+                    { eng: "Do you have a quick second?", jpn: "ちょっとだけお時間よろしいですか？" },
+                    { eng: "Can I talk to you for a moment?", jpn: "少しお話ししてもよろしいですか？" }
                 ] 
             },
             { 
-                category: "2. Asking about coverage (仕事の代行について尋ねる)", 
+                category: "2. [A] Requesting vacation days (休暇を申請する)", 
                 options: [
-                    { eng: "Who will cover your project?", jpn: "誰があなたのプロジェクトをカバーしますか？" },
-                    { eng: "Who will handle your clients?", jpn: "誰があなたのクライアントを対応しますか？" },
-                    { eng: "Who will do your work?", jpn: "誰があなたの仕事をしますか？" }
+                    { eng: "I would like to take a few days off", jpn: "数日お休みをいただきたいのですが" },
+                    { eng: "I'd like to request some time off", jpn: "休暇を申請したいのですが" },
+                    { eng: "Can I take a couple of days off", jpn: "2、3日お休みをいただけますか" }
                 ] 
             },
             { 
-                category: "3. Promising coverage (代行を手配すると約束する)", 
+                category: "3. [A] Explaining the reason for time off (休暇の理由を説明する)", 
+                options: [
+                    { eng: "I need them because I am traveling to Hokkaido", jpn: "北海道へ旅行に行く予定なので、その日が必要です" },
+                    { eng: "I'm taking a trip to Hokkaido", jpn: "北海道へ旅行に行く予定なんです" },
+                    { eng: "I want to visit Hokkaido with my family", jpn: "家族と一緒に北海道を訪れたいのです" }
+                ] 
+            },
+            { 
+                category: "4. [A] Explaining who will cover your tasks (自分の仕事の引き継ぎ相手を伝える)", 
                 options: [
                     { eng: "I will ask Ken to handle my clients.", jpn: "ケンに私のクライアントの対応をお願いするつもりです。" },
-                    { eng: "Ken will cover my shift.", jpn: "ケンが私のシフトをカバーしてくれます。" },
-                    { eng: "I will get Ken to help.", jpn: "ケンに手伝ってもらいます。" }
+                    { eng: "Ken has agreed to cover my work.", jpn: "ケンが私の仕事をカバーすることに同意してくれました。" },
+                    { eng: "I'll have Ken take care of my tasks.", jpn: "ケンに私のタスクを任せるつもりです。" }
+                ] 
+            },
+            { 
+                category: "5. [B] Asking what an employee needs (部下の用件を尋ねる)", 
+                options: [
+                    { eng: "What do you need?", jpn: "何が必要ですか（どんなご用件ですか）？" },
+                    { eng: "What would you like to discuss?", jpn: "何について話し合いたいですか？" },
+                    { eng: "How can I help you?", jpn: "どのような用件でしょうか？" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking for the reason behind a leave request (休みの理由を尋ねる)", 
+                options: [
+                    { eng: "Why do you need those days off?", jpn: "なぜその日に休みが必要なのですか？" },
+                    { eng: "Are you going somewhere special?", jpn: "どこか特別な場所へ行くのですか？" },
+                    { eng: "What are your plans for those days?", jpn: "その日はどのようなご予定ですか？" }
+                ] 
+            },
+            { 
+                category: "7. [B] Asking about work coverage during absence (不在中の仕事の代行について尋ねる)", 
+                options: [
+                    { eng: "Who will cover your project", jpn: "誰があなたのプロジェクトをカバーしますか" },
+                    { eng: "Who is going to handle your tasks", jpn: "誰があなたのタスクを担当しますか" },
+                    { eng: "Who will look after your clients", jpn: "誰があなたのクライアントの対応をしますか" }
+                ] 
+            },
+            { 
+                category: "8. [B] Approving a vacation request (休暇申請を承認する)", 
+                options: [
+                    { eng: "I will approve your request.", jpn: "あなたの申請を承認します。" },
+                    { eng: "Your time off is approved.", jpn: "休暇を承認します。" },
+                    { eng: "That's fine, I'll approve those days.", jpn: "大丈夫ですよ、その日程で承認します。" }
                 ] 
             }
         ],
@@ -13900,18 +14046,18 @@ pronunciation: {
             { eng: "Date", jpn: "日付", exEng: "What is your travel date?", exJpn: "あなたの旅行の日はいつですか？" }
         ],
         dialogue: [
-            { speaker: "Agent", eng: "Hello, Global Travel. How can I help you today?", jpn: "こんにちは、グローバルトラベルです。本日はどのようなご用件でしょうか？" },
-            { speaker: "Client", eng: "Hi. <span class='swappable'><i class='grammar-target'>I would like to</i> book a flight</span> to London, please.", jpn: "こんにちは。ロンドンへのフライトを予約したいのですが、お願いします。" },
-            { speaker: "Agent", eng: "Okay. What date do you want to travel?", jpn: "わかりました。どの日付で旅行したいですか？" },
-            { speaker: "Client", eng: "I want to leave next Friday morning.", jpn: "来週の金曜日の朝に出発したいです。" },
-            { speaker: "Agent", eng: "We have a direct flight at 9 AM. The ticket is 500 dollars.", jpn: "午前9時に直行便があります。チケットは500ドルです。" },
-            { speaker: "Client", eng: "That is fine. <span class='swappable'><i class='grammar-target'>Can I</i> choose a window seat?</span>", jpn: "それで結構です。窓側の席を選ぶことはできますか？" },
-            { speaker: "Agent", eng: "Yes, I will reserve a window seat for you.", jpn: "はい、あなたのために窓側の席を予約しておきます。" },
-            { speaker: "Client", eng: "Thank you. <span class='swappable'><i class='grammar-target'>How much</i> luggage <i class='grammar-target'>can I</i> bring?</span>", jpn: "ありがとう。手荷物はどれくらい（いくつ）持っていけますか？" },
-            { speaker: "Agent", eng: "You can bring one large suitcase for free.", jpn: "大きなスーツケースを1つ無料で持っていくことができます。" },
-            { speaker: "Client", eng: "I have two large suitcases.", jpn: "私は大きなスーツケースを2つ持っています。" },
-            { speaker: "Agent", eng: "Then <span class='swappable'>you <i class='grammar-target'>have to</i> pay an extra fee</span> of 50 dollars.", jpn: "それなら、あなたは50ドルの追加料金を支払わなければなりません。" },
-            { speaker: "Client", eng: "Okay, I understand. I will pay with my credit card now.", jpn: "わかりました、理解しました。今クレジットカードで支払います。" }
+            { speaker: "A", eng: "Hello, Global Travel. <span class='swappable'>How can I help you today?</span>", jpn: "こんにちは、グローバルトラベルです。本日はどのようなご用件でしょうか？" },
+            { speaker: "B", eng: "Hi. <span class='swappable'><i class='grammar-target'>I would like to</i> book a flight</span> to London, please.", jpn: "こんにちは。ロンドンへのフライトを予約したいのですが、お願いします。" },
+            { speaker: "A", eng: "Okay. <span class='swappable'>What date do you want to travel?</span>", jpn: "わかりました。どの日付で旅行したいですか？" },
+            { speaker: "B", eng: "I want to leave next Friday morning.", jpn: "来週の金曜日の朝に出発したいです。" },
+            { speaker: "A", eng: "<span class='swappable'>We have a direct flight at 9 AM.</span> The ticket is 500 dollars.", jpn: "午前9時に直行便があります。チケットは500ドルです。" },
+            { speaker: "B", eng: "That is fine. <span class='swappable'><i class='grammar-target'>Can I</i> choose a window seat?</span>", jpn: "それで結構です。窓側の席を選ぶことはできますか？" },
+            { speaker: "A", eng: "Yes, I will reserve a window seat for you.", jpn: "はい、あなたのために窓側の席を予約しておきます。" },
+            { speaker: "B", eng: "Thank you. <span class='swappable'><i class='grammar-target'>How much</i> luggage <i class='grammar-target'>can I</i> bring?</span>", jpn: "ありがとう。手荷物はどれくらい（いくつ）持っていけますか？" },
+            { speaker: "A", eng: "You can bring one large suitcase for free.", jpn: "大きなスーツケースを1つ無料で持っていくことができます。" },
+            { speaker: "B", eng: "<span class='swappable'>I have two large suitcases.</span>", jpn: "私は大きなスーツケースを2つ持っています。" },
+            { speaker: "A", eng: "Then <span class='swappable'>you <i class='grammar-target'>have to</i> pay an extra fee</span> of 50 dollars.", jpn: "それなら、あなたは50ドルの追加料金を支払わなければなりません。" },
+            { speaker: "B", eng: "Okay, I understand. I will pay with my credit card now.", jpn: "わかりました、理解しました。今クレジットカードで支払います。" }
         ],
         dialogueStructure: [
             "Answer phone + Offer help <span class='jpn-text' style='font-weight: normal; color: var(--text-light);'>(電話に出る ＋ 助けを申し出る)</span>",
@@ -13929,27 +14075,67 @@ pronunciation: {
         ],
         expressions: [
             { 
-                category: "1. Making travel requests (旅行の依頼をする)", 
+                category: "1. [A] Greeting a customer at a travel agency (旅行代理店で客を迎える)", 
                 options: [
-                    { eng: "I would like to book a flight.", jpn: "フライトを予約したいのですが。" },
-                    { eng: "I need to buy a plane ticket.", jpn: "飛行機のチケットを買う必要があります。" },
-                    { eng: "Can I reserve a seat to London?", jpn: "ロンドンへの席を予約できますか？" }
+                    { eng: "How can I help you today?", jpn: "本日はどのようなご用件でしょうか？" },
+                    { eng: "Where would you like to travel?", jpn: "どちらへご旅行をお考えですか？" },
+                    { eng: "How may I assist you with your travel plans?", jpn: "ご旅行の計画についてどのようなお手伝いができますか？" }
                 ] 
             },
             { 
-                category: "2. Asking about luggage (手荷物について尋ねる)", 
+                category: "2. [A] Asking for travel dates (旅行の日程を尋ねる)", 
                 options: [
-                    { eng: "How much luggage can I bring?", jpn: "手荷物はどれくらい持っていけますか？" },
-                    { eng: "How many bags are free?", jpn: "バッグはいくつまで無料ですか？" },
-                    { eng: "Is there a weight limit?", jpn: "重量制限はありますか？" }
+                    { eng: "What date do you want to travel?", jpn: "どの日付で旅行したいですか？" },
+                    { eng: "When are you planning to leave?", jpn: "いつ出発されるご予定ですか？" },
+                    { eng: "What day would you like to fly?", jpn: "何曜日のフライトをご希望ですか？" }
                 ] 
             },
             { 
-                category: "3. Asking about seating (座席について尋ねる)", 
+                category: "3. [A] Offering an available flight option (利用可能なフライトを提示する)", 
+                options: [
+                    { eng: "We have a direct flight at 9 AM.", jpn: "午前9時に直行便があります。" },
+                    { eng: "There is a morning flight leaving at 9 AM.", jpn: "午前9時発の朝の便がございます。" },
+                    { eng: "We can book you on the 9 AM flight.", jpn: "午前9時の便でご予約をお取りできます。" }
+                ] 
+            },
+            { 
+                category: "4. [A] Explaining extra baggage charges (超過手荷物料金について説明する)", 
+                options: [
+                    { eng: "You have to pay an extra fee", jpn: "追加料金を支払わなければなりません" },
+                    { eng: "There is an additional charge", jpn: "追加の費用がかかります" },
+                    { eng: "You will need to pay extra", jpn: "追加でお支払いいただく必要があります" }
+                ] 
+            },
+            { 
+                category: "5. [B] Requesting to book a flight (フライトの予約をお願いする)", 
+                options: [
+                    { eng: "I would like to book a flight", jpn: "フライトを予約したいのですが" },
+                    { eng: "I need to buy a plane ticket", jpn: "飛行機のチケットを買う必要があります" },
+                    { eng: "Can I reserve a flight", jpn: "フライトを予約できますか" }
+                ] 
+            },
+            { 
+                category: "6. [B] Asking about seat selection (座席の指定について尋ねる)", 
                 options: [
                     { eng: "Can I choose a window seat?", jpn: "窓側の席を選ぶことはできますか？" },
-                    { eng: "Is an aisle seat available?", jpn: "通路側の席は空いていますか？" },
-                    { eng: "Can I sit in the front?", jpn: "前に座ることはできますか？" }
+                    { eng: "Is a window seat available?", jpn: "窓側の席は空いていますか？" },
+                    { eng: "Could I get a seat by the window?", jpn: "窓際の席をお願いできますか？" }
+                ] 
+            },
+            { 
+                category: "7. [B] Asking about luggage allowances (手荷物の許容量を尋ねる)", 
+                options: [
+                    { eng: "How much luggage can I bring?", jpn: "手荷物はどれくらい持っていけますか？" },
+                    { eng: "How many bags am I allowed to check?", jpn: "荷物はいくつまで無料で預けられますか？" },
+                    { eng: "What is the baggage limit for this flight?", jpn: "この便の手荷物制限はどうなっていますか？" }
+                ] 
+            },
+            { 
+                category: "8. [B] Stating how many bags you have (持っている荷物の数を伝える)", 
+                options: [
+                    { eng: "I have two large suitcases.", jpn: "私は大きなスーツケースを2つ持っています。" },
+                    { eng: "I'm bringing two big bags with me.", jpn: "大きなバッグを2つ持っていく予定です。" },
+                    { eng: "I need to check two suitcases.", jpn: "スーツケースを2つ預ける必要があります。" }
                 ] 
             }
         ],
@@ -14286,32 +14472,11 @@ pronunciation: {
         }
     },
     {
-        id: 105, 
-        chapter: "Chapter 15: Life Goals & Achievements", 
-        type: "speakingtest", 
+        id: 105,
+        chapter: "Chapter 15: Life Goals & Achievements",
+        type: "speakingtest",
         title: "Lesson 105: Speaking Test - A Big Achievement",
         goal: "Describe a big personal or professional achievement using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、個人的または職業上の大きな達成について描写する。)</span>",
-pronunciation: {
-    title: "Pronunciation: Pausing for Impact",
-    eng: "When delivering the final 'Point' of your PREP speech, insert a brief pause just before your most important word to build anticipation and impact.",
-    jpn: "PREP法のスピーチで最後の「要点（Point）」を述べる時、期待感とインパクトを高めるために、最も重要な単語の直前で短いポーズを入れましょう。"
-},
-        vocab: [
-            { eng: "Achievement", jpn: "達成 / 業績", exEng: "Graduating was a big achievement.", exJpn: "卒業したことは大きな達成でした。" },
-            { eng: "Goal", jpn: "目標", exEng: "I reached my final goal.", exJpn: "私は最終目標に到達しました。" },
-            { eng: "Important", jpn: "重要な", exEng: "This test is very important.", exJpn: "このテストはとても重要です。" },
-            { eng: "Hard", jpn: "一生懸命に / 難しい", exEng: "I studied hard every day.", exJpn: "私は毎日一生懸命勉強しました。" },
-            { eng: "Language", jpn: "言語", exEng: "I want to learn a new language.", exJpn: "新しい言語を学びたいです。" },
-            { eng: "Test", jpn: "テスト / 試験", exEng: "I passed the English test.", exJpn: "英語のテストに合格しました。" },
-            { eng: "Score", jpn: "得点 / スコア", exEng: "He got a high score.", exJpn: "彼は高いスコアを取りました。" },
-            { eng: "Practice", jpn: "練習する / 練習", exEng: "You must practice speaking.", exJpn: "話す練習をしなければなりません。" },
-            { eng: "Nervous", jpn: "緊張して", exEng: "I was nervous before the exam.", exJpn: "試験の前、私は緊張していました。" },
-            { eng: "Proud", jpn: "誇りに思う", exEng: "I am proud of my success.", exJpn: "私は自分の成功を誇りに思います。" },
-            { eng: "Confident", jpn: "自信がある", exEng: "I feel more confident now.", exJpn: "今はもっと自信を感じます。" },
-            { eng: "Experience", jpn: "経験 / 体験", exEng: "It was a wonderful experience.", exJpn: "それは素晴らしい経験でした。" },
-            { eng: "Future", jpn: "未来 / 将来", exEng: "This will help my future career.", exJpn: "これは私の将来のキャリアに役立つでしょう。" },
-            { eng: "Support", jpn: "サポート / 支援", exEng: "Thank you for your support.", exJpn: "あなたのサポートに感謝します。" }
-        ],
         prompt: { 
             main: "Describe a big goal you achieved or a proud moment in your life.", 
             bulletPoints: [
@@ -14326,52 +14491,7 @@ pronunciation: {
             jpn: "本日は、私の人生における大きな達成についてお話ししたいと思います。私の達成とは、難しい英語のテストに合格し、非常に高いスコアを取ったことです。\n\nこれは昨年の出来事です。私は転職したかったので、自分の英語スキルを証明する必要がありました。私はこのテストのために6ヶ月間準備しました。毎朝仕事の前に語彙を勉強しました。夕方には、オンラインの先生とスピーキングの練習をしました。時々とても疲れていましたが、決して諦めませんでした。テストの当日、私はとても緊張しました。しかし数週間後、自分の高いスコアを見た時、私は信じられないほど嬉しかったです。私は自分の努力をとても誇りに思いました。\n\nこの達成は私の人生を変えたため、私にとって非常に重要です。良いスコアのおかげで、私は国際的な企業で新しい仕事を見つけました。今では、グローバルなクライアントと話すために毎日英語を使っています。話す時に、はるかに大きな自信を感じます。\n\n私の意見では、難しい目標を設定し、それを達成するために一生懸命働くことが成長するための最良の方法です。この経験は、毎日練習すれば素晴らしい未来を築くことができるということを私に教えてくれました。" 
         },
         homework: {
-            vocab: [
-                { eng: "Career", jpn: "キャリア / 職業", exEng: "He has a successful career.", exJpn: "彼は成功したキャリアを持っています。" },
-                { eng: "Promotion", jpn: "昇進", exEng: "I got a promotion at work.", exJpn: "職場で昇進しました。" },
-                { eng: "Job", jpn: "仕事", exEng: "I found a new job.", exJpn: "新しい仕事を見つけました。" },
-                { eng: "Study", jpn: "勉強する", exEng: "I must study for the exam.", exJpn: "試験のために勉強しなければなりません。" },
-                { eng: "Pass", jpn: "合格する", exEng: "I hope you pass the test.", exJpn: "テストに合格することを願っています。" },
-                { eng: "Fail", jpn: "失敗する / 落ちる", exEng: "Do not be afraid to fail.", exJpn: "失敗することを恐れないでください。" },
-                { eng: "Give up", jpn: "諦める", exEng: "I will never give up.", exJpn: "決して諦めません。" },
-                { eng: "Effort", jpn: "努力", exEng: "It takes a lot of effort.", exJpn: "それには多くの努力が必要です。" },
-                { eng: "Success", jpn: "成功", exEng: "We celebrate your success.", exJpn: "あなたの成功を祝います。" },
-                { eng: "Skill", jpn: "スキル / 技能", exEng: "Cooking is a useful skill.", exJpn: "料理は役立つスキルです。" },
-                { eng: "Time", jpn: "時間", exEng: "It takes a lot of time.", exJpn: "多くの時間がかかります。" },
-                { eng: "Money", jpn: "お金", exEng: "I want to save money.", exJpn: "お金を貯めたい（節約したい）です。" },
-                { eng: "Happy", jpn: "幸せな", exEng: "I feel very happy today.", exJpn: "今日はとても幸せな気分です。" },
-                { eng: "Challenge", jpn: "課題 / 挑戦", exEng: "This is a big challenge.", exJpn: "これは大きな挑戦です。" }
-            ],
-            writingTask: { promptEng: "Write your own short speech describing a big goal you achieved or a proud moment. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが達成した大きな目標や誇りに思う瞬間を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" },
-            clickingGamesTitle: "Task 3: Grammar Review (Lessons 99-104)",
-            clickingGamesDesc: "Translate the 20 sentences to review the grammar from the previous lessons.",
-            clickingGames: [
-                { prompt: "私はたいてい午後5時まで働きます。", target: "I usually work until 5 pm.", words: ["I", "usually", "work", "until", "5", "pm."] },
-                { prompt: "彼女は映画を見るのを楽しんでいます。", target: "She enjoys watching movies.", words: ["She", "enjoys", "watching", "movies."] },
-                { prompt: "私は毎日遅くまで働くのにうんざりしています（疲れています）。", target: "I am tired of working late every day.", words: ["I", "am", "tired", "of", "working", "late", "every", "day."] },
-                { prompt: "彼は時間を管理するのが得意です。", target: "He is good at managing his time.", words: ["He", "is", "good", "at", "managing", "his", "time."] },
-                { prompt: "数日お休みをいただきたいのですが。", target: "I would like to take a few days off.", words: ["I", "would", "like", "to", "take", "a", "few", "days", "off."] },
-                { prompt: "会議があるため行けません。", target: "I cannot come because I have a meeting.", words: ["I", "cannot", "come", "because", "I", "have", "a", "meeting."] },
-                { prompt: "ケンに私のクライアントの対応をお願いするつもりです。", target: "I will ask Ken to handle my clients.", words: ["I", "will", "ask", "Ken", "to", "handle", "my", "clients."] },
-                { prompt: "あなたにメールを送ります。", target: "I will send you an email.", words: ["I", "will", "send", "you", "an", "email."] },
-                { prompt: "話すことは読むことよりも重要です。", target: "Speaking is more important than reading.", words: ["Speaking", "is", "more", "important", "than", "reading."] },
-                { prompt: "英語は最も人気のある言語です。", target: "English is the most popular language.", words: ["English", "is", "the", "most", "popular", "language."] },
-                { prompt: "多くの学生が語学テストに合格するために一生懸命勉強します。", target: "Many students study hard to pass language tests.", words: ["Many", "students", "study", "hard", "to", "pass", "language", "tests."] },
-                { prompt: "家賃はいくらですか？", target: "How much is the rent?", words: ["How", "much", "is", "the", "rent?"] },
-                { prompt: "これを試着してもいいですか？", target: "Can I try this on?", words: ["Can", "I", "try", "this", "on?"] },
-                { prompt: "今日は家にいなければなりません（have to）。", target: "I have to stay home today.", words: ["I", "have", "to", "stay", "home", "today."] },
-                { prompt: "会社はたくさんのお金を失うでしょう。", target: "The company will lose a lot of money.", words: ["The", "company", "will", "lose", "a", "lot", "of", "money."] },
-                { prompt: "一部の労働者は外国へ旅行する予定です。", target: "Some workers are going to travel to foreign countries.", words: ["Some", "workers", "are", "going", "to", "travel", "to", "foreign", "countries."] },
-                { prompt: "もし明日雨が降れば、私たちは家にいます。", target: "If it rains tomorrow, we will stay home.", words: ["If", "it", "rains", "tomorrow,", "we", "will", "stay", "home."] },
-                { prompt: "彼が電話してきた時、私は昼食を食べていました。", target: "I was eating lunch when he called.", words: ["I", "was", "eating", "lunch", "when", "he", "called."] },
-                { prompt: "騒音がうるさすぎます。", target: "The noise is too loud.", words: ["The", "noise", "is", "too", "loud."] },
-                { prompt: "何も準備ができていません。", target: "Nothing is ready.", words: ["Nothing", "is", "ready."] }
-            ],
-            extendedReading: {
-                title: "Task 4: Extended Reading (The Power of Setting Goals)",
-                eng: "Throughout history, highly successful people have shared one common habit: they set clear goals for their future. A goal is a specific target that you want to achieve. Whether you are learning a new language, trying to get a promotion at work, or saving money to buy a house, a clear goal gives your life direction. Without a goal, it is very easy to waste time. You might spend your weekends watching television or playing video games instead of building new skills. \n\nHowever, setting a goal is only the first step. The true challenge is staying motivated when the work becomes difficult. Many people give up because they expect quick results. If they study English for a week and cannot speak fluently, they feel disappointed and stop trying. To succeed, you must understand that big achievements require patience and daily effort. You should break your massive goal into small, simple tasks. For example, instead of saying, \"I will learn English,\" you should say, \"I will learn five new vocabulary words every morning before breakfast.\" Small wins give your brain the energy to keep going.\n\nFinally, when you actually reach your goal, it is extremely important to pause and celebrate. You should look back at the difficult journey and feel proud of your hard work. Sharing your success with your friends and family makes the experience even more rewarding. Achieving a goal does not just give you a new skill or a better job; it changes your personality. It proves to yourself that you are a strong, capable person. This new confidence will help you face the next challenge in your life with a brave smile.",
-                jpn: "歴史を通じて、非常に成功した人々は一つの共通の習慣を共有してきました。それは、自分の未来のために明確な目標を設定するということです。目標とは、あなたが達成したい具体的なターゲット（的）のことです。新しい言語を学ぶことであれ、職場で昇進しようとすることであれ、家を買うためにお金を節約することであれ、明確な目標はあなたの人生に方向性を与えます。目標がなければ、時間を無駄にするのはとても簡単です。新しいスキルを築く代わりに、週末をテレビを見たりビデオゲームをしたりして過ごしてしまうかもしれません。\n\nしかし、目標を設定することは最初のステップにすぎません。本当の課題は、仕事が困難になった時にモチベーションを保ち続けることです。多くの人がすぐに結果が出ることを期待するため、諦めてしまいます。もし彼らが1週間英語を勉強して流暢に話せなければ、がっかりして努力をやめてしまいます。成功するためには、大きな達成には忍耐と日々の努力が必要であることを理解しなければなりません。あなたは自分の巨大な目標を、小さくシンプルなタスクに分割すべきです。例えば、「私は英語を学ぶ」と言う代わりに、「私は毎朝朝食の前に5つの新しい語彙を学ぶ」と言うべきです。小さな勝利は、あなたの脳に前進し続けるためのエネルギーを与えてくれます。\n\n最後に、実際に目標に到達した時、立ち止まって祝うことが極めて重要です。あなたは困難だった道のりを振り返り、自分の懸命な努力を誇りに思うべきです。自分の成功を友人や家族と共有することは、その経験をさらにやりがいのあるものにします。目標を達成することは、単に新しいスキルやより良い仕事を与えるだけではなく、あなたの性格（人格）を変えるのです。それはあなた自身に、あなたが強く有能な人間であることを証明します。この新しい自信は、あなたが人生の次の課題に勇敢な笑顔で立ち向かうのを助けてくれるでしょう。"
-            }
+            writingTask: { promptEng: "Write your own short speech describing a big goal you achieved or a proud moment. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが達成した大きな目標や誇りに思う瞬間を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
         }
     }
 
