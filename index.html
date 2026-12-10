@@ -2424,7 +2424,7 @@
             (expressions || []).forEach(exp => {
                 const clean = stripHtmlTags(exp.eng).trim();
                 const key = clean.toLowerCase();
-                if (clean && !seen.has(key) && wheelItems.length < 20) {
+                if (clean && !seen.has(key) && wheelItems.length < 15) {
                     seen.add(key);
                     wheelItems.push({ ...exp, cleanEng: clean });
                 }
