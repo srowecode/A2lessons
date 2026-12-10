@@ -1061,16 +1061,16 @@ pronunciation: {
 },
         introArticle: [
             {
-    "eng": "Shopping is important for our lives. Today, we can buy things in a shop or online. Both ways have good and bad points. Online shopping is very popular now. It is fast and easy. You can buy things while sitting on your sofa. You don't have to carry heavy bags, and things are often cheap. But online shopping has problems. You cannot touch the things. Sometimes clothes are too big or small, so you have to send them back.",
-    "jpn": "買い物は私たちの生活に大切です。今日、私たちはお店かオンラインで物を買うことができます。両方の方法に良い点と悪い点があります。オンラインショッピングは今とても人気があります。速くて簡単です。ソファに座りながら買い物ができます。重い袋を持つ必要がなく、値段もしばしば安いです。しかし、オンラインショッピングには問題があります。物に触ることができません。時々、服が大きすぎたり小さすぎたりして、送り返さなければなりません。"
+    "eng": "I do a lot of online shopping these days. It is really fast and easy. I can buy things while sitting on my sofa, so I never have to carry heavy bags, and prices are often cheap. Still, there are problems. I can't touch the items before buying. Sometimes clothes don't fit right, and I have to send them back.",
+    "jpn": "最近はオンラインショッピングをよくします。すごく速くて簡単です。ソファに座ったまま買えるので、重い袋を持たなくていいし、値段もよく安いです。でも、問題もあります。買う前に物に触れません。時々、服のサイズが合わなくて、送り返さないといけません。"
   },
   {
-    "eng": "Going to a real shop is different. Many people like real shops. In a shop, you can try on clothes. You can touch them and see the real color. You can ask a shop worker for help. Also, you get the thing right away after you pay. You do not wait for a truck. But going to a shop takes a lot of time. Shops are very busy on weekends.",
-    "jpn": "実際のお店に行くのは違います。多くの人は実際のお店が好きです。お店では服を試着できます。触ってみて、本当の色を見ることができます。店員に助けを求めることもできます。また、お金を払った後、すぐに物をもらえます。トラックを待つ必要はありません。しかし、お店に行くのはたくさんの時間がかかります。週末はお店がとても混んでいます。"
+    "eng": "I still like going to a real shop. In a store, I can try on clothes and see the true color. If I need help, I can just ask a worker. Best of all, I take my things home right after I pay—no waiting for a delivery truck! Of course, it takes time, and weekend crowds can be a lot.",
+    "jpn": "私はやっぱり実際のお店に行くのが好きです。お店なら服を試着できるし、本当の色も見えます。手伝ってほしいときは、店員さんに聞くだけでいいです。一番いいのは、払ったあとすぐに物を持って帰れることですね。配達トラックを待つ必要がありません！もちろん時間はかかるし、週末の人混みは大変ですけど。"
   },
   {
-    "eng": "People use both ways to shop. Online shopping is good for heavy things like water. Real shops are better for fresh food or expensive clothes. Supermarkets are mixing both ways. Now you can buy food online and get it at the shop. Shopping is changing fast. In the future, shopping will be easier and faster for everyone.",
-    "jpn": "人々は買い物のために両方の方法を使います。水のような重い物には、オンラインショッピングが良いです。新鮮な食べ物や高い服には、実際のお店がより適しています。スーパーマーケットは両方の方法を混ぜています。今ではオンラインで食べ物を買って、お店で受け取ることもできます。買い物は速く変わっています。将来、買い物は誰にとってももっと簡単で速くなるでしょう。"
+    "eng": "I use both ways, depending on what I need. Online is great for heavy things like water bottles, while real shops are better for fresh food or expensive clothes. Many supermarkets mix both now—you can order online and pick it up at the store. Shopping is changing fast, and I think it will get even easier for all of us.",
+    "jpn": "私は買う物によって両方の方法を使います。水のような重い物にはネットが便利ですが、新鮮な食べ物や高い服は実際のお店がいいですね。今は両方を組み合わせるスーパーも多いです。ネットで買ってお店で受け取れます。買い物はどんどん変わっていて、みんなにとってこれからもっと簡単になると思います。"
   }
         ],
         discussionTopics: [
@@ -1405,16 +1405,16 @@ pronunciation: {
   },
   "introArticle": [
     {
-      "eng": "How we pay for things is changing quickly. In the past, people only used cash. Today, we have many choices. Cash is still good for small things, but credit cards are very popular. Using a card is usually faster than counting coins.",
-      "jpn": "私たちの支払い方法は急速に変化しています。昔は、人々は現金だけを使っていました。今日、私たちには多くの選択肢があります。現金は今でも小さな買い物には良いですが、クレジットカードはとても人気があります。カードを使うことは通常、硬貨を数えるよりも速いです。"
+      "eng": "I still carry physical money when I travel. Using cash is easy because small shops always take it. However, heavy coins in my pockets are annoying, and getting change at busy stores can be slow. Payment problems happen sometimes too. Extra fees make me angry when I buy things online. Also, a lost wallet is a big worry for me on trips. I try to keep a little cash in my bag and some in my coat, so I do not have a problem if my phone has a dead phone battery or I lose my bag.",
+      "jpn": "旅行のときは今でも現金を持ち歩いています。小さな店ならどこでも現金を受け付けてくれるので、使うのは簡単です。しかし、ポケットの中の重い小銭は煩わしいですし、混雑しているお店で釣り銭をもらうのに時間がかかることもあります。支払いでトラブルが起こることもあります。オンラインショッピングの際、追加手数料がかかるのは腹立たしいです。また、旅行中に財布をなくしてしまうのは、私にとって大きな心配事です。バッグとコートのポケットにそれぞれ少額の現金を分けて入れておくようにしています。そうすれば、スマホのバッテリーが切れたり、バッグを紛失したりしても、問題になりません。"
     },
     {
-      "eng": "Smartphone apps like PayPay are also famous now. You do not need a wallet. You just scan a QR code with your phone. Many people think paying with a smartphone is better than carrying heavy money. It is very convenient.",
-      "jpn": "PayPayのようなスマートフォンのアプリも今では有名です。財布は必要ありません。スマートフォンでQRコードをスキャンするだけです。多くの人は、スマートフォンで支払う方が重いお金を持ち歩くよりも良いと考えています。とても便利です。"
+      "eng": "I use cards for most of my shopping. Tapping a card is quick, and credit cards are helpful for big things. I like getting points and miles too, because I can use them later. Splitting the bill with friends is common when we eat out. Paying together is easy at small places, but calculating the cost can be slow when people order different dishes. After we check the total, sending money online is fast and simple. We do not need to find small bills at the table, and everyone pays their part quickly.",
+      "jpn": "私は買い物のほとんどをカードで済ませています。カードをタップするだけで素早く支払いが済みますし、高額な買い物にはクレジットカードが便利です。ポイントやマイルが貯まるのも気に入っています。後で使えるからです。外食の際、友人と割り勘にするのはよくあることです。小さな店なら一緒に支払うのは簡単ですが、注文した料理が人それぞれ違うと、割り勘の計算に時間がかかってしまうことがあります。合計金額を確認した後、オンラインで送金すれば、素早く簡単に済みます。テーブルで小銭を探す必要もなく、みんなが自分の分をすぐに支払うことができます。"
     },
     {
-      "eng": "Online shopping has different rules. You can use a credit card, but you can also use a bank transfer. Another choice is cash on delivery, or COD. This means you pay the driver when the box arrives. Knowing your choices makes shopping easier.",
-      "jpn": "オンラインショッピングには異なるルールがあります。クレジットカードも使えますが、銀行振込も使えます。もう一つの選択肢は代金引換（代引き）、つまりCODです。これは箱が届いた時に運転手に支払うという意味です。選択肢を知ることで、買い物がもっと簡単になります。"
+      "eng": "Smartphone apps are my favorite way to pay now. PayPay and Apple Pay are great when no wallet needed feels easier. Scanning QR codes takes only a second in many shops. For online payments, I use bank transfers for rent and bills. Cash on delivery is nice when I order from a new site. Security matters a lot when I put my details online. Still, app payments fail with a dead phone battery, so I sometimes bring a card just in case. It helps me feel safe when I go out alone.",
+      "jpn": "今はスマホアプリでの支払いが一番好きです。財布が不要で手軽なPayPayやApple Payは本当に便利です。多くの店舗では、QRコードをスキャンするだけで、ほんの1秒で支払いが完了します。オンライン決済では、家賃や公共料金の支払いに銀行振込を利用しています。初めて利用するサイトで注文する時は、代金引換が便利です。オンラインで個人情報を入力する際は、セキュリティが特に重要です。とはいえ、スマホのバッテリーが切れるとアプリでの支払いができないこともあるので、念のためカードを持ち歩くこともあります。一人で外出する時、そうすることで安心感を得られます。"
     }
   ],
   "discussionTopics": [
@@ -1750,16 +1750,16 @@ pronunciation: {
 },
         introArticle: [
         {
-    "eng": "Walking in a shopping mall is fun. Before you go in a store, you see the big windows. Store managers spend a lot of time and money on these windows. They use bright lights, colorful posters, and dolls to show their best clothes. A good window makes the clothes look great. It says, 'Come inside!' When you see a beautiful window, the clothes look like magic.",
-    "jpn": "ショッピングモールを歩くのは楽しいです。お店に入る前に、大きな窓が見えます。店長はこれらの窓にたくさんの時間とお金を使います。彼らは一番良い服を見せるために、明るいライトやカラフルなポスター、人形を使います。良い窓は服をとても良く見せます。それは「中に入って！」と言っているようです。きれいな窓を見ると、服が魔法のように見えます。"
+    "eng": "I really enjoy window shopping in the city after work. Bright lights in shop windows make the clothes look fun and easy to see from the street. Mannequins wearing new outfits also give me good ideas when I do not know what to wear. Sometimes I stop for ten minutes just to look at the display. About color choices, I usually pick dark colors for work because they look neat and simple. On sunny weekends, I prefer bright colors like blue or yellow. I think wearing color is a nice way of expressing feelings without speaking.",
+    "jpn": "仕事帰りに街でウィンドウショッピングをするのが本当に楽しいです。ショーウィンドウの明るい照明のおかげで、通りからでも服が楽しそうで、見やすくなっています。新しい服を着たマネキンを見ると、何を着ようか迷った時に良いヒントが得られます。時には、ディスプレイを見るためだけに10分ほど立ち止まってしまうこともあります。色の選び方については、仕事ではすっきりとしてシンプルに見えるので、たいてい暗い色を選びます。晴れた週末には、青や黄色のような明るい色が好きです。色を着ることは、言葉を使わずに気持ちを表現する素敵な方法だと思います。"
   },
   {
-    "eng": "Inside the store, the colors and shapes of clothes are very important. People wear clothes to show who they are. Some people love bright colors like yellow and pink. These colors make them feel happy. Other people like dark colors like black and blue. Dark colors look good for work. The shape of clothes changes how you look, too. Big clothes are comfortable for the weekend. Tight clothes are good for a business meeting or a nice dinner.",
-    "jpn": "お店の中では、服の色と形がとても大切です。人は自分がどんな人かを見せるために服を着ます。黄色やピンクのような明るい色が好きな人もいます。これらの色は楽しい気分にさせます。黒や青のような暗い色が好きな人もいます。暗い色は仕事にぴったりです。服の形も見た目を変えます。大きな服は週末に着るのに楽です。ぴったりした服は、仕事の会議や素敵な夕食に良いです。"
+    "eng": "For clothes shapes, I like big clothes when I go on a trip or stay at home. Tight clothes do not feel good after a long day at work. Finding my own look takes time, so I try many shirts and pants until one feels nice. When my clothes match my mood, I feel happy and sure of myself at work and with friends. I often do not care about trends because popular clothes do not always fit me. A simple shirt I like is better than a new style I do not like.",
+    "jpn": "服のシルエットについては、旅行や家でくつろぐときはゆったりとした服が好きです。仕事で長い一日を過ごした後、きつい服を着ていると気分が良くありません。自分に似合うスタイルを見つけるには時間がかかるので、着心地が良いと感じるものが見つかるまで、たくさんのシャツやパンツを試着しています。服が自分の気分に合っていると、仕事でも友人との時間でも、幸せで自信が持てます。流行にはあまりこだわらないことが多いです。人気の服が必ずしも自分に似合うとは限らないからです。気に入らない新しいスタイルよりも、自分が好きなシンプルなシャツの方がいいのです。"
   },
   {
-    "eng": "Fashion changes all the time. Clothes that are popular today might not be popular next year. But finding your own style is the most important thing. You do not have to buy all the new clothes. You should buy clothes that make you feel good. When you wear clothes you like, you feel happy. Next time you walk by a store, look at the window. Think about the colors and shapes, and choose the best style for you.",
-    "jpn": "ファッションはいつも変わります。今日人気の服が、来年には人気がなくなるかもしれません。でも、自分のスタイルを見つけることが一番大切です。新しい服を全部買う必要はありません。自分がいい気分になる服を買うべきです。好きな服を着ると、幸せな気持ちになります。今度お店の前を歩くときは、窓を見てください。色や形について考えて、あなたにとって一番のスタイルを選んでください。"
+    "eng": "I wear different clothes for different occasions in my week. For business meetings, I wear a clean shirt and dark pants. Weekend relaxing is great in a soft top and old jeans. For nice dinners, I wear a nice jacket and good shoes. I think about fast fashion a lot now. Cheap clothes help when I have little money, and styles are changing quickly. Throwing things away after one or two uses is not good. I try to keep my clothes for a long time and use them well.",
+    "jpn": "私は週のさまざまな場面に合わせて、着る服を変えています。ビジネスミーティングの時は、清潔なシャツと濃い色のズボンを着ます。週末のくつろぎの時間には、柔らかいトップスと古着のジーンズがぴったりです。素敵なディナーの時は、おしゃれなジャケットと上質な靴を履きます。最近はファストファッションについてよく考えます。お金がない時には安い服は助かりますし、流行もめまぐるしく変わります。1、2回着ただけで捨ててしまうのは良くないと思います。私は服を長く大切に使おうと心がけています。"
   }
         ],
         discussionTopics: [
@@ -2069,12 +2069,12 @@ pronunciation: {
         jpn: "テクノロジーはとても速く変化します。今日の私たちの仕事は過去とは違います。1990年代、オフィスには高速インターネットやスマートフォンはありませんでした。人々は机の上で大きくて重いコンピューターを使っていました。これらの古いコンピューターはとても遅かったです。多くのデータを保存できませんでした。働く人たちは小さなプラスチックのディスクにファイルを保存しました。ディスクをなくすと、仕事のデータもなくなりました。今日、私たちはすべてをインターネット上に保存するので、ファイルは安全です。"
     },
     {
-        eng: "Talking to people was also slower. Before email, people wrote letters on paper. They sent them by fax. It took a long time to send a message to another country. In the past, people could not work from home. To talk to your team, you had to go to the office. Today, we use video calls. We can see and talk to people anywhere. Work is much easier now.",
-        jpn: "人と話すことももっと遅かったです。メールができる前、人々は紙に手紙を書きました。彼らはそれをFAXで送りました。他の国にメッセージを送るには長い時間がかかりました。昔は、家で働くことができませんでした。チームと話すためには、オフィスに行かなければなりませんでした。今日、私たちはビデオ通話を使います。どこにいる人とも顔を見て話すことができます。今は仕事がずっと簡単です。"
+        eng: "In the past, messaging people was much slower. Before email, people wrote letters on paper or they sent them by fax. It took a long time to send a message to another country. In the past, people could not work from home either. To talk to your team, you had to go to the office. Today, we use video calls. We can see and talk to people anywhere. Work is much easier now.",
+        jpn: "かつては、人との連絡ははるかに時間がかかっていました。電子メールが登場する前は、人々は紙に手紙を書いたり、ファックスで送ったりしていました。海外にメッセージを送るには、とても時間がかかりました。また、かつては在宅勤務もできませんでした。チームと話し合うには、オフィスに出向かなければなりませんでした。今日では、ビデオ通話を利用しています。どこにいても相手の顔を見ながら話すことができます。今では仕事がずっと楽になりました。"
     },
     {
-        eng: "Making software was harder in the past. Programmers wrote long code without smart tools. If there was a mistake, it took days or weeks to find it. They read big books to learn. Now, they can search the internet and find answers very fast. Modern tools are great, but some older workers say the past was better. They think life was simpler because people did not always look at screens. It is interesting to see how things have changed.",
-        jpn: "昔は、ソフトウェアを作るのももっと難しかったです。プログラマーは便利なツールなしで長いコードを書きました。間違いがあると、それを見つけるのに何日も、何週間もかかりました。彼らは学ぶために大きな本を読みました。今では、インターネットを検索してとても速く答えを見つけることができます。現代のツールは素晴らしいですが、昔の方が良かったと言う年配の労働者もいます。人々がいつも画面を見ていなかったので、生活がもっとシンプルだったと考えています。物事がどのように変わったかを見るのは面白いです。"
+        eng: "Making software was harder in the past. Programmers wrote code without smart tools. If there was a mistake, it took days or weeks to find it. They read big books to learn about new topics. Now, they can search the internet and find answers very fast. Modern tools are great, but some older workers say the past was better. They think life was simpler because people did not always look at screens. It is interesting to see how things have changed.",
+        jpn: "かつてはソフトウェアの開発はもっと大変でした。プログラマーたちは、便利なツールがない中でコードを書いていました。間違いがあった場合、それを発見するのに数日あるいは数週間もかかっていました。新しいことを学ぶには、分厚い本を読まなければなりませんでした。今では、インターネットで検索すれば、すぐに答えが見つかります。現代のツールは素晴らしいものですが、年配の従業員の中には、昔の方が良かったと言う人もいます。彼らは、人々がいつも画面を見ているわけではなかったため、生活がもっとシンプルだったと考えています。物事がどのように変化してきたかを見るのは興味深いことです。"
     }
         ],
         discussionTopics: [
