@@ -146,12 +146,12 @@ introArticle: [
             }
         ],
 expressions: [
-            { eng: "Usually...", jpn: "たいてい...", exampleEng: "Usually, I arrive at 9 AM.", exampleJpn: "たいてい、私は午前9時に到着します。" },
-            { eng: "Actually...", jpn: "実は...", exampleEng: "Actually, I don't like open offices.", exampleJpn: "実は、私はオープンオフィスが好きではありません。" },
-            { eng: "Normally...", jpn: "普段は...", exampleEng: "Normally, I don't check emails at night.", exampleJpn: "普段は、夜にメールをチェックしません。" },
-            { eng: "Most of the time...", jpn: "ほとんどの場合...", exampleEng: "Most of the time, I like working alone.", exampleJpn: "ほとんどの場合、私は一人で働くのが好きです。" },
-            { eng: "Especially...", jpn: "特に...", exampleEng: "I like writing code, especially at night.", exampleJpn: "私はコードを書くのが好きです、特に夜が。" }
-        ],        homework: {
+    { eng: "Usually...", jpn: "普段は...", exampleEng: "Usually, I arrive at 9 AM.", exampleJpn: "普段は、私は午前9時に到着します。" },
+    { eng: "for example", jpn: "たとえば...", exampleEng: "For example, I like working from home on Fridays.", exampleJpn: "たとえば、私は金曜日に在宅勤務をするのが好きです。" },
+    { eng: "Firstly (giving reason)", jpn: "まず第一に...", exampleEng: "Firstly, it saves commuting time.", exampleJpn: "まず第一に、通勤時間を節約できます。" },
+    { eng: "Secondly (giving reason)", jpn: "第二に...", exampleEng: "Secondly, I can focus better at home.", exampleJpn: "第二に、家でより集中できます。" },
+    { eng: "Finally (giving reason)", jpn: "最後に...", exampleEng: "Finally, it helps me keep a better work-life balance.", exampleJpn: "最後に、それがワークライフバランスの維持に役立ちます。" }
+],       homework: {
             vocab: [
 { eng: "Take sick leave", jpn: "病欠を取る", exEng: "He had a fever, so he took sick leave.", exJpn: "彼は熱があったので病欠を取りました。" },
             { eng: "Go on vacation", jpn: "休暇に出かける", exEng: "My manager is going on vacation next week.", exJpn: "私のマネージャーは来週休暇に出かけます。" },
@@ -487,13 +487,13 @@ introArticle: [
                 ] 
             }
         ],
-        expressions: [
-            { eng: "when compared to", jpn: "〜と比べると", exampleEng: "When compared to working from home, going to an office is more expensive.", exampleJpn: "在宅勤務と比べると、オフィスに出勤するほうが費用がかさむ。" },
-            { eng: "If you ask me", jpn: "私に言わせれば", exampleEng: "If you ask me, this task is harder than the last one.", exampleJpn: "私としては、この課題は前回のものより難しいと思います。" },
-            { eng: "On the other hand...", jpn: "その一方で...", exampleEng: "Remote work is cheap. On the other hand, it is lonely.", exampleJpn: "リモートワークは安いです。その一方で、孤独です。" },
-            { eng: "In comparison...", jpn: "それに比べて / 比較すると...", exampleEng: "In comparison, the office is very loud.", exampleJpn: "それに比べて、オフィスはとてもうるさいです。" },
-            { eng: "Personally...", jpn: "個人的には...", exampleEng: "Personally, I prefer working from home.", exampleJpn: "個人的には、在宅で働く方が好きです。" }
-        ],
+expressions: [
+    { eng: "so that", jpn: "〜できるように", exampleEng: "I finish my tasks early so that I can leave on time.", exampleJpn: "定時に帰れるように、早めに仕事を終わらせます。" },
+    { eng: "so", jpn: "だから / それで", exampleEng: "It started raining, so I worked from home.", exampleJpn: "雨が降り始めたので、在宅で働きました。" },
+    { eng: "because of this", jpn: "このため", exampleEng: "The train was delayed; because of this, I arrived late.", exampleJpn: "電車が遅れました。このため、到着が遅れました。" },
+    { eng: "if (will)", jpn: "もし〜するなら", exampleEng: "If I finish early, I will go for a walk.", exampleJpn: "早く終わったら、散歩に行きます。" },
+    { eng: "before / after", jpn: "〜の前に / 〜の後に", exampleEng: "I check messages before lunch and review notes after meetings.", exampleJpn: "昼食の前にメッセージを確認し、会議の後にメモを見直します。" }
+],
         homework: {
             vocab: [
                 { eng: "Make a to-do list", jpn: "やることリストを作る", exEng: "Making a to-do list helps me remember my tasks.", exJpn: "やることリストを作ると、自分のタスクを覚えておくのに役立ちます。" },
@@ -774,7 +774,7 @@ pronunciation: {
         { "eng": "5. What is the easiest way to commute on a rainy day?", "jpn": "5. 雨の日に通勤するのに最も簡単な方法は何ですか？" },
         { "eng": "6. In your opinion, what is the worst thing about traffic?", "jpn": "6. あなたの意見では、交通渋滞の最悪なところは何ですか？" },
         { "eng": "7. Is walking the best way to travel for short distances?", "jpn": "7. 短い距離を移動するのに、歩くことは最も良い方法ですか？" },
-        { "eng": "8. What is the longest trip you take every week?", "jpn": "8. あなたが毎週する移動の中で最も長いものは何ですか？" },
+        { "eng": "8. Explain step by step how you get to work.", "jpn": "8. 職場までの行き方を、順を追って説明してください。" },
         { "eng": "9. Which station is the largest near your house?", "jpn": "9. あなたの家の近くで最も大きい駅はどれですか？" },
         { "eng": "10. How do you find the best route to a new place?", "jpn": "10. 新しい場所へ行くための最も良いルートをどのように見つけますか？" }
     ],
@@ -830,13 +830,13 @@ pronunciation: {
             ] 
         }
     ],
-    "expressions": [
-        { "eng": "I think...", "jpn": "〜だと思います...", "exampleEng": "I think the train is the fastest.", "exampleJpn": "電車が一番速いと思います。" },
-        { "eng": "Definitely...", "jpn": "絶対に... / 間違いなく...", "exampleEng": "Riding a bike is definitely the cheapest.", "exampleJpn": "自転車に乗るのは間違いなく一番安いです。" },
-        { "eng": "That's why...", "jpn": "だから... / そのため...", "exampleEng": "The bus is slow. That's why I walk.", "exampleJpn": "バスは遅いです。だから私は歩きます。" },
-        { "eng": "So...", "jpn": "だから... / それで...", "exampleEng": "Traffic is bad, so I take the train.", "exampleJpn": "渋滞がひどいので、私は電車に乗ります。" },
-        { "eng": "The truth is...", "jpn": "実は... / 本当のところは...", "exampleEng": "The truth is, driving is the most comfortable.", "exampleJpn": "実のところ、車の運転が一番快適です。" }
-    ],
+"expressions": [
+    { "eng": "I think...", "jpn": "〜だと思います...", "exampleEng": "I think the train is the fastest.", "exampleJpn": "電車が一番速いと思います。" },
+    { "eng": "first", "jpn": "まず...", "exampleEng": "First, I check my schedule in the morning.", "exampleJpn": "まず、朝にスケジュールを確認します。" },
+    { "eng": "then", "jpn": "それから...", "exampleEng": "Then, I reply to urgent messages.", "exampleJpn": "それから、緊急のメッセージに返信します。" },
+    { "eng": "next", "jpn": "次に...", "exampleEng": "Next, I prepare materials for the meeting.", "exampleJpn": "次に、会議の資料を準備します。" },
+    { "eng": "That's why...", "jpn": "だから... / そのため...", "exampleEng": "The bus is slow. That's why I walk.", "exampleJpn": "バスは遅いです。だから私は歩きます。" }
+],
     "homework": {
         "vocab": [
           { eng: "Lock the door", jpn: "ドアに鍵をかける", exEng: "The last person to leave must lock the door.", exJpn: "最後に帰る人はドアに鍵をかけなければなりません。" },																									
@@ -1030,7 +1030,7 @@ pronunciation: {
         chapter: "Chapter 1: Everyday Office Routines",
         type: "speakingtest",
         title: "Lesson 007: Speaking Test - A good routine",
-        goal: "Prepare and deliver a short speech about your routine using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を用いて、自分の日課について短いスピーチを準備し、発表してください。。)</span>",
+        goal: "Prepare and deliver a short speech about your routine. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(自分の日課について短いスピーチを準備し、発表してください。)</span>",
         prompt: { 
  main: "Describe a daily routine or habit that you have.", 
             bulletPoints: [
@@ -1041,11 +1041,11 @@ pronunciation: {
             ] 
         },
         exampleSpeech: { 
-            eng: "Today, I want to talk about my daily routine. Usually, I wake up early and do some simple exercises. Then, I prepare a healthy breakfast. I eat eggs and drink hot coffee.\n\nI always do this every morning at 7 o'clock, before I leave my house. It takes about 45 minutes. At first, it was difficult to change my habit. But now, I feel very relaxed and positive when I do this activity. The morning is quiet and peaceful.\n\nThis routine is very useful for me because it gives me energy. Before, I was often tired and stressed. Now, I feel comfortable and ready for the day. For example, yesterday I had a busy meeting, but I felt strong because of my healthy morning lifestyle.\n\nI believe having a good routine is very important.", 
-            jpn: "今日は、私の毎日のルーティンについて話したいと思います。普段、私は早く起きて、簡単な運動をします。それから、健康的な朝食を準備します。卵を食べて、温かいコーヒーを飲みます。\n\n私はいつも毎朝7時、家を出る前にこれをします。だいたい45分かかります。最初は、習慣を変えるのは難しかったです。でも今は、この活動をしているとき、とてもリラックスして前向きな気持ちになります。朝は静かで穏やかです。\n\nこのルーティンは私にエネルギーをくれるので、とても役に立ちます。以前は、よく疲れてストレスを感じていました。今は、心地よく、1日の準備ができたと感じます。例えば、昨日は忙しい会議がありましたが、健康的な朝のライフスタイルのおかげで元気でした。\n\n良いルーティンを持つことはとても大切だと信じています。" 
+            eng: "I'd like to talk about how I relax. I have a special habit that helps me relax after a busy day. My daily habit is reading manga and drinking hot green tea on my sofa. I like to read different manga. I'm reading three manga at the moment: One Piece, Bleach, and Naruto. Every evening, first, I make a cup of green tea in the kitchen. Then, I sit on my comfortable sofa and open my manga. I do this every single night at 9:30 PM, right before I go to bed. Next, I put my phone in another room so I do not look at messages. I usually read for about thirty minutes, from 9:30 PM to 10:00 PM. Finally, at 10:00 PM, I close my book, wash my tea cup, and go to sleep. During this time, I feel very calm, happy, and relaxed. The house is dark and quiet, so I feel safe and peaceful. Because of this, I can forget about my work tasks and daily problems for a little while. This routine is very important for my lifestyle for three reasons. Firstly, it helps me go to sleep much faster. If I read before bed, I usually go to sleep very quickly. If I don't read, it sometimes takes me one hour or more to go to sleep. Secondly, I look at screens less, so my eyes can rest well at night. Finally, reading every day helps me learn new words. For example, last week I found three useful words in a story, and I used them in a meeting at work the next day. So that's how I relax. Thank you for listening.", 
+            jpn: "私がどのようにリラックスしているかについてお話ししたいと思います。忙しい一日の後にリラックスするのに役立つ、私なりの習慣があります。それは、ソファで漫画を読みながら温かい緑茶を飲むことです。私はいろいろな漫画を読むのが好きです。現在、『ワンピース』、『ブリーチ』、『ナルト』の3つの漫画を読んでいます。毎晩、まずキッチンで緑茶を一杯淹れます。それから、居心地の良いソファに座って漫画を開きます。これは毎晩9時30分、寝る直前に欠かさず行っています。次に、メッセージを見ないようにスマホを別の部屋に置きます。通常、9時30分から10時までの約30分間、漫画を読みます。最後に、10時になると本を閉じ、茶碗を洗い、寝ます。この時間は、とても穏やかで、幸せで、リラックスした気分になります。家は暗く静かで、安心感と安らぎを感じます。そのおかげで、仕事の課題や日々の悩みを少しの間忘れることができます。この習慣は、3つの理由から私のライフスタイルにとって非常に重要です。第一に、これのおかげでずっと早く眠りにつくことができます。寝る前に読書をすると、たいていすぐに眠りにつくことができます。本を読まないと、眠りにつくまでに1時間以上かかることもあります。第二に、画面を見る時間が減るため、夜に目をしっかり休めることができます。最後に、毎日読書をすることで新しい単語を覚えることができます。例えば、先週は物語の中で3つの役に立つ単語を見つけ、翌日、仕事の会議でそれらを使いました。これが私のリラックス法です。お聞きいただきありがとうございました。" 
         },
         homework: {
-            writingTask: { promptEng: "Write your own short speech describing a positive change you saw at work or school. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "職場や学校で見た前向きな変化を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
+            writingTask: { promptEng: "Write your own short speech describing a positive change you saw at work or school. ", promptJpn: "職場や学校で見た前向きな変化を描写する短いスピーチを自分で書いてください。" }
         }
     },
 {
@@ -2034,7 +2034,7 @@ pronunciation: {
         chapter: "Chapter 2: Shopping",
         type: "speakingtest",
         title: "Lesson 014: Speaking Test - My Favorite Store",
-        goal: "Prepare and deliver a short speech about your favorite store or shopping experience using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、お気に入りの店や買い物の経験についての短いスピーチを準備し、発表する。)</span>",
+        goal: "Prepare and deliver a short speech about your favorite store. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(お気に入りの店や買い物の経験についての短いスピーチを準備し、発表する。)</span>",
         prompt: { 
             main: "Describe your favorite store or a great shopping experience.", 
             bulletPoints: [
@@ -2045,11 +2045,11 @@ pronunciation: {
             ] 
         },
         exampleSpeech: { 
-            eng: "Today, I want to talk about my favorite store. It is a big bookstore called City Books. It is next to the train station in my town.\n\nI like this store because it is quiet and has many books. There is a small cafe inside, and they play soft music. It is not too crowded, so I can walk slowly. The staff are very friendly. They always help me find books.\n\nFor example, last month I wanted a cooking book. A shop worker helped me find a nice book with beautiful pictures. I bought it, drank tea in the cafe, and read my new book. It was a great afternoon.\n\nCity Books is my favorite store because it is quiet and the staff are nice. It is the best place to relax on the weekend.", 
-  jpn: "今日は、私のお気に入りの店について話します。それは「シティ・ブックス」という大きな本屋です。私の町の駅の隣にあります。\n\n静かで、本がたくさんあるので、私はこの店が好きです。中には小さなカフェがあり、静かな音楽が流れています。人が多すぎないので、ゆっくり歩くことができます。店員さんはとても親切です。いつも本を探すのを手伝ってくれます。\n\n例えば先月、私は料理の本が欲しかったです。店員さんが、きれいな写真があるいい本を見つけてくれました。私はそれを買い、カフェでお茶を飲みながら新しい本を読みました。とてもいい午後でした。\n\n静かで店員さんが優しいので、シティ・ブックスは私のお気に入りの店です。週末にリラックスするのに一番いい場所です。" 
+            eng: "My favorite store is a small bookshop called Green Leaf Books. It is a very old bookshop. It is located near the train station in my town, right across from the big park. It is easy to find because it has a green door and a sign with a picture of a tree. Inside, there are many wooden shelves full of books, notebooks, and cute pens. Last month, I visited the shop and bought a blue notebook. I needed it for my English class, so I was very happy when I saw it on the front table. When I bought it, the shopkeeper gave me a free sticker with a cat on it. I bring this book to every one of my English classes. I love cats. I really like this store because it is quiet and friendly. The shopkeeper always smiles and helps me find good books. For example, last week I asked for a new book, and she showed me three great choices in two minutes. Secondly, the prices are not too high for students. When I bought the blue notebook, it only cost two dollars. There is a small reading corner too with soft chairs where students can sit and read. I sometimes go there to study. Finally, I love spending time there on Saturday afternoons when I want to relax and look at new books. Thank you for listening.", 
+  jpn: "「私のお気に入りの店は、『グリーン・リーフ・ブックス』という小さな本屋です。とても歴史のある本屋で、私の町の駅の近く、大きな公園の真向かいにあります。緑色のドアと、木の絵が描かれた看板があるので、すぐに見つけられます。店内には、本やノート、かわいいペンでいっぱいの木製の棚がたくさん並んでいます。先月、その店を訪れて、青いノートを買いました。英語の授業で必要だったので、店先のテーブルにそれが置いてあるのを見てとても嬉しかったです。買った時、店主さんが猫の絵が描かれたステッカーをサービスでくれました。私はこのノートを英語の授業のたびに持っていきます。猫が大好きなんです。このお店は静かでアットホームな雰囲気なので、本当に気に入っています。店主さんはいつも笑顔で、良い本を見つけるのを手伝ってくれます。例えば、先週新しい本を探していると伝えたところ、2分もかからずに3冊の素晴らしい本を紹介してくれました。また、学生にとって手頃な価格設定も魅力です。青いノートを買った時は、たったの2ドルでした。店には柔らかい椅子のある小さな読書コーナーもあり、学生が座って本を読むことができます。私も時々そこで勉強しに行きます。最後に、リラックスして新しい本を見て回りたい土曜日の午後、そこで過ごす時間が大好きです。お聞きいただきありがとうございました。" 
 },
         homework: {
-            writingTask: { promptEng: "Write your own short speech describing your favorite store. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたのお気に入りの店を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
+            writingTask: { promptEng: "Write your own short speech describing your favorite store.", promptJpn: "あなたのお気に入りの店を描写する短いスピーチを自分で書いてください。" }
         }
     },
 {

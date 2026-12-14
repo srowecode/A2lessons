@@ -523,7 +523,7 @@
         .grammar-box, .expression-box { background: #f0fdf4; padding: 15px; border-radius: 8px; border: 1px solid #bbf7d0; margin-bottom: 15px; transition: all 0.3s ease; }
         .expression-box { background: #eff6ff; border-color: var(--primary-light); }
 
-        .casestudy-2col, .speakingtest-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .casestudy-2col, .speakingtest-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
         .speech-prompt-card { background: #fefce8; border: 1px solid #fef08a; border-radius: 8px; padding: 20px; }
         .example-speech-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 20px; }
         .example-speech-text { font-size: 1.05rem; white-space: pre-wrap; }
@@ -1077,6 +1077,314 @@
             border-color: #db2777;
         }
 
+        /* --- SPEAKING TEST RUBRIC, TIMERS & INTERACTIVE PROMPT STYLES --- */
+        .rubric-card {
+            border-left: 6px solid var(--primary);
+        }
+        .rubric-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+        .rubric-prompt-box {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin: 16px 0 22px;
+        }
+        .rubric-criteria-list {
+            margin: 10px 0 0;
+            padding-left: 20px;
+        }
+        .rubric-criteria-list li {
+            margin-bottom: 8px;
+            font-size: 0.96rem;
+        }
+        .rubric-example-card {
+            border-radius: 12px;
+            padding: 20px 22px;
+            margin-bottom: 22px;
+            border: 2px solid var(--border);
+        }
+        .rubric-example-card.good-score {
+            background: #f0fdf4;
+            border-color: #86efac;
+        }
+        .rubric-example-card.bad-score {
+            background: #fef2f2;
+            border-color: #fca5a5;
+        }
+        .rubric-example-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+        .rubric-total-badge {
+            font-size: 1rem;
+            font-weight: 900;
+            padding: 6px 14px;
+            border-radius: 999px;
+            color: white;
+        }
+        .rubric-total-badge.good { background: #16a34a; }
+        .rubric-total-badge.bad { background: #dc2626; }
+        .rubric-answer-box {
+            background: white;
+            border-radius: 8px;
+            padding: 14px 18px;
+            border: 1px solid var(--border);
+            margin-bottom: 16px;
+        }
+        .rubric-table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: white;
+        }
+        .rubric-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+            line-height: 1.55;
+        }
+        .rubric-table th {
+            background: #1e293b;
+            color: white;
+            text-align: left;
+            padding: 11px 14px;
+            font-weight: 700;
+            font-size: 0.88rem;
+        }
+        .rubric-table td {
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+        .rubric-table tr:last-child td {
+            border-bottom: none;
+        }
+        .rubric-table .score-col {
+            font-weight: 900;
+            white-space: nowrap;
+            text-align: center;
+            font-size: 1rem;
+        }
+        .speaking-instructions-card {
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-left: 5px solid var(--primary);
+            border-radius: 10px;
+            padding: 18px 22px;
+            margin-bottom: 20px;
+        }
+        .speaking-instructions-list {
+            margin: 10px 0 0;
+            padding-left: 20px;
+        }
+        .speaking-instructions-list li {
+            margin-bottom: 10px;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+        .speaking-instructions-list li:last-child {
+            margin-bottom: 0;
+        }
+        .speaking-timers-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-bottom: 22px;
+        }
+        .speaking-timer-card {
+            border-radius: 12px;
+            padding: 16px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .speaking-timer-card.prep-card {
+            background: linear-gradient(135deg, #fffbeb, #fef3c7);
+            border: 2px solid #fcd34d;
+        }
+        .speaking-timer-card.speech-card {
+            background: linear-gradient(135deg, #eff6ff, #e0e7ff);
+            border: 2px solid #a5b4fc;
+        }
+        .speaking-timer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .speaking-timer-label {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--text-dark);
+        }
+        .speech-prompt-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .speech-prompt-part {
+            background: #ffffff;
+            border: 1px solid #fde047;
+            border-left: 4px solid #eab308;
+            border-radius: 8px;
+            padding: 12px 14px;
+            margin-bottom: 14px;
+        }
+        .speech-prompt-part:last-child {
+            margin-bottom: 0;
+        }
+        .speech-part-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .speech-part-badge {
+            background: #fef9c3;
+            color: #854d0e;
+            border: 1px solid #fde047;
+            font-size: 0.74rem;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 999px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .speech-prompt-textbox {
+            width: 100%;
+            min-height: 76px;
+            margin-top: 8px;
+            padding: 10px 12px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.96rem;
+            line-height: 1.5;
+            color: var(--text-dark);
+            background: #fcfcfd;
+            resize: vertical;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .speech-prompt-textbox:focus {
+            border-color: var(--primary);
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+        }
+
+                /* --- OPINION SPEECH SECTION (IELTS-STYLE A2) --- */
+        .speech-section-card {
+            background: #f8fafc;
+            border: 2px solid #c7d2fe;
+            border-left: 6px solid var(--primary);
+        }
+        .speech-section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+        .speech-ielts-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+        .speech-ielts-card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 16px 18px;
+            border: 1.5px solid #cbd5e1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .speech-ielts-card.fact-part {
+            border-left: 4px solid #0284c7;
+        }
+        .speech-ielts-card.opinion-part {
+            background: #fefce8;
+            border-color: #fde047;
+            border-left: 4px solid #d97706;
+        }
+        .speech-ielts-card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+        .speech-ielts-badge {
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 999px;
+            letter-spacing: 0.03em;
+        }
+        .speech-ielts-badge.fact {
+            background: #e0f2fe;
+            color: #0369a1;
+            border: 1px solid #bae6fd;
+        }
+        .speech-ielts-badge.opinion {
+            background: #fef3c7;
+            color: #b45309;
+            border: 1px solid #fde68a;
+        }
+        .speech-ielts-question {
+            margin: 0;
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+        .speech-ielts-jpn {
+            margin: 0;
+            font-size: 0.88rem;
+            color: var(--text-light);
+        }
+        .speech-ielts-textarea {
+            width: 100%;
+            min-height: 76px;
+            margin-top: 4px;
+            padding: 10px 12px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: var(--text-dark);
+            background: #ffffff;
+            resize: vertical;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .speech-ielts-textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+        }
+        @media (max-width: 768px) {
+            .speech-ielts-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
         /* --- SMARTPHONE / RESPONSIVE STYLES --- */
         @media (max-width: 1150px) {
             .layout-4col { grid-template-columns: repeat(2, 1fr); }
@@ -1136,7 +1444,7 @@
                 margin: 0; 
             }
             
-            .expressions-grid-2col, .casestudy-people, .casestudy-2col, .speakingtest-2col, .grammar-horizontal-grid { grid-template-columns: 1fr; }
+            .expressions-grid-2col, .casestudy-people, .casestudy-2col, .speakingtest-2col, .speaking-timers-grid, .grammar-horizontal-grid { grid-template-columns: 1fr; }
             .summary-stat-bar { grid-template-columns: 1fr 1fr; }
             
             button.action-btn { 
@@ -1453,9 +1761,9 @@
 
         <div id="lessonContent" style="display: none;"></div>
     </div>
-
-    <script src="transitions.js"></script>
+<script src="transitions.js"></script>
     <script src="readings.js"></script>
+    <script src="speech.js"></script>
     <script src="curriculum.js"></script>
     <script>
         let currentMp3Audio = null;
@@ -1517,6 +1825,12 @@
         let vocabTimerInterval = null;
         let vocabTimeRemaining = 180;
         let vocabSentenceCount = 0;
+
+        /* --- SPEAKING TEST TIMERS STATE (3-MIN PREP & 5-MIN SPEECH) --- */
+        let prepTimerInterval = null;
+        let prepTimeRemaining = 180;
+        let speechTimerInterval = null;
+        let speechTimeRemaining = 300;
 
         let wheelItems = [];
         let wheelCurrentAngle = 0;
@@ -1621,7 +1935,8 @@
 
             flushChapter();
         }
-/* --- B1 TOPIC INTRODUCTION AUDIO ENGINE (intro_audioXXX_1/2/3.mp3) --- */
+
+        /* --- B1 TOPIC INTRODUCTION AUDIO ENGINE (intro_audioXXX_1/2/3.mp3) --- */
         function formatTopicTime(seconds) {
             if (isNaN(seconds)) return "0:00";
             const m = Math.floor(seconds / 60);
@@ -2274,6 +2589,346 @@
             }
         }
 
+        /* --- SPEAKING TEST: DUAL TIMERS, PROMPT NOTES, RUBRIC & TRANSLATIONS --- */
+        function clearSpeakingTestTimers() {
+            if (prepTimerInterval) {
+                clearInterval(prepTimerInterval);
+                prepTimerInterval = null;
+            }
+            if (speechTimerInterval) {
+                clearInterval(speechTimerInterval);
+                speechTimerInterval = null;
+            }
+            prepTimeRemaining = 180;
+            speechTimeRemaining = 300;
+        }
+
+        function updateSpeakingTimerUI(type) {
+            const isPrep = type === 'prep';
+            const display = document.getElementById(isPrep ? 'prep-timer-display' : 'speech-timer-display');
+            const status = document.getElementById(isPrep ? 'prep-timer-status' : 'speech-timer-status');
+            if (!display) return;
+
+            const remaining = isPrep ? prepTimeRemaining : speechTimeRemaining;
+            const running = isPrep ? Boolean(prepTimerInterval) : Boolean(speechTimerInterval);
+            const warnThreshold = isPrep ? 30 : 60;
+
+            display.textContent = formatTimerClock(remaining);
+            display.classList.remove('warning', 'finished');
+
+            if (remaining === 0) {
+                display.classList.add('finished');
+                if (status) {
+                    status.innerHTML = isPrep
+                        ? '<span style="color:var(--error); font-weight:800;">⏰ Prep time is up! Start your 5-minute speech.</span> <span class="jpn-text" style="color:var(--error);">（準備時間終了！5分間のスピーチを始めましょう。）</span>'
+                        : '<span style="color:var(--error); font-weight:800;">⏰ 5 minutes completed! Great job!</span> <span class="jpn-text" style="color:var(--error);">（5分間終了！お疲れ様でした！）</span>';
+                }
+            } else if (remaining <= warnThreshold) {
+                display.classList.add('warning');
+                if (status) {
+                    status.innerHTML = isPrep
+                        ? '⚡ Final 30 seconds of prep time! <span class="jpn-text">（準備時間残り30秒！）</span>'
+                        : '⚡ Under 1 minute left — wrap up your final points! <span class="jpn-text">（残り1分未満 — まとめに入りましょう！）</span>';
+                }
+            } else {
+                if (status) {
+                    if (running) {
+                        status.innerHTML = isPrep
+                            ? '⏳ Planning your notes... <span class="jpn-text">（メモを作成中…）</span>'
+                            : '🎙️ Speaking in progress — aim to use the full 5 minutes! <span class="jpn-text">（スピーチ中 — 5分間使い切ることを目指しましょう！）</span>';
+                    } else {
+                        status.innerHTML = isPrep
+                            ? '3-minute countdown for planning notes <span class="jpn-text">（メモ作成用の3分間タイマー）</span>'
+                            : '5-minute countdown for your speech <span class="jpn-text">（スピーチ本番用の5分間タイマー）</span>';
+                    }
+                }
+            }
+        }
+
+        function startSpeakingTimer(type) {
+            if (type === 'prep') {
+                if (prepTimerInterval) return;
+                if (prepTimeRemaining <= 0) prepTimeRemaining = 180;
+                prepTimerInterval = setInterval(() => {
+                    if (prepTimeRemaining > 0) {
+                        prepTimeRemaining--;
+                        updateSpeakingTimerUI('prep');
+                    }
+                    if (prepTimeRemaining <= 0) {
+                        clearInterval(prepTimerInterval);
+                        prepTimerInterval = null;
+                        updateSpeakingTimerUI('prep');
+                    }
+                }, 1000);
+                updateSpeakingTimerUI('prep');
+            } else {
+                if (speechTimerInterval) return;
+                if (speechTimeRemaining <= 0) speechTimeRemaining = 300;
+                speechTimerInterval = setInterval(() => {
+                    if (speechTimeRemaining > 0) {
+                        speechTimeRemaining--;
+                        updateSpeakingTimerUI('speech');
+                    }
+                    if (speechTimeRemaining <= 0) {
+                        clearInterval(speechTimerInterval);
+                        speechTimerInterval = null;
+                        updateSpeakingTimerUI('speech');
+                    }
+                }, 1000);
+                updateSpeakingTimerUI('speech');
+            }
+        }
+
+        function pauseSpeakingTimer(type) {
+            if (type === 'prep' && prepTimerInterval) {
+                clearInterval(prepTimerInterval);
+                prepTimerInterval = null;
+            } else if (type === 'speech' && speechTimerInterval) {
+                clearInterval(speechTimerInterval);
+                speechTimerInterval = null;
+            }
+            updateSpeakingTimerUI(type);
+        }
+
+        function resetSpeakingTimer(type) {
+            pauseSpeakingTimer(type);
+            if (type === 'prep') {
+                prepTimeRemaining = 180;
+            } else {
+                speechTimeRemaining = 300;
+            }
+            updateSpeakingTimerUI(type);
+        }
+
+        function saveSpeakingPromptNote(lessonId, partIdx) {
+            const el = document.getElementById(`speech-prompt-note-${lessonId}-${partIdx}`);
+            if (!el) return;
+            try {
+                localStorage.setItem(`a2_speaking_note_${lessonId}_${partIdx}`, el.value);
+            } catch (e) {}
+        }
+
+        function loadSavedSpeakingPromptNotes(lessonId) {
+            for (let i = 0; i < 4; i++) {
+                const el = document.getElementById(`speech-prompt-note-${lessonId}-${i}`);
+                if (el) {
+                    try {
+                        const saved = localStorage.getItem(`a2_speaking_note_${lessonId}_${i}`);
+                        if (saved !== null) el.value = saved;
+                    } catch (e) {}
+                }
+            }
+        }
+
+        function clearSpeakingPromptNotes(lessonId) {
+            if (!confirm('Clear all 4 speech planning boxes? / 4つのメモ欄をすべて消去しますか？')) return;
+            for (let i = 0; i < 4; i++) {
+                const el = document.getElementById(`speech-prompt-note-${lessonId}-${i}`);
+                if (el) el.value = '';
+                try {
+                    localStorage.removeItem(`a2_speaking_note_${lessonId}_${i}`);
+                } catch (e) {}
+            }
+        }
+
+        const SPEAKING_PROMPT_JPN_MAP = {
+            "Describe a daily routine or habit that you have.": "あなたが持っている毎日のルーティンや習慣について説明してください。",
+            "Say what your daily habit is": "あなたの毎日の習慣が何であるかを言う",
+            "Say when and how often you do it": "いつ、どのくらいの頻度でそれを行うかを言う",
+            "Explain how you feel during this activity": "この活動中にどのように感じるかを説明する",
+            "Say why this routine is important for your lifestyle": "なぜこのルーティンがあなたのライフスタイルにとって重要なのかを言う",
+            "Describe your favorite store or a great shopping experience.": "あなたのお気に入りのお店、または素晴らしい買い物の経験について説明してください。",
+            "Say what the store is": "それがどんなお店かを言う",
+            "Say where the store is located": "そのお店がどこにあるかを言う",
+            "Give an example of something you bought there": "そこで買ったものの例を挙げる",
+            "Explain why you like this store": "なぜこのお店が好きなのかを説明する"
+        };
+
+        function getSpeakingPromptJpn(text, fallbackPartIndex = -1) {
+            if (!text) return "";
+            const trimmed = stripHtmlTags(String(text)).trim();
+            if (SPEAKING_PROMPT_JPN_MAP[trimmed]) {
+                return SPEAKING_PROMPT_JPN_MAP[trimmed];
+            }
+            if (/^Describe\s+/i.test(trimmed)) return "上のお題について具体的に説明してください。";
+            if (/^Say what\s+/i.test(trimmed)) return "それが何であるかを具体的に述べる";
+            if (/^Say when\s+/i.test(trimmed)) return "いつ（どのくらいの頻度で）行うかを具体的に述べる";
+            if (/^Say where\s+/i.test(trimmed)) return "場所がどこであるかを具体的に述べる";
+            if (/^Say who\s+/i.test(trimmed)) return "誰と（誰が）関わるかを具体的に述べる";
+            if (/^Say how\s+/i.test(trimmed)) return "どのように行うかを具体的に述べる";
+            if (/^Give an example\s+/i.test(trimmed)) return "具体的なエピソードや例を挙げる";
+            if (/^Explain how\s+/i.test(trimmed)) return "どのように感じるか・どのように機能するかを詳しく説明する";
+            if (/^(Explain why|Say why)\s+/i.test(trimmed)) return "複数の理由や具体的な実例を交えて理由を説明する";
+            if (fallbackPartIndex >= 0 && fallbackPartIndex < 3) return "詳細（誰・何・どこ・時間など）を含めて具体的に述べる";
+            if (fallbackPartIndex === 3) return "複数の理由や具体的な実例を挙げて詳しく説明する";
+            return "";
+        }
+
+        function renderSpeakingRubricExplanation(lessonId) {
+            const collapseId = `rubric-details-${lessonId}`;
+            const goodSpeechEng = "Every evening, I have a habit of reading fiction books while drinking chamomile tea on my sofa. I do this every night at 9:30 PM right before going to bed, and I usually read for about 30 minutes without checking my phone. During this time, I feel completely calm and disconnected from my daily worries because the house is dark and quiet. This habit is essential for my lifestyle because it helps me fall asleep much faster and reduces my screen time. Also, reading regularly improves my vocabulary. For instance, last week I learned several new expressions that I actually used in an essay at school.";
+            const badSpeechEng = "I want to talk about my habit. My habit is reading books. I read books sometimes when I have free time. Reading books is very important for my life because it is good for my brain. Thank you for listening.";
+
+            let html = '<div class="section-card rubric-card">';
+            html += '<div class="rubric-header-row">';
+            html += '<h3 style="margin:0;">📊 10-Point Speaking Task Rubric &amp; Sample Comparison <span class="jpn-text" style="font-size:0.95rem; font-weight:600; color:var(--text-light);">（10点満点スピーキング評価ルーブリックと回答比較）</span></h3>';
+            html += '<button type="button" class="deck-btn" onclick="toggleElement(\'' + collapseId + '\')">👁️ Show / Hide Rubric <span class="jpn-text">（表示切替）</span></button>';
+            html += '</div>';
+
+            html += '<div id="' + collapseId + '">';
+            html += '<p style="margin:0 0 6px 0; font-size:1.02rem;">To illustrate how the 10-point Speaking Task Rubric evaluates depth, specificity, and reasoning, both examples below use the exact same prompt from before. Also, please pay attention to the number of transitional expressions used. They are shown in bold. Always try to use five or more level appropriate transitional expressions in your answer. </p>';
+            html += '<p class="jpn-text" style="margin:0 0 14px 0; font-size:0.9rem; color:var(--text-light);">10点満点のスピーキング課題ルーブリックが「深さ」「具体性」「理由付け」をどのように評価するかを示すため、以下の2つの例ではどちらも同じお題を使用しています。また、接続表現の使用回数にもご留意ください。それらは太字で表示されています。解答には、常にそのレベルに適した接続表現を5つ以上使うように心がけてください。</p>';
+
+   /* Prompt & 4 Scoring Criteria */
+html += '<div class="rubric-prompt-box">';
+html += '<p style="margin:0; font-weight:800; font-size:1.05rem; color:var(--text-dark);">Prompt: Describe a daily routine or habit that you have.</p>';
+html += '<p class="jpn-text" style="margin:2px 0 10px 0; font-size:0.9rem; color:var(--text-light);">お題：あなたが持っている毎日のルーティンや習慣について説明してください。</p>';
+html += '<ul class="rubric-criteria-list">';
+html += '<li><strong>Part 1:</strong> Say what your daily habit is <em>(0 = not stated, 1 = only stated, 2 = stated in detail)</em><span class="jpn-text" style="display:block; font-size:0.86rem; color:var(--text-light);">パート1：毎日の習慣が何であるかを言う（0 = 言及なし、1 = 述べただけ、2 = 詳細に述べている）</span></li>';
+html += '<li><strong>Part 2:</strong> Say when and how often you do it <em>(0 = not stated, 1 = only stated, 2 = stated in detail)</em><span class="jpn-text" style="display:block; font-size:0.86rem; color:var(--text-light);">パート2：いつ、どのくらいの頻度で行うかを言う（0 = 言及なし、1 = 述べただけ、2 = 詳細に述べている）</span></li>';
+html += '<li><strong>Part 3:</strong> Explain how you feel during this activity <em>(0 = not stated, 1 = only stated, 2 = stated in detail)</em><span class="jpn-text" style="display:block; font-size:0.86rem; color:var(--text-light);">パート3：この活動中にどのように感じるかを説明する（0 = 言及なし、1 = 述べただけ、2 = 詳細に述べている）</span></li>';
+html += '<li><strong>Part 4:</strong> Say why this routine is important for your lifestyle <em>(0 = not stated, 1 = stated, 2 = singular reason/example, 4 = multiple reasons/examples)</em><span class="jpn-text" style="display:block; font-size:0.86rem; color:var(--text-light);">パート4：なぜこのルーティンが自分のライフスタイルに重要かを言う（0 = 言及なし、1 = 述べただけ、2 = 単一の理由・例、4 = 複数の理由・具体例）</span></li>';
+html += '</ul></div>';
+
+/* Example 1: Good Score */
+var example1SpeechEng = "I'd like to talk about how I relax. I have a special habit that helps me relax after a busy day. My daily habit is reading manga and drinking hot green tea on my sofa. I like to read different manga. I'm reading three manga at the moment: One Piece, Bleach, and Naruto. Every evening, <strong>first,</strong> I make a cup of green tea in the kitchen. <strong>Then,</strong> I sit on my comfortable sofa and open my manga. I do this every single night at 9:30 PM, right <strong>before</strong> I go to bed. <strong>Next,</strong> I put my phone in another room <strong>so</strong> I do not look at messages. I <strong>usually</strong> read for about thirty minutes, from 9:30 PM to 10:00 PM. <strong>Finally,</strong> at 10:00 PM, I close my book, wash my tea cup, and go to sleep. <strong>During this time,</strong> I feel very calm, happy, and relaxed. The house is dark and quiet, <strong>so</strong> I feel safe and peaceful. <strong>Because of this,</strong> I can forget about my work tasks and daily problems for a little while. This routine is very important for my lifestyle for three reasons. <strong>Firstly, </strong>it helps me go to sleep much faster. <strong>If</strong> I read before bed, I usually go to sleep very quickly. If I don't read, it sometimes takes me one hour or more to go to sleep. <strong>Secondly,</strong> I look at screens less, so my eyes can rest well at night. <strong>Finally,</strong> reading every day helps me learn new words. <strong>For example,</strong> last week I found three useful words in a story, and I used them in a meeting at work the next day. <strong>So</strong> that's how I relax. Thank you for listening.";
+
+html += '<div class="rubric-example-card good-score">';
+html += '<div class="rubric-example-header">';
+html += '<h4 style="margin:0; color:#15803d; font-size:1.2rem;">✅ Example 1: High-Scoring Response (Good Score) <span class="jpn-text" style="font-size:0.95rem; font-weight:600;">（例1：高得点の回答・良い例）</span></h4>';
+html += '<span class="rubric-total-badge good">Total Score: 10 / 10 <span class="jpn-text" style="font-weight:600; font-size:0.85rem;">（合計 10 / 10点）</span></span>';
+html += '</div>';
+
+html += '<div class="rubric-answer-box">';
+html += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
+html += '<strong style="color:#15803d;">Student Answer <span class="jpn-text" style="font-weight:normal;">（受講生の回答）</span>:</strong>';
+html += '<button class="audio-btn" style="font-size:1rem; padding:2px;" onclick="playAudio(\'' + prepareAudioText(example1SpeechEng) + '\')">🔊</button>';
+html += '</div>';
+html += '<p style="margin:0 0 8px 0; font-size:0.98rem;">"' + example1SpeechEng + '"</p>';
+html += '<p class="jpn-text" style="margin:0; font-size:0.88rem; color:var(--text-light); border-top:1px dashed var(--border); padding-top:8px;">「リラックスする方法についてお話ししたいと思います。忙しい一日のあとにリラックスするのに役立つ特別な習慣があります。私の毎日の習慣は、ソファで熱い緑茶を飲みながら漫画を読むことです。いろいろな漫画を読むのが好きです。今は『ONE PIECE』『BLEACH』『NARUTO』の3つの漫画を読んでいます。毎晩、まずキッチンで緑茶を一杯入れます。それから、快適なソファに座って漫画を開きます。これを毎晩、寝る直前の午後9時半に行います。次に、メッセージを見ないようにスマホを別の部屋に置きます。たいてい午後9時半から10時まで約30分間読みます。最後に、午後10時に本を閉じ、湯呑みを洗い、眠りにつきます。この間、とても落ち着いていて、嬉しく、リラックスした気分になります。家の中は暗くて静かなので、安心感と穏やかさを感じます。そのおかげで、仕事のタスクや日々の悩みを少しの間忘れることができます。このルーティンは3つの理由で私のライフスタイルにとても重要です。第一に、ずっと早く眠りにつく助けになります。寝る前に読むと、たいていとても早く眠れます。読まないときは、眠るまでに1時間以上かかることもあります。第二に、画面を見る時間が減るので、夜に目をしっかり休ませることができます。最後に、毎日読むことで新しい単語を覚える助けになります。例えば先週、物語の中で3つの便利な言葉を見つけ、次の日の職場の会議で使いました。以上が私のリラックス方法です。お聞きいただきありがとうございました。」</p>';
+html += '</div>';
+
+html += '<div style="font-weight:700; margin-bottom:8px; font-size:0.95rem; color:#166534;">Evaluation Output <span class="jpn-text" style="font-weight:normal;">（評価の内訳）</span>:</div>';
+html += '<div class="rubric-table-wrapper"><table class="rubric-table">';
+html += '<thead><tr>';
+html += '<th style="width:22%;">Speaking Task Prompt<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">お題のパート</span></th>';
+html += '<th style="width:9%; text-align:center;">Score<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">スコア</span></th>';
+html += '<th style="width:34%;">Reference Sentence(s)<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">該当する文</span></th>';
+html += '<th style="width:35%;">Analysis<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">分析・解説</span></th>';
+html += '</tr></thead><tbody>';
+
+html += '<tr>';
+html += '<td><strong>Part 1:</strong> Say what your daily habit is<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート1：毎日の習慣は何か</span></td>';
+html += '<td class="score-col" style="color:#15803d;">2 / 2</td>';
+html += '<td>"My daily habit is reading manga and drinking hot green tea on my sofa. I like to read different manga. I\'m reading three manga at the moment: One Piece, Bleach, and Naruto."<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light); margin-top:4px;">「私の毎日の習慣は、ソファで熱い緑茶を飲みながら漫画を読むことです。いろいろな漫画を読むのが好きです。今は『ONE PIECE』『BLEACH』『NARUTO』の3つの漫画を読んでいます。」</span></td>';
+html += '<td><strong>Stated in detail.</strong> Clearly identifies reading manga and drinking hot green tea on the sofa, and specifies the current titles (<em>One Piece</em>, <em>Bleach</em>, and <em>Naruto</em>).<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;"><strong>詳細に述べている。</strong>ソファで熱い緑茶を飲みながら漫画を読む習慣を明確に挙げ、現在読んでいる作品（『ONE PIECE』『BLEACH』『NARUTO』）も具体的に示している。</span></td>';
+html += '</tr>';
+
+html += '<tr>';
+html += '<td><strong>Part 2:</strong> Say when and how often you do it<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート2：いつ・どのくらいの頻度か</span></td>';
+html += '<td class="score-col" style="color:#15803d;">2 / 2</td>';
+html += '<td>"I do this every single night at 9:30 PM, right before I go to bed... I usually read for about thirty minutes, from 9:30 PM to 10:00 PM."<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light); margin-top:4px;">「これを毎晩、寝る直前の午後9時半に行います。……たいてい午後9時半から10時まで約30分間読みます。」</span></td>';
+html += '<td><strong>Stated in detail.</strong> Provides frequency ("every single night"), exact timing ("9:30 PM, right before I go to bed"), step-by-step sequence, and duration ("about thirty minutes, from 9:30 PM to 10:00 PM").<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;"><strong>詳細に述べている。</strong>頻度（「毎晩」）、正確なタイミング（「寝る直前の午後9時半」）、手順、所要時間（「午後9時半から10時まで約30分間」）を示している。</span></td>';
+html += '</tr>';
+
+html += '<tr>';
+html += '<td><strong>Part 3:</strong> Explain how you feel during this activity<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート3：活動中にどう感じるか</span></td>';
+html += '<td class="score-col" style="color:#15803d;">2 / 2</td>';
+html += '<td>"During this time, I feel very calm, happy, and relaxed. The house is dark and quiet, so I feel safe and peaceful. Because of this, I can forget about my work tasks and daily problems for a little while."<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light); margin-top:4px;">「この間、とても落ち着いていて、嬉しく、リラックスした気分になります。家の中は暗くて静かなので、安心感と穏やかさを感じます。そのおかげで、仕事のタスクや日々の悩みを少しの間忘れることができます。」</span></td>';
+html += '<td><strong>Stated in detail.</strong> Names multiple feelings ("calm, happy, and relaxed", "safe and peaceful") and connects them to the quiet, dark environment and stepping away from work tasks.<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;"><strong>詳細に述べている。</strong>複数の感情（「落ち着いていて、嬉しく、リラックス」「安心感と穏やかさ」）を挙げ、暗くて静かな環境や仕事から離れることと結びつけている。</span></td>';
+html += '</tr>';
+
+html += '<tr>';
+html += '<td><strong>Part 4:</strong> Say why this routine is important for your lifestyle<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート4：なぜライフスタイルに重要か</span></td>';
+html += '<td class="score-col" style="color:#15803d;">4 / 4</td>';
+html += '<td>"This routine is very important for my lifestyle for three reasons. Firstly, it helps me go to sleep much faster... Secondly, I look at screens less, so my eyes can rest well at night. Finally, reading every day helps me learn new words. For example, last week I found three useful words in a story, and I used them in a meeting at work the next day."<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light); margin-top:4px;">「このルーティンは3つの理由で私のライフスタイルにとても重要です。第一に、ずっと早く眠りにつく助けになります。……第二に、画面を見る時間が減るので、夜に目をしっかり休ませることができます。最後に、毎日読むことで新しい単語を覚える助けになります。例えば先週、物語の中で3つの便利な言葉を見つけ、次の日の職場の会議で使いました。」</span></td>';
+html += '<td><strong>Multiple reasons &amp; example.</strong> Presents three clear reasons (falling asleep faster, resting eyes from screens, learning new vocabulary) and supports them with a concrete example from last week\'s work meeting.<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;"><strong>複数の理由と具体例。</strong>3つの明確な理由（早く眠れること、画面から目を休められること、語彙が増えること）を挙げ、先週の職場の会議での具体例で裏付けている。</span></td>';
+html += '</tr>';
+
+html += '</tbody></table></div></div>';
+
+            /* Example 2: Bad Score */
+            html += '<div class="rubric-example-card bad-score">';
+            html += '<div class="rubric-example-header">';
+            html += '<h4 style="margin:0; color:#b91c1c; font-size:1.2rem;">❌ Example 2: Low-Scoring Response (Bad Score) <span class="jpn-text" style="font-size:0.95rem; font-weight:600;">（例2：低得点の回答・悪い例）</span></h4>';
+            html += '<span class="rubric-total-badge bad">Total Score: 4 / 10 <span class="jpn-text" style="font-weight:600; font-size:0.85rem;">（合計 4 / 10点）</span></span>';
+            html += '</div>';
+
+            html += '<div class="rubric-answer-box">';
+            html += '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">';
+            html += '<strong style="color:#b91c1c;">Student Answer <span class="jpn-text" style="font-weight:normal;">（受講生の回答）</span>:</strong>';
+            html += '<button class="audio-btn" style="font-size:1rem; padding:2px;" onclick="playAudio(\'' + prepareAudioText(badSpeechEng) + '\')">🔊</button>';
+            html += '</div>';
+            html += '<p style="margin:0 0 8px 0; font-size:0.98rem;">"' + badSpeechEng + '"</p>';
+            html += '<p class="jpn-text" style="margin:0; font-size:0.88rem; color:var(--text-light); border-top:1px dashed var(--border); padding-top:8px;">「私の習慣について話したいです。私の習慣は本を読むことです。暇なときに時々本を読みます。本を読むことは脳に良いので、私の生活にとってとても大切です。聞いてくれてありがとうございました。」</p>';
+            html += '</div>';
+
+            html += '<div style="font-weight:700; margin-bottom:8px; font-size:0.95rem; color:#991b1b;">Evaluation Output <span class="jpn-text" style="font-weight:normal;">（評価の内訳）</span>:</div>';
+            html += '<div class="rubric-table-wrapper"><table class="rubric-table">';
+            html += '<thead><tr>';
+            html += '<th style="width:22%;">Speaking Task Prompt<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">お題のパート</span></th>';
+            html += '<th style="width:9%; text-align:center;">Score<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">スコア</span></th>';
+            html += '<th style="width:34%;">Reference Sentence(s)<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">該当する文</span></th>';
+            html += '<th style="width:35%;">Analysis<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">分析・解説</span></th>';
+            html += '</tr></thead><tbody>';
+
+            html += '<tr>';
+            html += '<td><strong>Part 1:</strong> Say what your daily habit is<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート1：毎日の習慣は何か</span></td>';
+            html += '<td class="score-col" style="color:#b45309;">1 / 2</td>';
+            html += '<td>"My habit is reading books."<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light); margin-top:4px;">「私の習慣は本を読むことです。」</span></td>';
+            html += '<td><strong>Only stated.</strong> Names the activity at a bare-minimum level without specifying what kind of books, where, or how the routine is performed.<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;"><strong>述べただけ。</strong>活動名を最低限挙げているのみで、どんな本か、どこで、どのように行うかが示されていない。</span></td>';
+            html += '</tr>';
+
+            html += '<tr>';
+            html += '<td><strong>Part 2:</strong> Say when and how often you do it<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート2：いつ・どのくらいの頻度か</span></td>';
+            html += '<td class="score-col" style="color:#b45309;">1 / 2</td>';
+            html += '<td>"I read books sometimes when I have free time."<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light); margin-top:4px;">「暇なときに時々本を読みます。」</span></td>';
+            html += '<td><strong>Only stated.</strong> Mentions vague frequency ("sometimes") and a general condition ("free time"), lacking exact times of day, days of the week, or duration.<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;"><strong>述べただけ。</strong>曖昧な頻度（「時々」）と一般的な条件（「暇なとき」）のみで、具体的な時間帯、曜日、継続時間がない。</span></td>';
+            html += '</tr>';
+
+            html += '<tr>';
+            html += '<td><strong>Part 3:</strong> Explain how you feel during this activity<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート3：活動中にどう感じるか</span></td>';
+            html += '<td class="score-col" style="color:#dc2626;">0 / 2</td>';
+            html += '<td><em>None (Not stated)</em><span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light); margin-top:4px;">なし（言及なし）</span></td>';
+            html += '<td><strong>Not stated.</strong> Completely omits how the student feels while reading.<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;"><strong>言及なし。</strong>読書中にどう感じるかが完全に抜けている。</span></td>';
+            html += '</tr>';
+
+            html += '<tr>';
+            html += '<td><strong>Part 4:</strong> Say why this routine is important for your lifestyle<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート4：なぜライフスタイルに重要か</span></td>';
+            html += '<td class="score-col" style="color:#b45309;">2 / 4</td>';
+            html += '<td>"Reading books is very important for my life because it is good for my brain."<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light); margin-top:4px;">「本を読むことは脳に良いので、私の生活にとってとても大切です。」</span></td>';
+            html += '<td><strong>Singular reason.</strong> Offers one brief, generic reason ("good for my brain") with no supporting personal example or second benefit. <em>(Note: Saying only "Reading is important for my life" without "because..." would score 1 / 4).</em><span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;"><strong>単一の理由。</strong>短く一般的な理由を1つ（「脳に良い」）述べているだけで、個人の具体例や2つ目のメリットがない。（※「because...」なしで「読書は生活に大切です」とだけ言った場合は 1 / 4点になります）。</span></td>';
+            html += '</tr>';
+
+            html += '</tbody></table></div></div>';
+
+            /* Summary of Key Scoring Differences */
+            html += '<div style="margin-top:18px;">';
+            html += '<h4 style="margin:0 0 10px 0; color:var(--primary); font-size:1.15rem;">🔑 Summary of Key Scoring Differences <span class="jpn-text" style="font-size:0.92rem; font-weight:600; color:var(--text-light);">（スコアの差がつく重要ポイントのまとめ）</span></h4>';
+            html += '<div class="rubric-table-wrapper"><table class="rubric-table">';
+            html += '<thead><tr>';
+            html += '<th style="width:20%;">Rubric Level<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">ルーブリック項目</span></th>';
+            html += '<th style="width:40%;">What Earns Low Marks (0–1 pts)<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">低得点になる回答（0〜1点）</span></th>';
+            html += '<th style="width:40%;">What Earns Full Marks (2 or 4 pts)<span class="jpn-text" style="display:block; font-weight:normal; font-size:0.78rem; opacity:0.85;">満点になる回答（2点または4点）</span></th>';
+            html += '</tr></thead><tbody>';
+
+            html += '<tr>';
+            html += '<td><strong>Parts 1–3</strong><br>(0 to 2 pts)<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート1〜3（0〜2点）</span></td>';
+            html += '<td>One-word or bare-bones statements ("I walk", "Every day", "I feel good"), or skipping a bullet point entirely.<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;">一言や最低限の文のみ（「歩きます」「毎日」「気分がいいです」）、または項目自体を飛ばしてしまうこと。</span></td>';
+            html += '<td>Expanding with who, what, where, how long, and sensory/emotional nuance ("45 minutes at 7 AM", "calm and disconnected").<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;">誰と・何を・どこで・どのくらいの時間、そして感覚的・感情的なニュアンスを加えて詳しく広げること（「朝7時に45分間」「落ち着いて悩みから切り離された気分」など）。</span></td>';
+            html += '</tr>';
+
+            html += '<tr>';
+            html += '<td><strong>Part 4</strong><br>(0 to 4 pts)<span class="jpn-text" style="display:block; font-size:0.8rem; color:var(--text-light);">パート4（0〜4点）</span></td>';
+            html += '<td>Repeating the prompt ("It is important to me" = 1 pt) or giving just one brief reason ("because it makes me healthy" = 2 pts).<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;">お題の繰り返し（「私にとって大切です」＝1点）、または短い理由を1つだけ述べること（「健康になるからです」＝2点）。</span></td>';
+            html += '<td>Combining at least two distinct reasons OR pairing reasons with a concrete personal example ("For example, yesterday..." = 4 pts).<span class="jpn-text" style="display:block; font-size:0.82rem; color:var(--text-light); margin-top:4px;">少なくとも2つの異なる理由を組み合わせるか、理由に具体的な個人の実例を添えること（「例えば昨日…」＝4点）。</span></td>';
+            html += '</tr>';
+
+            html += '</tbody></table></div></div>';
+            html += '</div></div>';
+            return html;
+        }
+
         function clearVocabTimer() {
             if (vocabTimerInterval) {
                 clearInterval(vocabTimerInterval);
@@ -2906,6 +3561,7 @@
 
         function renderChapterSummary(summaryPage, pageIndex, currArray) {
             clearVocabTimer();
+            clearSpeakingTestTimers();
             vocabTimeRemaining = 180;
             vocabSentenceCount = 0;
             currentSummaryPage = summaryPage;
@@ -3218,10 +3874,10 @@
 
             initTransitionWheel(data.transitionalExpressions);
         }
-
-        function loadLesson(internalCall = false) {
+function loadLesson(internalCall = false) {
             try {
                 clearVocabTimer();
+                clearSpeakingTestTimers();
                 if (currentMp3Audio) {
                     currentMp3Audio.pause();
                     currentMp3Audio = null;
@@ -3279,6 +3935,12 @@
                 renderLesson(lesson, index, displayCurriculum);
                 if (lesson.type === "casestudy") {
                     loadSavedSlideNotes(lesson.id);
+                }
+                if (lesson.type === "speakingtest" || lesson.type === "speech") {
+                    loadSavedSpeakingPromptNotes(lesson.id);
+                }
+                if (lesson.type === "opinion" && typeof loadOpinionSpeechNotes === "function") {
+                    loadOpinionSpeechNotes(lesson.id);
                 }
                 loadCheckboxState(lesson.id);
             } catch (error) {
@@ -3451,6 +4113,10 @@
             html += '<h2>' + lesson.title + '</h2>';
             html += '<div class="goal-overview"><p><strong>Goal (目標):</strong> ' + lesson.goal + '</p></div>';
 
+            if (isSpeakingTest) {
+                html += renderSpeakingRubricExplanation(lesson.id);
+            }
+
             if (!isSpeakingTest) {
                 let reviewVocab = [];
                 if (lesson.reviewVocab) reviewVocab = lesson.reviewVocab;
@@ -3484,17 +4150,100 @@
                 }
             }
 
-            if (lesson.type === "speakingtest") {
+            if (isSpeakingTest) {
                 if (lesson.topicIntroduction || lesson.introArticle) html += renderTopicIntroduction(lesson);
 
-                html += '<div class="section-card"><div class="speakingtest-2col">';
-                html += '<div class="speech-prompt-card"><h3 style="margin-top:0; border:none; color:#ca8a04;">Speech Prompt</h3>';
-                html += '<p style="font-weight:bold; font-size:1.1rem;">' + lesson.prompt.main + '</p><ul style="font-size:1.05rem;">';
-                let bPoints = lesson.prompt.bulletPoints || [];
-                for (let i = 0; i < bPoints.length; i++) { html += '<li style="margin-bottom:8px;">' + bPoints[i] + '</li>'; }
+                html += '<div class="section-card">';
+
+                /* Instructions above the speech prompt */
+                html += '<div class="speaking-instructions-card">';
+                html += '<h3 style="margin:0 0 8px 0; border:none; padding:0; color:var(--primary); font-size:1.2rem;">📋 Instructions <span class="jpn-text" style="font-size:0.95rem; font-weight:600; color:var(--text-light);">（スピーキングテストの手順）</span></h3>';
+                html += '<ul class="speaking-instructions-list">';
+                html += '<li>Read the sample answer and review the grading rubric.<span class="jpn-text" style="display:block; font-size:0.88rem; color:var(--text-light); font-weight:normal; margin-top:2px;">サンプル回答を読み、採点ルーブリック（評価基準）を確認してください。</span></li>';
+                html += '<li>Plan your speech in the text boxes using brief notes, not full sentences (Japanese is okay).<span class="jpn-text" style="display:block; font-size:0.88rem; color:var(--text-light); font-weight:normal; margin-top:2px;">テキストボックスには完全な文ではなく、短いメモを使ってスピーチの構成を計画してください（日本語でもOKです）。</span></li>';
+                html += '<li>Share your screen with your teacher and give a 5-minute speech using your notes and your own words. Aim to use the full time so we can accurately track your progress.<span class="jpn-text" style="display:block; font-size:0.88rem; color:var(--text-light); font-weight:normal; margin-top:2px;">講師と画面を共有し、メモを見ながら自分の言葉で5分間のスピーチを行ってください。上達度を正確に把握できるよう、5分間をすべて使い切ることを目指しましょう。</span></li>';
                 html += '</ul></div>';
+
+                /* 3-min Prep time & 5-min Speech time countdown timers above the Speech Prompt box */
+                html += '<div class="speaking-timers-grid">';
+
+                html += '<div class="speaking-timer-card prep-card">';
+                html += '<div class="speaking-timer-top">';
+                html += '<div><div class="speaking-timer-label">⏱️ Prep time <span style="font-size:0.9rem; font-weight:600; color:#b45309;">(3 min)</span></div>';
+                html += '<div class="jpn-text" style="font-size:0.85rem; color:#92400e; font-weight:600;">準備時間（3分）</div></div>';
+                html += '<div id="prep-timer-display" class="timer-digits" style="border-color:#f59e0b; color:#b45309;">03:00</div>';
+                html += '</div>';
+                html += '<div style="display:flex; gap:8px; flex-wrap:wrap;">';
+                html += '<button type="button" class="deck-btn primary" style="background:#d97706; border-color:#d97706;" onclick="startSpeakingTimer(\'prep\')">▶️ Start</button>';
+                html += '<button type="button" class="deck-btn" onclick="pauseSpeakingTimer(\'prep\')">⏸️ Pause</button>';
+                html += '<button type="button" class="deck-btn" onclick="resetSpeakingTimer(\'prep\')">🔄 Reset</button>';
+                html += '</div>';
+                html += '<div id="prep-timer-status" style="font-size:0.85rem; color:#92400e;">3-minute countdown for planning notes <span class="jpn-text">（メモ作成用の3分間タイマー）</span></div>';
+                html += '</div>';
+
+                html += '<div class="speaking-timer-card speech-card">';
+                html += '<div class="speaking-timer-top">';
+                html += '<div><div class="speaking-timer-label">🎙️ Speech time <span style="font-size:0.9rem; font-weight:600; color:var(--primary);">(5 min)</span></div>';
+                html += '<div class="jpn-text" style="font-size:0.85rem; color:#3730a3; font-weight:600;">スピーチ時間（5分）</div></div>';
+                html += '<div id="speech-timer-display" class="timer-digits">05:00</div>';
+                html += '</div>';
+                html += '<div style="display:flex; gap:8px; flex-wrap:wrap;">';
+                html += '<button type="button" class="deck-btn primary" onclick="startSpeakingTimer(\'speech\')">▶️ Start</button>';
+                html += '<button type="button" class="deck-btn" onclick="pauseSpeakingTimer(\'speech\')">⏸️ Pause</button>';
+                html += '<button type="button" class="deck-btn" onclick="resetSpeakingTimer(\'speech\')">🔄 Reset</button>';
+                html += '</div>';
+                html += '<div id="speech-timer-status" style="font-size:0.85rem; color:#3730a3;">5-minute countdown for your speech <span class="jpn-text">（スピーチ本番用の5分間タイマー）</span></div>';
+                html += '</div>';
+
+                html += '</div>';
+
+                /* Speech Prompt box with 4 interactive textboxes (one below each part) + Example Speech */
+                const mainPromptEng = (lesson.prompt && typeof lesson.prompt.main === 'object') ? lesson.prompt.main.eng : (lesson.prompt ? lesson.prompt.main : '');
+                const mainPromptJpn = (lesson.prompt && typeof lesson.prompt.main === 'object' && lesson.prompt.main.jpn)
+                    ? lesson.prompt.main.jpn
+                    : ((lesson.prompt && lesson.prompt.mainJpn) ? lesson.prompt.mainJpn : getSpeakingPromptJpn(mainPromptEng));
+
+                html += '<div class="speakingtest-2col">';
+                html += '<div class="speech-prompt-card">';
+                html += '<div class="speech-prompt-header">';
+                html += '<h3 style="margin:0; border:none; padding:0; color:#ca8a04;">Speech Prompt <span class="jpn-text" style="font-size:0.95rem; font-weight:600; color:#a16207;">（スピーチのお題）</span></h3>';
+                html += '<button type="button" class="deck-btn" style="font-size:0.8rem; padding:5px 10px;" onclick="clearSpeakingPromptNotes(\'' + lesson.id + '\')">🗑️ Clear Notes</button>';
+                html += '</div>';
+                html += '<p style="font-weight:800; font-size:1.12rem; margin:0 0 4px 0; color:var(--text-dark);">' + mainPromptEng + '</p>';
+                if (mainPromptJpn) {
+                    html += '<p class="jpn-text" style="font-size:0.9rem; color:var(--text-light); margin:0 0 16px 0;">' + mainPromptJpn + '</p>';
+                } else {
+                    html += '<div style="margin-bottom:14px;"></div>';
+                }
+
+                let bPoints = (lesson.prompt && Array.isArray(lesson.prompt.bulletPoints)) ? lesson.prompt.bulletPoints : [];
+                const totalBoxes = 4;
+                for (let i = 0; i < totalBoxes; i++) {
+                    const rawBp = bPoints[i];
+                    const bpEng = rawBp
+                        ? (typeof rawBp === 'object' ? rawBp.eng : rawBp)
+                        : ('Part ' + (i + 1));
+                    const bpJpn = (rawBp && typeof rawBp === 'object' && rawBp.jpn)
+                        ? rawBp.jpn
+                        : ((lesson.prompt && lesson.prompt.bulletPointsJpn && lesson.prompt.bulletPointsJpn[i])
+                            ? lesson.prompt.bulletPointsJpn[i]
+                            : getSpeakingPromptJpn(bpEng, i));
+                    const maxPts = (i === 3) ? '4 pts' : '2 pts';
+
+                    html += '<div class="speech-prompt-part">';
+                    html += '<div class="speech-part-top">';
+                    html += '<div style="font-weight:700; font-size:1rem; color:var(--text-dark);">' + (i + 1) + '. ' + bpEng + '</div>';
+                    html += '<span class="speech-part-badge">Part ' + (i + 1) + ' • ' + maxPts + '</span>';
+                    html += '</div>';
+                    if (bpJpn) {
+                        html += '<div class="jpn-text" style="font-size:0.85rem; color:var(--text-light); margin-top:2px;">' + bpJpn + '</div>';
+                    }
+                    html += '<textarea class="speech-prompt-textbox" id="speech-prompt-note-' + lesson.id + '-' + i + '" placeholder="Brief notes only — not full sentences (Japanese OK) / 短いメモのみ記入（文ではなくキーワード・日本語可）" oninput="saveSpeakingPromptNote(\'' + lesson.id + '\', ' + i + ')"></textarea>';
+                    html += '</div>';
+                }
+                html += '</div>';
                 
-                html += '<div class="example-speech-card"><h3 style="margin-top:0; border:none;">Example Speech (PREP)';
+                html += '<div class="example-speech-card"><h3 style="margin-top:0; border:none; padding:0;">Example Speech (PREP) <span class="jpn-text" style="font-size:0.95rem; font-weight:600; color:var(--text-light);">（サンプルスピーチ）</span>';
                 html += '<button class="audio-btn" style="font-size:1rem; padding:2px; float:right;" onclick="playAudio(\'' + prepareAudioText(lesson.exampleSpeech.eng) + '\')">🔊</button></h3>';
                 html += '<p class="example-speech-text">' + lesson.exampleSpeech.eng + '</p>';
                 html += '<div class="jpn-text" style="margin-top:15px; padding-top:15px; border-top:1px dashed var(--border);">';
@@ -3924,7 +4673,11 @@
                 html += '</div></div>';
             }
 
-            if (lesson.homework && (!isSpeakingTest || lesson.homework.writingTask)) {
+            if (lesson.type === "opinion" && typeof renderSpeechSection === "function") {
+                html += renderSpeechSection(lesson);
+            }
+
+                        if (lesson.homework && (!isSpeakingTest || lesson.homework.writingTask)) {
                 html += '<div class="section-card" style="background-color: #f8fafc; border: 2px dashed var(--primary-light);">';
                 html += '<h3>Homework (宿題)</h3>';
 
@@ -3938,7 +4691,9 @@
                 }
 
                 if (lesson.homework.writingTask) {
-                    const writingHeading = isSpeakingTest ? 'Writing Task' : 'Task 2: Writing Task';
+                    const writingHeading = isSpeakingTest
+                        ? 'Writing Task <span class="jpn-text" style="font-weight:normal; font-size:0.95rem;">（ライティング課題）</span>'
+                        : 'Task 2: Writing Task';
                     html += '<h4>' + writingHeading + '</h4><div class="homework-box" style="border-left-color: var(--accent); background: white;">';
                     html += '<p><strong>Prompt:</strong> ' + lesson.homework.writingTask.promptEng + '</p>';
                     html += '<p class="jpn-text" style="font-size: 0.95rem; color: var(--text-light); margin-bottom: 0;">' + lesson.homework.writingTask.promptJpn + '</p>';
