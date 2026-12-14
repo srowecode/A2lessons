@@ -687,7 +687,7 @@ function renderSpeechSection(lesson) {
     let html = '<div class="section-card speech-section-card" id="speech-section-' + lesson.id + '">';
     html += '<div class="speech-section-header">';
     html += '<div>';
-    html += '<h3 style="margin:0; color:#4338ca; border-left-color:#4f46e5;">Speech <span class="jpn-text" style="font-size:0.95rem; font-weight:600; color:var(--text-light);">（スピーチ練習・IELTS形式）</span></h3>';
+    html += '<h3 style="margin:0; color:#4338ca; border-left-color:#4f46e5;">Speech <span class="jpn-text" style="font-size:0.95rem; font-weight:600; color:var(--text-light);">（スピーチ練習）</span></h3>';
     html += '<p style="margin:8px 0 2px 0; font-size:0.95rem; color:var(--text-dark);">' + promptData.instructionEng + '</p>';
     html += '<p class="jpn-text" style="margin:2px 0 0 0; font-size:0.86rem; color:var(--text-light);">' + promptData.instructionJpn + '</p>';
     html += '</div>';

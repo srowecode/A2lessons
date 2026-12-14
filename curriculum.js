@@ -1032,7 +1032,7 @@ pronunciation: {
         title: "Lesson 007: Speaking Test - A good routine",
         goal: "Prepare and deliver a short speech about your routine. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(自分の日課について短いスピーチを準備し、発表してください。)</span>",
         prompt: { 
- main: "Describe a daily routine or habit that you have.", 
+ main: "Describe a personal or work habit", 
             bulletPoints: [
                 "Say what your daily habit is", 
                 "Say when and how often you do it", 
@@ -1492,7 +1492,7 @@ pronunciation: {
     { "eng": "In my experience...", "jpn": "私の経験では...", "exampleEng": "In my experience, PayPay is very easy to use.", "exampleJpn": "私の経験では、PayPayはとても使いやすいです。" },
     { "eng": "As far as I know...", "jpn": "私の知る限り...", "exampleEng": "As far as I know, they do not accept credit cards.", "exampleJpn": "私の知る限り、彼らはクレジットカードを受け付けていません。" },
     { "eng": "I'm pretty sure...", "jpn": "確か... / 私の知る限りでは...", "exampleEng": "I'm pretty sure the fee is only 200 yen.", "exampleJpn": "確か、手数料はたった200円のはずです。" },
-    { "eng": "Basically...", "jpn": "要するに... / 基本的に...", "exampleEng": "Basically, you just scan the code to pay.", "exampleJpn": "基本的に、支払うにはコードをスキャンするだけです。" },
+    { "eng": "In my opinion...", "jpn": "私の考えでは...", "exampleEng": "In my opinion, paying with credit card is easier.", "exampleJpn": "私の考えでは、クレジットカードでの支払いのほうが簡単だと思います。" },
     { "eng": "Generally speaking...", "jpn": "一般的に言って...", "exampleEng": "Generally speaking, younger people prefer apps to cash.", "exampleJpn": "一般的に言って、若い人は現金よりもアプリを好みます。" }
   ],
   "homework": {
@@ -2045,8 +2045,8 @@ pronunciation: {
             ] 
         },
         exampleSpeech: { 
-            eng: "My favorite store is a small bookshop called Green Leaf Books. It is a very old bookshop. It is located near the train station in my town, right across from the big park. It is easy to find because it has a green door and a sign with a picture of a tree. Inside, there are many wooden shelves full of books, notebooks, and cute pens. Last month, I visited the shop and bought a blue notebook. I needed it for my English class, so I was very happy when I saw it on the front table. When I bought it, the shopkeeper gave me a free sticker with a cat on it. I bring this book to every one of my English classes. I love cats. I really like this store because it is quiet and friendly. The shopkeeper always smiles and helps me find good books. For example, last week I asked for a new book, and she showed me three great choices in two minutes. Secondly, the prices are not too high for students. When I bought the blue notebook, it only cost two dollars. There is a small reading corner too with soft chairs where students can sit and read. I sometimes go there to study. Finally, I love spending time there on Saturday afternoons when I want to relax and look at new books. Thank you for listening.", 
-  jpn: "「私のお気に入りの店は、『グリーン・リーフ・ブックス』という小さな本屋です。とても歴史のある本屋で、私の町の駅の近く、大きな公園の真向かいにあります。緑色のドアと、木の絵が描かれた看板があるので、すぐに見つけられます。店内には、本やノート、かわいいペンでいっぱいの木製の棚がたくさん並んでいます。先月、その店を訪れて、青いノートを買いました。英語の授業で必要だったので、店先のテーブルにそれが置いてあるのを見てとても嬉しかったです。買った時、店主さんが猫の絵が描かれたステッカーをサービスでくれました。私はこのノートを英語の授業のたびに持っていきます。猫が大好きなんです。このお店は静かでアットホームな雰囲気なので、本当に気に入っています。店主さんはいつも笑顔で、良い本を見つけるのを手伝ってくれます。例えば、先週新しい本を探していると伝えたところ、2分もかからずに3冊の素晴らしい本を紹介してくれました。また、学生にとって手頃な価格設定も魅力です。青いノートを買った時は、たったの2ドルでした。店には柔らかい椅子のある小さな読書コーナーもあり、学生が座って本を読むことができます。私も時々そこで勉強しに行きます。最後に、リラックスして新しい本を見て回りたい土曜日の午後、そこで過ごす時間が大好きです。お聞きいただきありがとうございました。" 
+            eng: "Honestly, I don't think I have a favorite store. But I do go to my local bookshop a lot. It is called Green Leaf Books. It is a very old bookshop. In my experience, I think that it's better to buy books at a store than online. Green Leaf Books is located near the train station in my town, right across from the big park. It is easy to find because it has a green door and a sign with a picture of a tree. Inside, there are many wooden shelves full of books, notebooks, and cute pens. Last month, I visited the shop and bought a blue notebook. I needed it for my English class, so I was very happy when I saw it on the front table. When I bought it, the shopkeeper gave me a free sticker with a cat on it. I bring this book to every one of my English classes. I love cats. I like this shop for three reasons. Firstly, the staff always smiles and helps me find good books. For example, last week I asked for a new book, and she showed me three great ones in two minutes. Secondly, in comparison to other bookstores, it is really cheap. When I bought the blue notebook, it only cost two dollars. There is a small reading corner too with soft chairs where students can sit and read. I love spending time there on Saturday afternoons when I want to relax and look at new books. Thank you for listening.", 
+  jpn: "正直なところ、特に好きな本屋はないと思います。でも、近所の本屋にはよく行きます。「グリーン・リーフ・ブックス」というお店で、とても歴史のある本屋です。私の経験上、本はネットより実店舗で買ったほうがいいと思います。「グリーン・リーフ・ブックス」は、私の町の駅の近くにあり、大きな公園の真向かいにあります。緑色のドアと木の絵が描かれた看板があるので、見つけやすいです。店内には、本やノート、かわいいペンでいっぱいの木製の棚がたくさんあります。先月、そのお店に行って青いノートを買いました。英語の授業で必要だったので、入り口のテーブルにそれが置いてあるのを見てとても嬉しかったです。購入すると、店主が猫の絵が描かれたステッカーをサービスでくれました。私はこのノートを英語の授業のたびに持参しています。私は猫が大好きです。このお店が好きな理由は3つあります。第一に、店員さんはいつも笑顔で、良い本を見つけるのを手伝ってくれます。例えば、先週新しい本を探していると伝えたところ、2分もかからずに3冊の素晴らしい本を紹介してくれました。第二に、他の書店と比べて本当に安いことです。青いノートを買ったとき、たったの2ドルでした。また、柔らかい椅子のある小さな読書コーナーもあり、学生たちはそこで座って本を読むことができます。リラックスして新しい本を見てみたいと思う土曜日の午後、そこで過ごすのが大好きです。お聞きいただきありがとうございました。" 
 },
         homework: {
             writingTask: { promptEng: "Write your own short speech describing your favorite store.", promptJpn: "あなたのお気に入りの店を描写する短いスピーチを自分で書いてください。" }
@@ -2491,12 +2491,12 @@ pronunciation: {
                 ] 
             }
         ],
-        expressions: [
+expressions: [
             { eng: "In my experience...", jpn: "私の経験では...", exampleEng: "In my experience, human mistakes are the most dangerous.", exampleJpn: "私の経験では、人為的ミスが最も危険です。" },
             { eng: "Unfortunately...", jpn: "残念ながら...", exampleEng: "Unfortunately, we lost all the data.", exampleJpn: "残念ながら、私たちはすべてのデータを失いました。" },
-            { eng: "For instance...", jpn: "例えば...", exampleEng: "Hardware can fail. For instance, a hard drive can break.", exampleJpn: "ハードウェアは故障する可能性があります。例えば、ハードドライブが壊れることがあります。" },
+            { eng: "In addition...", jpn: "さらに / 加えて...", exampleEng: "Hardware can fail. In addition, a hard drive can break.", exampleJpn: "ハードウェアは故障する可能性があります。さらに、ハードドライブが壊れることがあります。" },
             { eng: "As a result...", jpn: "その結果...", exampleEng: "The server crashed. As a result, the website went offline.", exampleJpn: "サーバーがクラッシュしました。その結果、ウェブサイトはオフラインになりました。" },
-            { eng: "In the end...", jpn: "結局のところ / 最後には...", exampleEng: "In the end, we learned a very important lesson.", exampleJpn: "結局のところ、私たちは非常に重要な教訓を学びました。" }
+            { eng: "After that...", jpn: "その後...", exampleEng: "After that, we learned a very important lesson.", exampleJpn: "その後、私たちは非常に重要な教訓を学びました。" }
         ],
         homework: {
             vocab: [
@@ -2825,12 +2825,11 @@ pronunciation: {
         ],
 expressions: [
             { eng: "For me...", jpn: "私にとっては...", exampleEng: "For me, human mistakes are the most dangerous.", exampleJpn: "私にとっては、人為的ミスが最も危険です。" },
-            { eng: "Actually...", jpn: "実は...", exampleEng: "Actually, I was very afraid of my boss.", exampleJpn: "実は、私は上司をとても恐れていました。" },
-            { eng: "So...", jpn: "だから...", exampleEng: "We shared our mistakes. So, the team improved.", exampleJpn: "私たちはミスを共有しました。だから、チームは向上しました。" },
-            { eng: "For example...", jpn: "例えば...", exampleEng: "Bad communication causes errors. For example, sending the wrong file.", exampleJpn: "悪いコミュニケーションはエラーを引き起こします。例えば、間違ったファイルを送ることです。" },
-            { eng: "In the end...", jpn: "最後には... / 結局...", exampleEng: "In the end, we must work together to succeed.", exampleJpn: "最後には、私たちは成功するために一緒に働かなければなりません。" }
-        ],
-        homework: {
+            { eng: "In the end...", jpn: "最後には... / 結局...", exampleEng: "In the end, we must work together to succeed.", exampleJpn: "最後には、私たちは成功するために一緒に働かなければなりません。" },
+            { eng: "At first...", jpn: "最初は...", exampleEng: "At first, I was very afraid of my boss.", exampleJpn: "最初は、私は上司をとても恐れていました。" },
+            { eng: "When...", jpn: "...とき", exampleEng: "When we shared our mistakes, the team improved.", exampleJpn: "私たちがミスを共有したとき、チームは向上しました。" },
+            { eng: "At that time...", jpn: "そのときは...", exampleEng: "At that time, bad communication caused many errors.", exampleJpn: "そのときは、悪いコミュニケーションが多くのエラーを引き起こしました。" }
+        ],        homework: {
             vocab: [
     { eng: "Pay for an app", jpn: "アプリにお金を払う", exEng: "Most games are free, so I rarely pay for an app.", exJpn: "ほとんどのゲームは無料なので、アプリにお金を払うことはめったにありません。" },																									
 { eng: "Use a free version", jpn: "無料版を使う", exEng: "I use a free version of this program at home.", exJpn: "家ではこのプログラムの無料版を使っています。" },																									
@@ -3034,9 +3033,9 @@ clickingGames: [
         chapter: "Chapter 3: IT Problems",
         type: "speakingtest",
         title: "Lesson 021: Speaking Test - An Incident Report",
-        goal: "Give an incident report for a resolved tech issue using the PREP method. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(PREP法を使って、解決した技術的な問題についての障害レポート（インシデントレポート）を発表する。)</span>",
+        goal: "Give a speech about a work related problem you solved. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(仕事上で解決した問題についてスピーチをしてください。)</span>",
         prompt: { 
-            main: "Describe a tech problem you fixed.", 
+            main: "Describe a work or tech problem you sovled.", 
             bulletPoints: [
                 "Say what the problem was", 
                 "Say when the problem happened", 
@@ -3045,11 +3044,11 @@ clickingGames: [
             ] 
         },
         exampleSpeech: { 
-            eng: "Today, I will talk about a big computer problem I fixed. The company website was broken. Customers could not buy things.\n\nThis happened last Tuesday morning. I went to the office. My boss was worried. First, I checked the server. It was fine. Next, I checked the code. A new worker made a mistake. They deleted an important file. Because of this, the website stopped working.\n\nFixing this was very important. The website is our biggest store. When it is broken, we lose money. I found the old file and put it back. After that, the website worked again right away.\n\nI think this was a good lesson. We must be careful. Now, we have a new rule to keep the files safe.", 
-            jpn: "今日は、私が直した大きなコンピュータの問題について話します。会社のウェブサイトが壊れました。お客さんは物を買うことができませんでした。\n\nこれは先週の火曜日の朝に起きました。会社に行くと、上司は心配していました。まず、サーバーを見ました。サーバーは大丈夫でした。次に、コードを見ました。新しい人がミスをしました。大切なファイルを消してしまったのです。それで、ウェブサイトが止まりました。\n\nウェブサイトは一番大きなお店なので、直すことは大切でした。ウェブサイトが止まると、会社はお金を失います。私は古いファイルを見つけて、元に戻しました。その後、ウェブサイトはすぐにまた動きました。\n\nこれは良い勉強になったと思います。私たちは気をつけなければなりません。今、ファイルを安全にするための新しいルールがあります。" 
+            eng: "Two weeks ago, I solved a problem at work. The cash register in our cafe kept having problems when customers paid by card. The problem first happened on a rainy Friday afternoon around 2 pm. At that time, the line got very long, so some customers looked tired and a bit angry. Also, my coworker had to write receipts by hand, which slowed us down even more. To solve the problem, first, I turned the register off and on. Then checked the cord, but the screen froze again after three minutes. So I opened the settings menu, downloaded the new software update, and restarted the register. After that, we tested ten cards, and every payment went through fast. Fixing this problem was important because it made the line move quickly and helped customers feel welcome. For example, customers did not have to wait in the rain near the door, and people who needed a quick coffee before work could leave quickly. In addition, our team did not feel so stressed during the busy hours. ", 
+            jpn: "2週間前、職場である問題を解決しました。私たちのカフェのレジは、お客様がカードで支払いをされる際に、頻繁に不具合を起こしていました。この問題は、雨の降る金曜日の午後2時頃に初めて発生しました。その時は行列が非常に長くなっており、お客様の中には疲れた様子で、少しイライラしている人もいました。また、同僚が手書きでレシートを作成しなければならなかったため、作業がさらに遅くなってしまいました。問題を解決するために、まずレジの電源を一度切ってから入れ直しました。次に電源コードを確認しましたが、3分後に画面が再びフリーズしてしまいました。そこで設定メニューを開き、新しいソフトウェアアップデートをダウンロードして、レジを再起動しました。その後、10枚のカードでテストを行ったところ、すべての決済がスムーズに完了しました。この問題を解決できたことは、列の進行を速め、お客様に心地よく過ごしていただけるよう貢献できたという点で重要でした。例えば、お客様は雨の中、入り口付近で待つ必要がなくなり、出勤前にさっとコーヒーを飲みたいという方もすぐに店を出ることができました。さらに、繁忙時間帯でも私たちのチームはそれほどストレスを感じずに済みました。。" 
         },
         homework: {
-            writingTask: { promptEng: "Write your own short speech describing an incident or problem you fixed. Please include at least 4 vocabulary words from today's lesson.", promptJpn: "あなたが直した出来事や問題を描写する短いスピーチを自分で書いてください。今日のレッスンで学んだ語彙を少なくとも4つ含めてください。" }
+            writingTask: { promptEng: "Write your own short speech describing an incident or problem you fixed.", promptJpn: "あなたが直した出来事や問題を描写する短いスピーチを自分で書いてください。" }
         }
     },
 {
