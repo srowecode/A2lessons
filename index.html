@@ -1761,7 +1761,8 @@
 
         <div id="lessonContent" style="display: none;"></div>
     </div>
-<script src="transitions.js"></script>
+<script src="grammar.js"></script>
+    <script src="transitions.js"></script>
     <script src="readings.js"></script>
     <script src="speech.js"></script>
     <script src="curriculum.js"></script>
@@ -1866,9 +1867,20 @@
                     if (l.homework && l.homework.vocab && Array.isArray(l.homework.vocab)) {
                         l.homework.vocab.forEach(v => allVocab.push({ ...v, sourceLesson: l.title + " (HW)" }));
                     }
-                    if (l.grammarPoints && Array.isArray(l.grammarPoints)) {
-                        l.grammarPoints.forEach(g => allGrammar.push({ ...g, sourceLesson: l.title }));
+                    let effectiveGrammar = null;
+                    if (l.type === 'opinion') {
+                        effectiveGrammar = (typeof getGrammarPointsForOpinionLesson === 'function')
+                            ? getGrammarPointsForOpinionLesson(l, opinionSummaryCounter++)
+                            : l.grammarPoints;
+                    } else if (l.type === 'transactional' || l.type === 'casestudy') {
+                        effectiveGrammar = l.grammarPoints;
+                    } else {
+                        effectiveGrammar = l.grammarPoints;
                     }
+                    if (effectiveGrammar && Array.isArray(effectiveGrammar)) {
+                        effectiveGrammar.forEach(g => allGrammar.push({ ...g, sourceLesson: l.title }));
+                    }
+
                     if (l.type === 'transactional') {
                         if (l.expressionsA && Array.isArray(l.expressionsA)) {
                             l.expressionsA.forEach(cat => allSpeakingFunctions.push({ ...cat, category: `[Person A] ${cat.category}`, sourceLesson: l.title }));
@@ -1879,12 +1891,21 @@
                         if (!l.expressionsA && !l.expressionsB && l.expressions && Array.isArray(l.expressions)) {
                             l.expressions.forEach(cat => allSpeakingFunctions.push({ ...cat, sourceLesson: l.title }));
                         }
-                    } else {
-                        const lessonExps = (l.type === 'opinion' && typeof getTransitionsForLesson === 'function')
-                            ? getTransitionsForLesson(l.id)
-                            : l.expressions;
-                        if (lessonExps && Array.isArray(lessonExps)) {
-                            lessonExps.forEach(exp => {
+                    }
+
+                    if (l.type === 'opinion') {
+                        let lessonExps = [];
+                        if (typeof getTransitionsForLesson === 'function') {
+                            const fromFn = getTransitionsForLesson(l.id);
+                            if (Array.isArray(fromFn) && fromFn.length > 0) {
+                                lessonExps = fromFn;
+                            }
+                        }
+                        if (lessonExps.length === 0 && typeof transitionsData !== 'undefined' && transitionsData && Array.isArray(transitionsData[l.id])) {
+                            lessonExps = transitionsData[l.id];
+                        }
+                        if (Array.isArray(lessonExps)) {
+                            lessonExps.slice(0, 7).forEach(exp => {
                                 allTransitional.push({ ...exp, sourceLesson: l.title });
                             });
                         }
@@ -1920,6 +1941,7 @@
                 currentSpeakingTests = [];
             };
 
+            let opinionSummaryCounter = 0;
             a2Curriculum.forEach((lesson) => {
                 if (currentChapterName && lesson.chapter !== currentChapterName) {
                     flushChapter();
@@ -3079,7 +3101,7 @@ html += '</tbody></table></div></div>';
             (expressions || []).forEach(exp => {
                 const clean = stripHtmlTags(exp.eng).trim();
                 const key = clean.toLowerCase();
-                if (clean && !seen.has(key) && wheelItems.length < 15) {
+                if (clean && !seen.has(key) && wheelItems.length < 21) {
                     seen.add(key);
                     wheelItems.push({ ...exp, cleanEng: clean });
                 }
@@ -3590,7 +3612,7 @@ html += '</tbody></table></div></div>';
             html += '<div class="summary-stat-box" onclick="scrollToReviewPart(\'review-part-3\')">';
             html += '<span class="summary-stat-part" style="background:#d97706;">Part 3</span>';
             html += '<span class="summary-stat-num" style="color:#d97706;">' + data.transitionalExpressions.length + '</span>';
-            html += '<span class="summary-stat-label">Transitional Expressions</span>';
+            html += '<span class="summary-stat-label">Expressions</span>';
             html += '</div>';
 
             html += '<div class="summary-stat-box" onclick="scrollToReviewPart(\'review-part-4\')">';
@@ -3705,7 +3727,8 @@ html += '</tbody></table></div></div>';
             html += '</div>';
 
             html += '<div class="collapse-toggle-bar">';
-            html += '<span style="font-weight:700; color:var(--text-dark);">📖 Chapter Grammar Reference (' + data.grammarPoints.length + ' Grammar Points)</span>';
+            const gramRefCountLabel = (data.grammarPoints.length === 21) ? '21 Grammar Points' : (data.grammarPoints.length + ' Grammar Points');
+            html += '<span style="font-weight:700; color:var(--text-dark);">📖 Chapter Grammar Reference (' + gramRefCountLabel + ')</span>';
             html += '<button class="action-btn" style="margin:0; background:#059669; font-size:0.9rem; padding:8px 16px;" onclick="toggleElement(\'summary-grammar-collapse\')">👁️ Show / Hide Grammar List</button>';
             html += '</div>';
 
@@ -3740,8 +3763,8 @@ html += '</tbody></table></div></div>';
             html += '<div class="review-part-banner part-3">';
             html += '<div class="review-part-title-wrap">';
             html += '<span class="review-part-badge">Part 3</span>';
-            html += '<h3 class="review-part-heading">Transitional Expressions</h3>';
-            html += '<span class="review-part-jpn jpn-text">（トランジション表現）</span>';
+            html += '<h3 class="review-part-heading">Expressions</h3>';
+            html += '<span class="review-part-jpn jpn-text">（表現）</span>';
             html += '</div></div>';
 
             html += '<div class="section-card">';
@@ -3758,12 +3781,12 @@ html += '</tbody></table></div></div>';
             html += '<div>';
             html += '<button type="button" id="wheel-spin-btn" class="wheel-spin-btn" onclick="spinTransitionWheel()">🎡 SPIN THE WHEEL!</button>';
             html += '<div id="wheel-result-area" class="wheel-result-box">';
-            html += '<p style="margin:0; font-size:1.05rem; color:#92400e; font-weight:600;">Click <strong>SPIN THE WHEEL!</strong> to pick a transitional expression from this chapter (up to 20 expressions on the wheel).</p>';
-            html += '<p class="jpn-text" style="margin:6px 0 0 0; font-size:0.88rem; color:#b45309;">ボタンを押してルーレットをスタート！（最大20個の表現がセットされています）</p>';
+            html += '<p style="margin:0; font-size:1.05rem; color:#92400e; font-weight:600;">Click <strong>SPIN THE WHEEL!</strong> to pick a transitional expression from this chapter (21 expressions on the wheel).</p>';
+            html += '<p class="jpn-text" style="margin:6px 0 0 0; font-size:0.88rem; color:#b45309;">ボタンを押してルーレットをスタート！（最大21個の表現がセットされています）</p>';
             html += '</div></div></div>';
 
             html += '<div class="collapse-toggle-bar">';
-            html += '<span style="font-weight:700; color:var(--text-dark);">📋 All Transitional Expressions (' + data.transitionalExpressions.length + ' Items)</span>';
+            html += '<span style="font-weight:700; color:var(--text-dark);">📋 All Expressions (' + data.transitionalExpressions.length + ' Items)</span>';
             html += '<button class="action-btn" style="margin:0; background:#d97706; font-size:0.9rem; padding:8px 16px;" onclick="toggleElement(\'summary-transitional-collapse\')">👁️ Show / Hide Full List</button>';
             html += '</div>';
 
@@ -3950,8 +3973,9 @@ function loadLesson(internalCall = false) {
             }
         }
 
-        function renderGrammarPoints(lesson, wrapCard = true, horizontal = false) {
-            if (!lesson.grammarPoints || lesson.grammarPoints.length === 0) return "";
+        function renderGrammarPoints(lesson, wrapCard = true, horizontal = false, overrideGrammarPoints = null) {
+            const activeGrammarPoints = Array.isArray(overrideGrammarPoints) ? overrideGrammarPoints : lesson.grammarPoints;
+            if (!activeGrammarPoints || activeGrammarPoints.length === 0) return "";
             let htmlStr = wrapCard ? '<div class="section-card" style="margin-bottom: 25px;">' : '';
             htmlStr += '<h3 style="color: #15803d; border-left-color: #22c55e;">Grammar Explanations</h3>';
             htmlStr += '<p class="jpn-text" style="color:var(--text-light); margin-top:0; font-size:0.95rem;">Review the detailed grammar rules and examples below.</p>';
@@ -3960,7 +3984,7 @@ function loadLesson(internalCall = false) {
                 htmlStr += '<div class="grammar-row-box"><div class="grammar-horizontal-grid">';
             }
 
-            let gPoints = lesson.grammarPoints || [];
+            let gPoints = activeGrammarPoints || [];
             for (let i = 0; i < gPoints.length; i++) {
                 let g = gPoints[i];
                 const boxId = `grammar-box-${lesson.id}-${i}`;
@@ -4363,50 +4387,21 @@ function loadLesson(internalCall = false) {
                 html += '</div>';
 
                 if (lesson.type === "opinion") {
+                    let opinionSlotIdx = 0;
+                    for (let k = 0; k < lessonIndex; k++) {
+                        if (currArray[k] && currArray[k].type === "opinion") {
+                            opinionSlotIdx++;
+                        }
+                    }
+                    const opinionGrammarPoints = (typeof getGrammarPointsForOpinionLesson === 'function')
+                        ? getGrammarPointsForOpinionLesson(lesson, opinionSlotIdx)
+                        : (lesson.grammarPoints || []);
+
                     html += '<div class="layout-4col">';
 
+                    /* Column 1: Discussion Questions */
                     html += '<div class="section-card" style="margin-bottom: 0; min-width: 0; height: 100%; background: #faf5ff; border: 1px solid #e9d5ff; display: flex; flex-direction: column; justify-content: flex-start;">';
-                    html += '<h3 style="color: #7e22ce; border-left-color: #a855f7;">Discussion Topics</h3>';
-                    html += '<p style="color: #6b21a8; font-weight: 700; margin-top: 0; margin-bottom: 4px; font-size: 0.95rem;">Use this content to ask questions</p>';
-                    html += '<p class="jpn-text" style="color: var(--text-light); margin-top: 0; font-size: 0.85rem;">質問をする際にこの内容を使用してください。</p>';
-                    
-                    const topics = lesson.discussionTopics || (typeof discussionTopicsData !== 'undefined' ? discussionTopicsData[lesson.id] : null);
-                    if (topics) {
-                        html += '<div style="display: flex; flex-direction: column; gap: 15px; margin-top: 15px; justify-content: flex-start;">';
-                        topics.forEach((t, tIdx) => {
-                            const topicCardId = `topic-card-${lesson.id}-${tIdx}`;
-                            const articleId = `article-box-${lesson.id}-${tIdx}`;
-                            const themeTitle = t.theme || t.titleEng || '';
-                            const themeTitleJpn = t.themeJpn || t.titleJpn || '';
-                            const subItems = t.sub || t.subtopics || [];
-
-                            html += '<div id="' + topicCardId + '" style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #e9d5ff; box-shadow: 0 2px 4px rgba(0,0,0,0.02); display: flex; gap: 10px; align-items: flex-start;">';
-                            html += '<input type="checkbox" onchange="toggleComplete(this, \'' + topicCardId + '\')">';
-                            html += '<div style="width: 100%;' + (t.article ? ' cursor:pointer;' : '') + '"' + (t.article ? ' onclick="toggleElement(\'' + articleId + '\')"' : '') + '>';
-                            html += '<div style="font-weight: bold; color: var(--text-dark); font-size: 1.05rem;">' + themeTitle + (t.article ? ' 📖' : '') + '</div>';
-                            html += '<div class="jpn-text" style="font-size: 0.85rem; color:var(--text-light); margin-bottom: 10px;">' + themeTitleJpn + '</div>';
-                            html += '<ul style="margin: 0; padding-left: 18px; list-style: disc; font-size: 0.95rem; color: var(--text-dark);">';
-                            subItems.forEach((s) => {
-                                html += '<li style="margin-bottom: 6px;">';
-                                html += '<div>' + s.eng + '<span class="jpn-text" style="font-size:0.85rem; color:var(--text-light); display:block; margin-top:2px;">' + s.jpn + '</span></div></li>';
-                            });
-                            html += '</ul>';
-                            if (t.article) {
-                                html += '<div id="' + articleId + '" style="display: none; margin-top: 12px; padding: 12px; background: #faf5ff; border-left: 4px solid #a855f7; border-radius: 4px;">';
-                                html += '<p style="font-size: 0.95rem; font-weight: 500; margin-top: 0; color: var(--text-dark);">' + t.article.eng + '</p>';
-                                if (t.article.jpn) {
-                                    html += '<p class="jpn-text" style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 0; border-top: 1px dashed #e9d5ff; padding-top: 8px;">' + t.article.jpn + '</p>';
-                                }
-                                html += '</div>';
-                            }
-                            html += '</div></div>';
-                        });
-                        html += '</div>';
-                    }
-                    html += '</div>';
-
-                    html += '<div class="section-card" style="margin-bottom: 0; min-width: 0; height: 100%; background: #faf5ff; border: 1px solid #e9d5ff; display: flex; flex-direction: column; justify-content: flex-start;">';
-                    html += '<h3 style="color: #7e22ce; border-left-color: #a855f7;">10 Discussion Questions</h3>';
+                    html += '<h3 style="color: #7e22ce; border-left-color: #a855f7;">Discussion Questions</h3>';
                     html += '<p style="color: #6b21a8; font-weight: 700; margin-top: 0; margin-bottom: 4px; font-size: 0.95rem;">Use this content to ask questions</p>';
                     html += '<p class="jpn-text" style="color: var(--text-light); margin-top: 0; font-size: 0.85rem;">質問をする際にこの内容を使用してください。</p>';
                     html += '<ul class="question-list" style="padding-left: 0; list-style: none; display: flex; flex-direction: column; justify-content: flex-start; gap: 10px; margin-bottom: 0; margin-top: 15px;">';
@@ -4420,6 +4415,7 @@ function loadLesson(internalCall = false) {
                     }
                     html += '</ul></div>';
 
+                    /* Column 2: Expressions */
                     const transCatMeta = (typeof getTransitionCategoryForLesson === 'function')
                         ? getTransitionCategoryForLesson(lesson.id)
                         : null;
@@ -4429,7 +4425,7 @@ function loadLesson(internalCall = false) {
                     opExp = opExp.slice(0, 7);
 
                     html += '<div class="section-card" style="margin-bottom: 0; min-width: 0; height: 100%; background: #f0fdf4; border: 1px solid #bbf7d0; display: flex; flex-direction: column; justify-content: flex-start;">';
-                    html += '<h3 style="color: #15803d; border-left-color: #22c55e;">Transitional Expressions</h3>';
+                    html += '<h3 style="color: #15803d; border-left-color: #22c55e;">Expressions</h3>';
                     if (transCatMeta) {
                         html += '<div style="margin-top: -6px; margin-bottom: 8px; font-size: 0.9rem; font-weight: 700; color: #15803d;">📂 ' + transCatMeta.category + ' <span class="jpn-text" style="font-weight: normal; color: var(--text-light);">(' + transCatMeta.categoryJpn + ')</span></div>';
                     }
@@ -4488,14 +4484,16 @@ function loadLesson(internalCall = false) {
                         }
                         html += '</div></li>';
                     }
-                    html += '</ul></div>';
-                    
-                    html += '<div style="margin-top: 15px;">';
-                    html += renderGrammarPoints(lesson, false);
-                    html += '</div></div>';
+                    html += '</ul></div></div>';
 
+                    /* Column 3: Grammar (pulled from grammar.js) */
                     html += '<div class="section-card" style="margin-bottom: 0; min-width: 0; height: 100%; background: #f0fdf4; border: 1px solid #bbf7d0; display: flex; flex-direction: column; justify-content: flex-start;">';
-                    html += '<h3 style="color: #15803d; border-left-color: #22c55e;">Target Vocabulary</h3>';
+                    html += renderGrammarPoints(lesson, false, false, opinionGrammarPoints);
+                    html += '</div>';
+
+                    /* Column 4: Vocabulary */
+                    html += '<div class="section-card" style="margin-bottom: 0; min-width: 0; height: 100%; background: #f0fdf4; border: 1px solid #bbf7d0; display: flex; flex-direction: column; justify-content: flex-start;">';
+                    html += '<h3 style="color: #15803d; border-left-color: #22c55e;">Vocabulary</h3>';
                     html += '<p style="color: #166534; font-weight: 700; margin-top: 0; margin-bottom: 4px; font-size: 0.95rem;">Use this content to answer questions</p>';
                     html += '<p class="jpn-text" style="color: var(--text-light); margin-top: 0; font-size: 0.85rem;">質問に答える際にこの内容を使用してください。</p>';
                     html += '<ul style="padding-left: 0; list-style: none; margin: 15px 0 0 0; display: flex; flex-direction: column; justify-content: flex-start; gap: 10px;">';
@@ -4533,6 +4531,7 @@ function loadLesson(internalCall = false) {
                     html += '<li><strong>Step 2: Shadowing (ステップ2：シャドーイング)</strong>Listen and repeat each sentence from the dialogue while looking at the script. <span class="jpn-text" style="color:var(--text-light); font-size:0.8rem;">(台本を見ながら、会話の各文を聞いては繰り返してください。)</span></li>';
                     html += '</ul>';
                     html += '</div></div>';
+
 
                     html += '<div class="audio-controls-panel" style="flex-direction: column; align-items: stretch; gap: 10px;">';
                     html += '<div style="display: flex; gap: 10px; flex-wrap: wrap;">';
@@ -4576,6 +4575,9 @@ function loadLesson(internalCall = false) {
                         html += '</div></div>';
                     }
                     html += '</div></div>';
+                    if (lesson.type === "transactional") {
+                        html += renderGrammarPoints(lesson, true, true);
+                    }
 
                     const renderFunctionColumn = (title, subtitleEng, subtitleJpn, expArray, prefix, themeBg, themeBorder, headerColor) => {
                         let colHtml = '<div class="section-card" style="background:' + themeBg + '; border:1px solid ' + themeBorder + ';">';
@@ -4657,7 +4659,7 @@ function loadLesson(internalCall = false) {
 
                 html += renderInteractiveGrammar(lesson);
 
-                if (lesson.type !== "opinion") {
+                if (lesson.type !== "opinion" && lesson.type !== "transactional") {
                     html += renderGrammarPoints(lesson, true, true);
                 }
             }
@@ -4677,34 +4679,68 @@ function loadLesson(internalCall = false) {
                 html += renderSpeechSection(lesson);
             }
 
-                        if (lesson.homework && (!isSpeakingTest || lesson.homework.writingTask)) {
+                        let opHwSlot = 0;
+                        if (lesson.type === "opinion") {
+                            for (let k = 0; k < lessonIndex; k++) {
+                                if (currArray[k] && currArray[k].type === "opinion") {
+                                    opHwSlot++;
+                                }
+                            }
+                        }
+                        const opGrammarHw = (lesson.type === "opinion" && typeof getHomeworkForOpinionLesson === 'function')
+                            ? getHomeworkForOpinionLesson(lesson, opHwSlot)
+                            : null;
+                        const effectiveHomework = lesson.homework || opGrammarHw;
+
+                        if (effectiveHomework && (!isSpeakingTest || effectiveHomework.writingTask)) {
                 html += '<div class="section-card" style="background-color: #f8fafc; border: 2px dashed var(--primary-light);">';
                 html += '<h3>Homework (宿題)</h3>';
 
-                if (!isSpeakingTest && lesson.homework.vocab && lesson.homework.vocab.length > 0) {
+                if (!isSpeakingTest && effectiveHomework.vocab && effectiveHomework.vocab.length > 0) {
                     html += '<h4>Task 1: Vocabulary Building [ボキャブラリー構築]</h4><div class="vocab-grid">';
-                    let hVocab = lesson.homework.vocab || [];
+                    let hVocab = effectiveHomework.vocab || [];
                     for (let i = 0; i < hVocab.length; i++) {
                         html += renderVocabItem(hVocab[i]);
                     }
                     html += '</div>';
                 }
 
-                if (lesson.homework.writingTask) {
+                if (effectiveHomework.writingTask) {
                     const writingHeading = isSpeakingTest
                         ? 'Writing Task <span class="jpn-text" style="font-weight:normal; font-size:0.95rem;">（ライティング課題）</span>'
                         : 'Task 2: Writing Task';
                     html += '<h4>' + writingHeading + '</h4><div class="homework-box" style="border-left-color: var(--accent); background: white;">';
-                    html += '<p><strong>Prompt:</strong> ' + lesson.homework.writingTask.promptEng + '</p>';
-                    html += '<p class="jpn-text" style="font-size: 0.95rem; color: var(--text-light); margin-bottom: 0;">' + lesson.homework.writingTask.promptJpn + '</p>';
+                    html += '<p><strong>Prompt:</strong> ' + effectiveHomework.writingTask.promptEng + '</p>';
+                    html += '<p class="jpn-text" style="font-size: 0.95rem; color: var(--text-light); margin-bottom: 0;">' + effectiveHomework.writingTask.promptJpn + '</p>';
                     html += '</div>';
                 }
 
-                if (!isSpeakingTest && lesson.homework.clickingGames) {
-                    html += '<h4>' + (lesson.homework.clickingGamesTitle || 'Task 3: Grammar Practice (Sentence Builder)') + '</h4>';
-                    html += '<p class="jpn-text" style="color:var(--text-light); margin-top:0; font-size:0.95rem;">' + (lesson.homework.clickingGamesDesc || 'Translate the sentences using the target grammar structures.') + '</p>';
-                    for (let i = 0; i < lesson.homework.clickingGames.length; i++) {
-                        let game = lesson.homework.clickingGames[i];
+                let opinionHwSlotIdx = 0;
+                if (lesson.type === "opinion") {
+                    for (let k = 0; k < lessonIndex; k++) {
+                        if (currArray[k] && currArray[k].type === "opinion") {
+                            opinionHwSlotIdx++;
+                        }
+                    }
+                }
+                const grammarJsHomework = (lesson.type === "opinion" && typeof getHomeworkForOpinionLesson === 'function')
+                    ? getHomeworkForOpinionLesson(lesson, opinionHwSlotIdx)
+                    : null;
+                const activeClickingGames = (grammarJsHomework && Array.isArray(grammarJsHomework.clickingGames))
+                    ? grammarJsHomework.clickingGames
+                    : effectiveHomework.clickingGames;
+                const activeClickingTitle = (grammarJsHomework && grammarJsHomework.clickingGamesTitle)
+                    ? grammarJsHomework.clickingGamesTitle
+                    : (effectiveHomework.clickingGamesTitle || 'Task 3: Grammar Practice (Sentence Builder)');
+                const activeClickingDesc = (grammarJsHomework && grammarJsHomework.clickingGamesDesc)
+                    ? grammarJsHomework.clickingGamesDesc
+                    : (effectiveHomework.clickingGamesDesc || 'Translate the sentences using the target grammar structures.');
+
+                if (!isSpeakingTest && activeClickingGames) {
+                    html += '<h4>' + activeClickingTitle + '</h4>';
+                    html += '<p class="jpn-text" style="color:var(--text-light); margin-top:0; font-size:0.95rem;">' + activeClickingDesc + '</p>';
+                    for (let i = 0; i < activeClickingGames.length; i++) {
+                        let game = activeClickingGames[i];
                         html += '<div class="practice-container">';
                         html += '<p class="jpn-text"><strong>' + (i + 1) + '. Translate:</strong> ' + game.prompt + '</p>';
                         html += '<div class="drop-zone" id="hw-drop-' + lesson.id + '-' + i + '"></div>';
@@ -4723,7 +4759,7 @@ function loadLesson(internalCall = false) {
                 /* --- TASK 4: EXTENDED READING (FROM readings.js + COMPREHENSION & VOCAB QUIZ) --- */
                 const readingObj = (!isSpeakingTest && typeof extendedReadingsData !== 'undefined' && extendedReadingsData[lesson.id])
                     ? extendedReadingsData[lesson.id]
-                    : (!isSpeakingTest ? lesson.homework.extendedReading : null);
+                    : (!isSpeakingTest ? effectiveHomework.extendedReading : null);
 
                 if (readingObj) {
                     let erTitle = (readingObj.title || "Task 4: Extended Reading").replace(/\s*&\s*Shadowing/i, '');
